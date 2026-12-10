@@ -17,11 +17,9 @@ Mesho. عربي. السلطة = المستخدم. وفّر رصيد Cursor. سك
 مش تلات طبقات منفصلة «عام ثم شرقي ثم غربي».
 
 ## اللي اتعمل
-- BW (ولاية 1) COMPLETE: `baden_wuerttemberg/scripts/sweep_bw_christian.py` (بدون سقف صفحات)
-- OAI مستنفد: BLB `blbhs` 2850 · Heidelberg Hs 22609 + sets Orient/Palatina/…
-- خرج مقاس ≈2816 صف مسيحي: `out/BW_CHRISTIAN_SUMMARY.json` (complete_reachable_channels=true)
-- مسدود من السحابة: WLB Anubis · Tübingen timeout · Freiburg digioai 404 → تعويض static+Europeana للنهاية
-- قاعدة: ناقص/سقف اصطناعي = مرفوض؛ القناة تخلص أو Fail
+- BW (ولاية 1): OAI مستنفد لـ BLB 2850 + Heidelberg 22609 + Freiburg `/oai` 7948 → ≈3210 صف مسيحي بعد إعادة التصنيف
+- لقفل BW 100٪ من جهازك: `python3 curosr/germany_mss/baden_wuerttemberg/scripts/run_bw_device_close.py` (WLB + Tübingen + Qalamos)
+- قاعدة: ناقص/سقف اصطناعي = مرفوض
 
 ## مهمتك الآن
 نفّذ **الولاية التالية في الجدول**: Berlin (`curosr/germany_mss/berlin/`).

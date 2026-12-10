@@ -15,10 +15,10 @@
     "freiburg": "digioai_404"
   },
   "counts": {
-    "hits_total": 2816,
-    "eastern": 613,
-    "christian_unspecified": 1661,
-    "western": 542,
+    "hits_total": 3210,
+    "eastern": 2142,
+    "christian_unspecified": 552,
+    "western": 516,
     "errors": 0
   },
   "channels": {
@@ -271,20 +271,36 @@
       ],
       "kept": 0
     },
+    "oai_frei_handschriften": {
+      "done": true,
+      "pages": 199,
+      "kept": 224,
+      "seen": 7948,
+      "token": null
+    },
+    "oai_frei_sammlung7": {
+      "done": true,
+      "pages": 23,
+      "kept": 170,
+      "seen": 912,
+      "token": null
+    },
+    "oai_frei_sammlung22": {
+      "done": true,
+      "pages": 63,
+      "kept": 0,
+      "seen": 2499,
+      "token": null
+    },
     "oai_wlb": {
       "done": false,
       "blocked": true,
-      "reason": "anubis_botwall"
+      "reason": "anubis_botwall_on_datacenter_ip"
     },
     "oai_tuebingen": {
       "done": false,
       "blocked": true,
-      "reason": "timeout"
-    },
-    "oai_freiburg": {
-      "done": false,
-      "blocked": true,
-      "reason": "digioai_404"
+      "reason": "timeout_on_datacenter_ip"
     }
   },
   "errors": [],
@@ -295,5 +311,17 @@
     "western": "baden_wuerttemberg/out/BW_CHRISTIAN_WESTERN.csv",
     "resume": "baden_wuerttemberg/out/BW_SWEEP_RESUME.json"
   },
-  "note_ar": "مفيش سقف صفحات اصطناعي. القنوات المتاحة اتخلّصت للنهاية أو التشغيل فاشل. WLB/توبنجن/فرايبورغ OAI مسدود من السحابة."
+  "note_ar": "مفيش سقف صفحات اصطناعي. القنوات المتاحة اتخلّصت للنهاية أو التشغيل فاشل. WLB/توبنجن/فرايبورغ OAI مسدود من السحابة.",
+  "reclassified": true,
+  "freiburg_oai": {
+    "handschriften_seen": 7948,
+    "sammlung7_seen": 912,
+    "sammlung22_seen": 2499
+  },
+  "still_needs_device": [
+    "WLB OAI",
+    "Tübingen OAI",
+    "Qalamos shelfmarks"
+  ],
+  "device_script": "baden_wuerttemberg/scripts/run_bw_device_close.py"
 }

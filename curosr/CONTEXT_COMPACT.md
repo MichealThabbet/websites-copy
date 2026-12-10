@@ -20,7 +20,7 @@ Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_
 - 16 states order: `germany_mss/STATES_ORDER_AR.md`. Next-session prompt: `germany_mss/NEXT_SESSION_PROMPT_AR.md`.
 - Search dict ~532568 DE terms: `germany_mss/dict/DE_SEARCH_DICT_FULL.txt` (40k was example only).
 - Priority: Christian domain; Eastern → Western inside it.
-- BW: CSV 6 libs + COMPLETE sweep `baden_wuerttemberg/scripts/sweep_bw_christian.py` (no page caps; OAI to end). Measured: see `out/BW_CHRISTIAN_SUMMARY.json` (≈2816 Christian hits; BLB blbhs 2850 scanned; Heidelberg Hs 22609 scanned). WLB/Tübingen/Freiburg OAI still blocked from cloud → static+Europeana only.
+- BW: COMPLETE reachable OAI: BLB 2850 + Heidelberg 22609 + Freiburg `/oai` Hs 7948. Hits≈3210 after reclassify. Device close left: WLB+Tübingen+Qalamos via `baden_wuerttemberg/scripts/run_bw_device_close.py`.
 - Bayern CSV 22: `germany_mss/bayern/BY_LIBRARIES_MUSEUMS.csv`. Top=BSB München.
 - BSB lesson: MDZ HTML search Anubis-botwalled from cloud IPs. Use `bayern/scripts/sweep_bsb_strong.py` (DDB+Europeana+BSB static+IIIF). Out≈199 rows: `bayern/bsb_mdz/out/BSB_STRONG_CHRISTIAN_ORIENTAL.csv`.
 - CE learning: `docs/solutions/workflow_issues/mdz-anubis-botwall-use-ddb-iiif.md`. AGENTS.md points to `docs/solutions/`.

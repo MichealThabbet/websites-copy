@@ -1,0 +1,392 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T06:19:44Z</responseDate><request verb='ListRecords' metadataPrefix='oai_dc' set='sammlung22'>http://diglit.ub.uni-freiburg.de/oai</request><ListRecords><record><header><identifier>oai:dl.ub.uni-freiburg.de:300</identifier><datestamp>2026-07-24T17:25:23Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 1</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0001</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-3009</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:322</identifier><datestamp>2026-07-24T17:25:30Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 2</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0002</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-3223</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1186</identifier><datestamp>2026-07-24T19:59:13Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 3</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0003</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11867</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1187</identifier><datestamp>2026-07-24T19:59:16Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn Abī Ḥātim al-Māliqī al-Qāḍī</dc:creator>
+<dc:title>Ḥaḍrat al-irtiyāḥ al-muġnīya ʿan ar-rāḥ</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0004</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11873</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1188</identifier><datestamp>2026-07-24T19:59:17Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>aš-Šayẖ Muḥammad al-Ḥāfiẓ al-ʿAlawī (gest. 1264 h)</dc:creator>
+<dc:title>Nafḥat al-mannān li-taʾyīd iʿtiqād al-iẖwān</dc:title>
+<dc:date>1273 AH (1857)</dc:date>
+<dcterms:issued>1273 AH (1857)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0005</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11889</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1189</identifier><datestamp>2026-07-24T19:59:24Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 4</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0006</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11894</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1190</identifier><datestamp>2026-07-24T19:59:28Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn Sīnā</dc:creator>
+<dc:title>Kitāb fī ṭ-ṭibb</dc:title>
+<dc:date>1353 AH (1934)</dc:date>
+<dcterms:issued>1353 AH (1934)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0007</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11907</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1191</identifier><datestamp>2026-07-24T19:59:38Z</datestamp><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 6</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0008</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11916</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1192</identifier><datestamp>2026-07-24T19:59:50Z</datestamp><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Qāḍī Abū l-Walīd Muḥammad b. Rušd</dc:creator>
+<dc:title>al-Bayān wa t-taḥṣīl, Ǧuzʾ 9</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0009</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11922</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1193</identifier><datestamp>2026-07-24T19:59:55Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Aḥmad b. Sīdī Muḥammad b. Sīdī Aḥmad b. Ḥabat al-Ġallāwī</dc:creator>
+<dc:title>Šarḥ al-maqṣūr wa l-mamdūd</dc:title>
+<dc:date>ca. 1250 AH (1834/35)</dc:date>
+<dcterms:issued>ca. 1250 AH (1834/35)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0010</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11930</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1194</identifier><datestamp>2026-07-24T19:59:57Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[Sammlung von 20 Blättern unterschiedlichen Inhalts]</dc:title>
+<dc:date>ca. 1250 AH (1834/35)</dc:date>
+<dcterms:issued>ca. 1250 AH (1834/35)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0011</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11947</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1195</identifier><datestamp>2026-07-24T19:59:58Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>aš-Šaiẖ Abū Hilāl al-ʿAskarī</dc:creator>
+<dc:title>Taṣḥīḥ al-wuǧūh wa n-naẓāʾir min kitāb Allāh</dc:title>
+<dc:date>480 AH (1087)</dc:date>
+<dcterms:issued>480 AH (1087)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0012</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11958</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:9527</identifier><datestamp>2026-07-25T06:00:55Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[ohne Titel]</dc:title>
+<dc:date>[o. J.]</dc:date>
+<dcterms:issued>[o. J.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0013</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-95270</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1196</identifier><datestamp>2026-07-24T20:00:00Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[Sammlung von 9 Blättern]</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0014</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11968</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1197</identifier><datestamp>2026-07-24T20:00:07Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>ʿUmdat aṭ-ṭālib fī nasab Āl Abī Ṭālib</dc:title>
+<dc:date>1062 AH (1651)</dc:date>
+<dcterms:issued>1062 AH (1651)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0015</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11977</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1198</identifier><datestamp>2026-07-24T20:00:11Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abū l-ʿAbbās Aḥmad b. Yaḥyā al-Wānšarīsī</dc:creator>
+<dc:title>al-Minhaǧ al-fāʾiq wa-minhal al-mauṯiq wa-aḥkām al-waṯāʾiq</dc:title>
+<dc:date>1047 AH (1638)</dc:date>
+<dcterms:issued>1047 AH (1638)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0016</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11987</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1199</identifier><datestamp>2026-07-24T20:00:20Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Sīdī Muḥammad b. Sīdī Aḥmad b. Ḥabat al-Ġallāwī</dc:creator>
+<dc:title>al-Maḏāhib an-naḥwīya ʿalā l-ẖulāṣa wa l-alfāẓ al-būnīya</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0017</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-11998</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1200</identifier><datestamp>2026-07-24T20:00:31Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>az-Zamaẖšarī</dc:creator>
+<dc:title>Kitāb šarḥ al-mufaḍḍal fī šarḥ al-mufaṣṣal, Ǧuzʾ 1</dc:title>
+<dc:date>570 AH (1174)</dc:date>
+<dcterms:issued>570 AH (1174)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0018</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12005</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1201</identifier><datestamp>2026-07-24T20:00:33Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>aš-Šaiẖ b. Sīdī Muḥammad b. Ḥabat al-Ġallāwī</dc:creator>
+<dc:title>[Risāla fī masʾalat al-ašyāẖ]</dc:title>
+<dc:date>ca. 1250 AH (1834/35)</dc:date>
+<dcterms:issued>ca. 1250 AH (1834/35)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0019</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12014</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1202</identifier><datestamp>2026-07-24T20:00:35Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[Risāla fī d-difāʿʿan at-Tīǧānīya]</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0020</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12027</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1203</identifier><datestamp>2026-07-24T20:00:36Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[Sammlung von 9 Blättern]</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0021</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12039</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1204</identifier><datestamp>2026-07-24T20:00:40Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Muḥammad b. Muḥammad aṣ-Ṣaġīr at-Tīšītī</dc:creator>
+<dc:title>Difāʿʿan at-Tīǧānīya wa t-Tīǧānī</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0022</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12044</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1205</identifier><datestamp>2026-07-24T20:00:46Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abū ṭ-Ṭaiyib al-Mutanabbī</dc:creator>
+<dc:title>[Dīwān šiʿr]</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0023</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12050</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1206</identifier><datestamp>2026-07-24T20:00:53Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibrāhīm b. ʿAlī b. Muḥammad b. Farḥūn al-Andalusī</dc:creator>
+<dc:title>ad-Dībāǧ al-muḏahhab fī ʿulamāʾ al-maḏhab</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0024</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12064</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1207</identifier><datestamp>2026-07-24T20:00:55Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>aš-Šaiẖ Ḥasan b. Muḥammad al-ʿAṭṭār</dc:creator>
+<dc:title>Šarḥ ʿalā r-risāla al-ʿaḍudīya fī ādāb al-baḥṯ</dc:title>
+<dc:date>1253 AH (1837)</dc:date>
+<dcterms:issued>1253 AH (1837)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0025</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12076</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1208</identifier><datestamp>2026-07-24T20:00:57Z</datestamp><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Risāla fī muẖālafat baʿḍ ahl al-ʿaṣr li s-sunna fī Šinqīṭ wa r-radd ʿalā ḏālika</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0026</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12088</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1209</identifier><datestamp>2026-07-24T20:00:58Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>aš-Šaiẖ Muḥammad Sāǧaqlī Zādih</dc:creator>
+<dc:title>[Risāla fī l-munāẓara]</dc:title>
+<dc:date>1169 AH (1755)</dc:date>
+<dcterms:issued>1169 AH (1755)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0027</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12092</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:9538</identifier><datestamp>2023-10-30T16:08:10Z</datestamp><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung22</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>[ohne Titel]</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0028</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-95382</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1210</identifier><datestamp>2026-07-24T20:00:59Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Ḥāǧǧ Sīdī ʿUmar b. Saʿīd al-Fūtī aṭ-Ṭūrī al-Kadawī</dc:creator>
+<dc:title>[ohne Titel]: Suyūf as-saʿīd al-muʿtaqid fī ahl Allāh</dc:title>
+<dc:date>1262 AH (1845)</dc:date>
+<dcterms:issued>1262 AH (1845)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0028-1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12108</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1211</identifier><datestamp>2026-07-24T20:01:01Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Ḥāǧǧ Sīdī ʿUmar b. Saʿīd al-Fūtī aṭ-Ṭūrī al-Kadawī</dc:creator>
+<dc:title>[ohne Titel]: Rimāḥ ḥizb ar-raḥīm ʿalā nuḥūr ḥizb ar-raīm</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0028-2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12111</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1212</identifier><datestamp>2026-07-24T20:01:10Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abū Saʿīd H̱alaf b. Abī l-Qāsim al-Barāḏiʿī al-Azdī</dc:creator>
+<dc:title>Iẖtiṣār al-Barāḏiʿī</dc:title>
+<dc:date>861 AH (1457)</dc:date>
+<dcterms:issued>861 AH (1457)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0029</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12125</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1213</identifier><datestamp>2026-07-24T20:01:21Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Aḥmad b. ʿAbdallāh al-Yaznāsnī</dc:creator>
+<dc:title>Wašy al-maʿāṣim fī šarḥ tuḥfat Ibn ʿĀṣim</dc:title>
+<dc:date>1164 AH (1750)</dc:date>
+<dcterms:issued>1164 AH (1750)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0030</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12132</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1214</identifier><datestamp>2026-07-24T20:01:24Z</datestamp><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abū l-Qāsim as-Samarqandī</dc:creator>
+<dc:title>Šarḥ risālat al-waḍʿ</dc:title>
+<dc:date>1193 AH (1780)</dc:date>
+<dcterms:issued>1193 AH (1780)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0031</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12144</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1215</identifier><datestamp>2026-07-24T20:01:25Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Aḥmad b. Muḥammad al-Ḥāǧǧ</dc:creator>
+<dc:title>Īḍāḥ al-marām fī r-radd ʿalā ǧīm al-aʿǧām</dc:title>
+<dc:date>1270 AH (1853)</dc:date>
+<dcterms:issued>1270 AH (1853)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0032</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12159</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1216</identifier><datestamp>2026-07-24T20:01:28Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Muḥammad al-Ḥafnāwī aš-Šāfiʿī</dc:creator>
+<dc:title>Šarḥ ar-risāla al-ʿaḍudīya li-Abī l-Qāsim as-Samarqandī</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0033</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12161</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1217</identifier><datestamp>2026-07-24T20:01:29Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Sīdī Muḥammad al-Ḥasanī al-Andalusī al-Balīdī</dc:creator>
+<dc:title>Nail as-saʿādāt fī ʿilm al-maʿqūlāt</dc:title>
+<dc:date>1253 AH (1837)</dc:date>
+<dcterms:issued>1253 AH (1837)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0034</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12173</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1218</identifier><datestamp>2026-07-24T20:01:30Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Sīdī aš-Šaiẖ Muḥyiddīn</dc:creator>
+<dc:title>Šarḥ risāla kašf ar-rān ʿan waǧh al-bayān fī ʿilm az-zāʾirǧa al-ʿadadīya</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0035</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12184</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1219</identifier><datestamp>2026-07-24T20:01:32Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung22</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Sīdī Muḥammad b. Ḥabat al-Ġallāwī</dc:creator>
+<dc:title>Risālat al-milḥ (manẓūma)</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0036</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12195</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1220</identifier><datestamp>2026-07-24T20:01:37Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Muḥammad b. Aḥmad aṣ-Ṣabbāġ al-ʿAqīlī</dc:creator>
+<dc:title>Idrāk al-buġya fī ḥall alfāẓ al-Munya fī ʿilm al-ḥisāb li-Ibn Ġāzī</dc:title>
+<dc:date>1259 AH (1843)</dc:date>
+<dcterms:issued>1259 AH (1843)</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0037</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12201</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:1221</identifier><datestamp>2026-07-24T20:01:40Z</datestamp><setSpec>sammlung22</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Muḥammad b. Ibrāhīm b. ʿAbbād an-Nafzī ar-Rundī</dc:creator>
+<dc:title>Šarḥ ḥikam ʿAṭāʾ Allāh</dc:title>
+<dc:identifier>http://dl.ub.uni-freiburg.de/omar/mfmau0038</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-12217</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Maurische Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><resumptionToken>oai_dc/sammlung22///mfmau0038</resumptionToken></ListRecords></OAI-PMH>

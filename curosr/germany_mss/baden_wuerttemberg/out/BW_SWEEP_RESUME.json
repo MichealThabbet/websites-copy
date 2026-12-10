@@ -248,8 +248,57 @@
         "mittelalterliche Handschrift Kirche|Rottenburg am Neckar"
       ],
       "kept": 0
+    },
+    "oai_frei_handschriften": {
+      "done": true,
+      "pages": 199,
+      "kept": 224,
+      "seen": 7948,
+      "token": null
+    },
+    "oai_frei_sammlung7": {
+      "done": true,
+      "pages": 23,
+      "kept": 170,
+      "seen": 912,
+      "token": null
+    },
+    "oai_frei_sammlung22": {
+      "done": true,
+      "pages": 63,
+      "kept": 0,
+      "seen": 2499,
+      "token": null
+    },
+    "oai_wlb_all": {
+      "done": false,
+      "pages": 0,
+      "kept": 0,
+      "seen": 0,
+      "token": null
+    },
+    "oai_tueb_all": {
+      "done": false,
+      "pages": 0,
+      "kept": 0,
+      "seen": 0,
+      "token": null
     }
   },
-  "errors": [],
-  "incomplete": []
+  "errors": [
+    {
+      "channel": "oai_wlb_all",
+      "error": "xml syntax error: line 1, column 0",
+      "page": 1
+    },
+    {
+      "channel": "oai_tueb_all",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "page": 1
+    }
+  ],
+  "incomplete": [
+    "oai_wlb_all",
+    "oai_tueb_all"
+  ]
 }

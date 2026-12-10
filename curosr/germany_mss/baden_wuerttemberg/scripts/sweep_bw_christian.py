@@ -272,6 +272,15 @@ def oai_list_records(base_url: str, set_spec: str | None, channel_id: str, lib: 
             elif "blb-karlsruhe" in base_url:
                 viewer = f"https://digital.blb-karlsruhe.de/id/{local}"
                 manifest = f"https://digital.blb-karlsruhe.de/i3f/v20/{local}/manifest"
+            elif "uni-freiburg" in base_url:
+                diglit = local
+                for ident in idents:
+                    m = re.search(r"diglit/([^/\s]+)", ident)
+                    if m:
+                        diglit = m.group(1)
+                        break
+                viewer = f"https://dl.ub.uni-freiburg.de/diglit/{diglit}"
+                manifest = f"https://dl.ub.uni-freiburg.de/diglit/iiif/{diglit}/manifest"
 
             batch_kept.append(
                 {
@@ -583,18 +592,28 @@ def main():
             st,
         )
 
+    # Freiburg digital library OAI (correct base: /oai not digioai.cgi)
+    for spec in ["handschriften", "sammlung7", "sammlung22"]:
+        oai_list_records(
+            "https://dl.ub.uni-freiburg.de/oai",
+            spec,
+            f"oai_frei_{spec}",
+            libs["bw-01"],
+            st,
+        )
+
     # 3) Europeana exhaustive per lib (eastern then western)
     for lid in ["bw-01", "bw-02", "bw-03", "bw-04", "bw-05", "bw-06"]:
         europeana_exhaustive(libs[lid], EU_EAST, "eastern", st)
         europeana_exhaustive(libs[lid], EU_WEST, "western", st)
 
-    # blocked OAI noted
+    # blocked OAI from datacenter IPs (works on residential/device)
     for channel_id, reason in [
-        ("oai_wlb", "anubis_botwall"),
-        ("oai_tuebingen", "timeout"),
-        ("oai_freiburg", "digioai_404"),
+        ("oai_wlb", "anubis_botwall_on_datacenter_ip"),
+        ("oai_tuebingen", "timeout_on_datacenter_ip"),
     ]:
         st["channels"].setdefault(channel_id, {"done": False, "blocked": True, "reason": reason})
+    # Freiburg corrected endpoint is harvested above via /oai
 
     rows, eastern, western = export_csvs()
     unspecified = [r for r in rows if r.get("class") == "christian_unspecified"]

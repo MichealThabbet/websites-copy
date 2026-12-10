@@ -13,3 +13,12 @@ EXIT:0
 EXIT:0
 {"counts": {"hits_total": 2816, "eastern": 613, "christian_unspecified": 1661, "western": 542, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
 EXIT:0
+{"channel": "oai_frei_handschriften", "done": true, "pages": 199, "kept": 224, "seen": 7948}
+{"channel": "oai_frei_sammlung7", "done": true, "pages": 23, "kept": 170, "seen": 912}
+{"channel": "oai_frei_sammlung22", "done": true, "pages": 63, "kept": 0, "seen": 2499}
+{"counts": {"hits_total": 3210, "eastern": 623, "christian_unspecified": 1839, "western": 748, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
+EXIT:0
+{"hits_total": 3210, "eastern": 2142, "christian_unspecified": 552, "western": 516, "errors": 0}
+{"counts": {"hits_total": 3210, "eastern": 623, "christian_unspecified": 1839, "western": 748, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
+EXIT:0
+{"hits_total": 3210, "eastern": 2142, "christian_unspecified": 552, "western": 516, "errors": 0}
