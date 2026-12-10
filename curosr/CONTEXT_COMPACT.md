@@ -5,6 +5,7 @@ Harvest Christian MSS in Germany + Mingana free layer. Domain = all Christian; i
 
 ## Owner prefs
 Mesho. Arabic OK. Authority=user. No pay pretenses. Save Cursor credits. Batch scripts. Commit/push branch `cursor/mingana-catalog-f603` → PR#1. Work only under `curosr/`.
+When owner asks for a file or a set of files: put them in a `.zip` under `curosr/` and give the **full raw download URL** — do not make him re-ask.
 Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_AGENT_INSTRUCTIONS_AR.txt` §9). Pick ≤2 skills by task; default sweeps = scripts only.
 
 ## Mingana (Birmingham)
