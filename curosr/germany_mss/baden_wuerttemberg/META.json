@@ -1,0 +1,12 @@
+{
+  "state": "Baden-Württemberg",
+  "priority_rules": {
+    "1": "مسيحي عام",
+    "2": "مسيحي شرقي",
+    "3": "مسيحي غربي"
+  },
+  "kept_count": 6,
+  "excluded_count": 3,
+  "csv": "baden_wuerttemberg/BW_LIBRARIES_MUSEUMS.csv",
+  "note_ar": "جهات مؤكدة فقط (مكتبات مخطوطات). الترتيب: مسيحي عام أولًا، داخلها الشرقي أعلى من الغربي."
+}

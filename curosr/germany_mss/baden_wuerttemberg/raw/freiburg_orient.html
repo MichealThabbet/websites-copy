@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html class="no-js" lang="de">
+<head>
+
+<meta charset="utf-8">
+<!-- 
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<link rel="shortcut icon" href="/images/icons/ub-freiburg.ico" type="image/vnd.microsoft.icon">
+<title>Universitätsbibliothek Freiburg: Orientalische Handschriften</title>
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0" />
+<meta name="keywords" content="Digitalisierung , Historische Bestände , Handschrift" />
+<meta name="twitter:card" content="summary" />
+
+
+<link rel="stylesheet" type="text/css" href="/css/vendor/bootstrap.min.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/css/screen.css?1793094814" media="all">
+<link rel="stylesheet" type="text/css" href="/typo3conf/ext/ubfr_template_provider/Resources/Public/Dist/css/ubfr-website.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/fa/css/font-awesome.min.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/css/leaflet/leaflet.css?1785232324" media="all">
+
+
+
+<script src="/js/dist/modernizr.custom.2.8.3.min.js?1669372531" type="text/javascript"></script>
+<!--[if lt IE 9]><script src="/js/dist/respond.min.js?1669372531" type="text/javascript"></script><![endif]-->
+<script src="/js/dist/jquery-1.11.2.min.js?1669372531" type="text/javascript"></script>
+<script src="https://chat.ub.uni-freiburg.de/js/compiled/chat_popup.js" type="text/javascript"></script>
+<script src="/js/leaflet/leaflet.js?1785230489" type="text/javascript"></script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Library",
+  "@id": "https://www.ub.uni-freiburg.de/#library",
+  "name": "Universitätsbibliothek Freiburg",
+  "alternateName": [
+    "UB Freiburg",
+    "University Library Freiburg"
+  ],
+  "description": "Die Universitätsbibliothek Freiburg ist die zentrale wissenschaftliche Bibliothek der Albert-Ludwigs-Universität Freiburg.",
+  "url": "https://www.ub.uni-freiburg.de/",
+  "logo": "https://www.ub.uni-freiburg.de/fileadmin/ub/images/web/ub_logo.png",
+  "image": "https://www.ub.uni-freiburg.de/fileadmin/ub/images/web/Universitaetsbibliothek_Freiburg_Foto_Juergen_Gocke_Universitaet_Freiburg.jpg",
+  "sameAs": [
+    "https://isil.staatsbibliothek-berlin.de/isil/DE-25",
+    "https://d-nb.info/gnd/31816-4",
+    "https://www.wikidata.org/wiki/Q2496308",
+    "https://de.wikipedia.org/wiki/Universitätsbibliothek_Freiburg",
+    "https://en.wikipedia.org/wiki/University_Library_Freiburg"
+  ],
+  "telephone": "+49 761 203 3918",
+  "email": "info@ub.uni-freiburg.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Platz der Universität 2",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg im Breisgau",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE"
+  },
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Albert-Ludwigs-Universität Freiburg",
+    "alternateName": "University of Freiburg",
+    "url": "https://www.uni-freiburg.de/",
+    "sameAs": [
+      "https://ror.org/0245cg223",
+      "https://d-nb.info/gnd/2024338-8",
+      "https://www.wikidata.org/wiki/Q153987",
+      "https://de.wikipedia.org/wiki/Albert-Ludwigs-Universität_Freiburg",
+      "https://en.wikipedia.org/wiki/University_of_Freiburg"
+    ]
+  }
+}
+</script>
+<link rel="apple-touch-icon" href="/images/icons/ubfr-touch-32.png">
+<link rel="apple-touch-icon" sizes="57x57" href="/images/icons/ubfr-touch-32.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/images/icons/ubfr-touch-60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/images/icons/ubfr-touch-72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/images/icons/ubfr-touch-76.png">
+<link rel="apple-touch-icon" sizes="96x96" href="/images/icons/ubfr-touch-96.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/images/icons/ubfr-touch-114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/images/icons/ubfr-touch-120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/images/icons/ubfr-touch-144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/images/icons/ubfr-touch-152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/icons/ubfr-touch-180.png">
+<link rel="search" type="application/opensearchdescription+xml" title="Katalog plus" href="https://www.ub.uni-freiburg.de/fileadmin/ub/xml/OpenSearchDescription/opac_ub_freiburg.xml" />
+<link rel="alternate" hreflang="de-DE" href="https://www.ub.uni-freiburg.de/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/"/>
+<link rel="alternate" hreflang="en-US" href="https://www.ub.uni-freiburg.de/en/search-borrow/digital-collections-freiburg/oriental-manuscripts/"/>
+<link rel="alternate" hreflang="x-default" href="https://www.ub.uni-freiburg.de/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/"/>
+
+<link rel="canonical" href="https://www.ub.uni-freiburg.de/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/"/>
+</head>
+<body class="page-layout-default section-color-4">
+
+<nav class="sr-only sr-only-focusable">
+	<ul>
+		<li><a accesskey="1" href="#mainNavigation">Zur Hauptnavigation dieser Seite</a></li>
+		<li><a accesskey="2" href="#mainContent">Zum Hauptinhalt dieser Seite</a></li>
+		<li><a accesskey="3" href="#miniSearch">Zur Suche</a></li>
+	</ul>
+</nav>
+<div id="fixedSidePanel">
+        <a href="https://www.uni-freiburg.de/" target="_blank"><img src="/images/ufr-logo-black.png" title="Universität Freiburg" alt="Universität Freiburg" /></a>
+</div>
+
+<div id="metaNavigationPanel">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<a id="closeMetaLayer"><span class="icon icon-ubfr-close"></span></a>
+				<div class="meta-content">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<header id="pageHead" style="background-image: url('https://www.ub.uni-freiburg.de/fileadmin/_processed_/e/b/csm_IMG_7634-bearb-2_ada15e8046.jpg');">
+	<div class="container">
+		<div class="header-banner">
+			<button type="button" class="toggle-navigation area-outset" data-target="#mainUiPanel">
+				<span class="sr-only">Navigation ein- / ausblenden</span>
+				<span class="icon icon-ubfr-bars"></span>
+			</button>
+			<div id="pageLogo" role="banner">
+	<a href="/">
+		<img src="/images/ubf.logo_website_unterseiten_weiss.svg" alt="Zur Startseite der Universitätsbibliothek Freiburg" />
+	</a>
+</div>
+			<div id="mainUiPanel" class="collapsed" role="navigation">
+				<button type="button" class="toggle-navigation" data-target="#mainUiPanel" aria-expanded="false">
+					<span class="sr-only">Navigation ein- / ausblenden</span>
+					<span class="icon icon-ubfr-bars"></span>
+				</button>
+				
+<nav id="metaNavigation" aria-labelledby="metaNavigation">
+	
+		<ul>
+			
+				<li>
+					
+							<a href="/kontakt-kurz/"
+							   data-menu-uid="4389"
+							   data-ajax-request="/kontakt-kurz/rawcontent/">
+								Kontakt
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/konto/"
+							   data-menu-uid="4317"
+							   data-ajax-request="/konto/rawcontent/">
+								Konto
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/infos-fuer/"
+							   data-menu-uid="4328"
+							   data-ajax-request="/infos-fuer/rawcontent/">
+								Infos für ...
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/fachportale/"
+							   data-menu-uid="4270"
+							   data-ajax-request="/fachportale/rawcontent/">
+								Fachportale
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/freie-plaetze/"
+							   data-menu-uid="4374"
+							   data-ajax-request="/freie-plaetze/rawcontent/">
+								Freie Plätze
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/a-bis-z/">
+								A bis Z
+							</a>
+						
+				</li>
+			
+		</ul>
+	
+</nav>
+
+
+					<nav id="websiteSearch">
+		<ul>
+			<li><a href="https://katalog.ub.uni-freiburg.de/opac/Web/" title="Diese Website durchsuchen" alt="Diese Website durchsuchen"><i class="fa fa-search"></i></a></li>
+		</ul>
+	</nav>
+
+					<nav id="signLanguage" aria-labelledby="signLanguage">
+		<ul>
+			<li><a href="/go/gebaerdensprache" title="Gebärdensprache Mediathek"><i class="fa fa-sign-language"></i></a></li>
+		</ul>
+	</nav>
+
+					<nav id="easyLanguage" aria-labelledby="easyLanguage">
+		<ul>
+			<li><a href="/go/leichte_sprache" title="Leichte Sprache"><i class="fa fa-universal-access"></i></a></li>
+		</ul>
+	</nav>
+
+				
+
+	<nav id="languageSwitch" aria-labelledby="languageSwitch">
+		<ul><li><a href="/en/search-borrow/digital-collections-freiburg/oriental-manuscripts/">en</a></li><li class="ui-state-active"><a href="/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/">de</a></li></ul>
+	</nav>
+
+
+				<nav id="mainNavigation" aria-labelledby="mainNavigation">
+	<ul class="mainlevel"><li class="collapsed active has-sub" data-menu-id="5159"><a href="/suchen-leihen/"><span class="link-label">Suchen & Leihen</span><span class="toggle-subnav" data-target=".child-5159"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/suchen-leihen/">Suchen & Leihen im Überblick</a></span><ul class="sublevel-1 child-5159"><li class="collapsed has-sub"><a href="/suchen-leihen/was-finde-ich-wo/"><span class="link-label">Was finde ich wo?</span><span class="toggle-subnav" data-target=".child-3794"></span></a><ul class="sublevel-2 collapsed child-3794"><li><a href="https://katalog.ub.uni-freiburg.de"><span>Katalog plus</span></a></li><li><a href="/suchen-leihen/was-finde-ich-wo/neuerwerbungen/"><span>Neuerwerbungen</span></a></li><li><a href="/suchen-leihen/was-finde-ich-wo/standnummern/"><span>Standnummern</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/praesenzbestaende/"><span class="link-label">Präsenzbestände</span><span class="toggle-subnav" data-target=".child-4232"></span></a><ul class="sublevel-2 collapsed child-4232"><li><a href="/suchen-leihen/praesenzbestaende/lesesaalbestaende/"><span>Lesesaalbestände</span></a></li><li><a href="/suchen-leihen/praesenzbestaende/tages-und-wochenzeitungen/"><span>Tages- und Wochenzeitungen</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/digitale-bibliothek/"><span class="link-label">Digitale Bibliothek</span><span class="toggle-subnav" data-target=".child-3599"></span></a><ul class="sublevel-2 collapsed child-3599"><li><a href="/suchen-leihen/digitale-bibliothek/datenbanken/"><span>Datenbanken</span></a></li><li><a href="/suchen-leihen/digitale-bibliothek/e-books/"><span>E-Books</span></a></li><li><a href="/suchen-leihen/digitale-bibliothek/e-journals/"><span>E-Journals</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/freiburger-historische-bestaende-digital/"><span class="link-label">Freiburger historische Bestände – digital</span><span class="toggle-subnav" data-target=".child-14"></span></a></li><li class="collapsed"><a href="/suchen-leihen/anmeldung-zur-ausleihe/"><span>Anmeldung zur Ausleihe</span></a></li><li class="collapsed has-sub"><a href="/suchen-leihen/wie-leihe-ich-aus/"><span class="link-label">Wie leihe ich aus?</span><span class="toggle-subnav" data-target=".child-1008"></span></a><ul class="sublevel-2 collapsed child-1008"><li><a href="/suchen-leihen/wie-leihe-ich-aus/adressaenderung/"><span>Adressänderung</span></a></li><li><a href="/suchen-leihen/wie-leihe-ich-aus/verlust-von-ausweis-medien-oder-schliessfachchips/"><span>Verlust von Ausweis, Medien oder Schließfachchips</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/fernleihe-und-dokumentlieferdienste/"><span class="link-label">Fernleihe und Dokumentlieferdienste</span><span class="toggle-subnav" data-target=".child-1070"></span></a><ul class="sublevel-2 collapsed child-1070"><li><a href="/suchen-leihen/fernleihe-und-dokumentlieferdienste/campus-scandienst/"><span>Campus-Scandienst</span></a></li></ul></li><li class="collapsed"><a href="/suchen-leihen/geraeteausleihe/"><span>Geräteausleihe</span></a></li><li class="collapsed"><a href="/suchen-leihen/digitalisierungsservice/"><span>Digitalisierungsservice</span></a></li><li class="collapsed"><a href="/suchen-leihen/anschaffungsvorschlag/"><span>Anschaffungsvorschlag</span></a></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="5160"><a href="/lernen-arbeiten/"><span class="link-label">Lernen & Arbeiten</span><span class="toggle-subnav" data-target=".child-5160"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/lernen-arbeiten/">Lernen & Arbeiten im Überblick</a></span><ul class="sublevel-1 child-5160"><li class="collapsed has-sub"><a href="/lernen-arbeiten/einfuehrungen-und-kurse/"><span class="link-label">Einführungen und Kurse</span><span class="toggle-subnav" data-target=".child-1120"></span></a><ul class="sublevel-2 collapsed child-1120"><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/fuehrungen/"><span>Führungen</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/angebote-fuer-schuelergruppen/"><span>Angebote für Schülergruppen</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/medienkompetenz/"><span>Medienkompetenz</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/coffee-lectures/"><span>Coffee Lectures</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/ki-im-studium/"><span>KI im Studium</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/wissensschub/"><span>WissensschUB</span></a></li></ul></li><li class="collapsed"><a href="/lernen-arbeiten/literaturverwaltung/"><span>Literaturverwaltung</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/arbeitsplaetze/"><span class="link-label">Arbeitsplätze</span><span class="toggle-subnav" data-target=".child-1212"></span></a><ul class="sublevel-2 collapsed child-1212"><li><a href="/lernen-arbeiten/arbeitsplaetze/einzelarbeitsplaetze/"><span>Einzelarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/gruppenarbeitsplaetze/"><span>Gruppenarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/medienarbeitsplaetze/"><span>Medienarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/schulungsraeume/"><span>Schulungsräume</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/eltern-kind-raum/"><span>Eltern-Kind-Raum</span></a></li></ul></li><li class="collapsed"><a href="/lernen-arbeiten/regeln-und-freiheiten/"><span>Regeln und Freiheiten</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/barrierefreie-bibliothek/"><span class="link-label">Barrierefreie Bibliothek</span><span class="toggle-subnav" data-target=".child-1138"></span></a></li><li class="collapsed"><a href="/lernen-arbeiten/scannen-kopieren-drucken/"><span>Scannen, kopieren, drucken</span></a></li><li class="collapsed"><a href="/lernen-arbeiten/internet-telefon-und-steckdosen/"><span>Internet, Telefon und Steckdosen</span></a></li><li class="collapsed"><a href="/lernen-arbeiten/fundsachen/"><span>Fundsachen</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/schliessfaecher/"><span class="link-label">Schließfächer</span><span class="toggle-subnav" data-target=".child-3506"></span></a></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="5162"><a href="/forschen-publizieren/"><span class="link-label">Forschen & Publizieren</span><span class="toggle-subnav" data-target=".child-5162"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/forschen-publizieren/">Forschen & Publizieren im Überblick</a></span><ul class="sublevel-1 child-5162"><li class="collapsed has-sub"><a href="/forschen-publizieren/open-science/"><span class="link-label">Open Science</span><span class="toggle-subnav" data-target=".child-4980"></span></a><ul class="sublevel-2 collapsed child-4980"><li><a href="/forschen-publizieren/open-science/open-access/"><span>Open Access</span></a></li><li><a href="/forschen-publizieren/open-science/forschungsdaten-open-data/"><span>Forschungsdaten / Open Data</span></a></li><li><a href="/forschen-publizieren/open-science/open-educational-resources/"><span>Open Educational Resources</span></a></li></ul></li><li class="collapsed has-sub"><a href="/forschen-publizieren/digital-humanities/"><span class="link-label">Digital Humanities</span><span class="toggle-subnav" data-target=".child-5167"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/digitale-infrastrukturen/"><span class="link-label">Digitale Infrastrukturen</span><span class="toggle-subnav" data-target=".child-5168"></span></a><ul class="sublevel-2 collapsed child-5168"><li><a href="/forschen-publizieren/digitale-infrastrukturen/doi-kontaktstelle/"><span>DOI-Kontaktstelle</span></a></li></ul></li><li class="collapsed"><a href="/forschen-publizieren/forschungsunterstuetzung/"><span>Forschungsunterstützung</span></a></li><li class="collapsed"><a href="/forschen-publizieren/medienproduktion/"><span>Medienproduktion</span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/veranstaltungsaufzeichnung/"><span class="link-label">Veranstaltungsaufzeichnung</span><span class="toggle-subnav" data-target=".child-5032"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/fachliche-unterstuetzung/"><span class="link-label">Fachliche Unterstützung</span><span class="toggle-subnav" data-target=".child-128"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/fachportale/"><span class="link-label">Fachportale</span><span class="toggle-subnav" data-target=".child-805"></span></a><ul class="sublevel-2 collapsed child-805"><li><a href="/forschen-publizieren/fachportale/allgemeines-studium-lehre-forschung/"><span>Allgemeines – Studium, Lehre, Forschung</span></a></li><li><a href="/forschen-publizieren/fachportale/rechts-wirtschafts-und-sozialwissenschaften/"><span>Rechts-, Wirtschafts- und Sozialwissenschaften</span></a></li><li><a href="/forschen-publizieren/fachportale/naturwissenschaften-mathematik-medizin/"><span>Naturwissenschaften, Mathematik, Medizin</span></a></li><li><a href="/forschen-publizieren/fachportale/geistes-und-kulturwissenschaften/"><span>Geistes- und Kulturwissenschaften</span></a></li></ul></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="54"><a href="/ihre-ub/"><span class="link-label">Die UB</span><span class="toggle-subnav" data-target=".child-54"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/ihre-ub/">Die UB im Überblick</a></span><ul class="sublevel-1 child-54"><li class="collapsed has-sub"><a href="/ihre-ub/aktuelle-nachrichten/"><span class="link-label">Aktuelle Nachrichten</span><span class="toggle-subnav" data-target=".child-26"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/veranstaltungen/"><span class="link-label">Veranstaltungen</span><span class="toggle-subnav" data-target=".child-5"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/presse-und-oeffentlichkeitsarbeit/"><span class="link-label">Presse- und Öffentlichkeitsarbeit</span><span class="toggle-subnav" data-target=".child-1071"></span></a><ul class="sublevel-2 collapsed child-1071"><li><a href="/ihre-ub/presse-und-oeffentlichkeitsarbeit/pressespiegel/"><span>Pressespiegel</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/das-neue-gebaeude/"><span class="link-label">Das UB-Gebäude</span><span class="toggle-subnav" data-target=".child-3678"></span></a><ul class="sublevel-2 collapsed child-3678"><li><a href="/ihre-ub/das-neue-gebaeude/architektur/"><span>Architektur</span></a></li><li><a href="/ihre-ub/das-neue-gebaeude/jubilaeum-2025-10-jahre-neues-gebaeude/"><span>Jubiläum 2025: 10 Jahre neues Gebäude</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/bibliotheksprofil/"><span class="link-label">Bibliotheksprofil</span><span class="toggle-subnav" data-target=".child-1046"></span></a><ul class="sublevel-2 collapsed child-1046"><li><a href="/ihre-ub/bibliotheksprofil/ub-in-zahlen/"><span>UB in Zahlen</span></a></li><li><a href="/ihre-ub/bibliotheksprofil/struktur/"><span>Organisationsstruktur</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/historische-sammlungen/"><span class="link-label">Historische Sammlungen</span><span class="toggle-subnav" data-target=".child-863"></span></a></li><li class="collapsed"><a href="/medienzentrum/"><span>Medienzentrum</span></a></li><li class="collapsed"><a href="/standorte/fachbibliotheken/"><span>Fachbibliotheken</span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/kooperationen-und-projekte/"><span class="link-label">Kooperationen und Projekte</span><span class="toggle-subnav" data-target=".child-4240"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/ub-als-arbeitgeber/"><span class="link-label">UB als Arbeitgeber</span><span class="toggle-subnav" data-target=".child-4238"></span></a></li></ul></div></div></li></ul>
+</nav>
+
+			</div>
+			<div id="miniSearch" role="search">
+	<form action="https://katalog.ub.uni-freiburg.de/link" method="get">
+		<span class="input-flush">
+			<label for="SearchField" class="sr-only sr-only-focusable">Diese Website durchsuchen</label>
+			<input class="searchfield input-prompt" type="text" id="SearchField" name="simple" data-placeholder="Suche ..." placeholder="Suche ...">
+			<span class="flush-button hidden"><span class="icon icon-fa-close-circle"></span></span>
+		</span>
+		<button id="mainSearchButton" aria-label="Suchen" type="submit"><span class="icon icon-ubfr-search"></span></button>
+		<input type="hidden" name="searchSelection" value="katalog" />
+		<input type="hidden" name="source" value="homepage" />
+		
+	</form>
+</div>
+
+		</div>
+		<div class="header-banner-print">
+	<img src="/images/ub.logo_de_sw_web-druck.svg" alt="Universitätsbibliothek Freiburg" />
+</div>
+	</div>
+</header>
+<div id="contentWrapper">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				
+					<div class="breadcrumb-navigation" role="navigation">
+						<ul>
+							
+								<li>
+									<a href="/">
+										<span>Start</span>
+									</a>
+								</li>
+                                
+							
+								<li>
+									<a href="/suchen-leihen/">
+										<span>Suchen &amp; Leihen</span>
+									</a>
+								</li>
+                                
+							
+								<li>
+									<a href="/suchen-leihen/freiburger-historische-bestaende-digital/">
+										<span>Freiburger historische Bestände – digital</span>
+									</a>
+								</li>
+                                
+							
+								<li class="current">
+									<a href="/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/">
+										<span>Orientalische Handschriften</span>
+									</a>
+								</li>
+                                
+							
+						</ul>
+					</div>
+				
+			</div>
+		</div>
+		<!--TYPO3SEARCH_begin-->
+		
+	<div class="row">
+		<div class="col-md-9">
+			<div id="pageTeaser" role="main">
+				
+		<h1>Orientalische Handschriften</h1>
+	
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div id="mainContent" class="content-col default-content-col col-md-9 col-sm-8" role="main" aria-labelledby="pageTeaser">
+			
+					
+<div class="content-box">
+	
+	
+		
+	
+	
+
+
+	
+
+
+		<div id="c30372" class="o-cobj o-cobj--default o-cobj--type-text"><div class="s-rte"><p>Der Bestand der orientalischen Handschriften der Universitätsbibliothek Freiburg setzt sich aus den 199 Manuskripten der Sammlung des Altorientalisten Helmut Theodor Bossert, weiteren orientalischen Handschriften verschiedener Provenienz sowie den Mikrofilmen von ca. 2.500 Handschriften aus Mauretanien zusammen, die in der Datenbank OMAR präsentiert werden.</p><p>Alle Handschriften sind in Qalamos, dem Portal für Metadaten und Digitalisate orientalischer Handschriften in Deutschland, nachgewiesen.</p></div></div>
+	
+
+
+
+
+</div>
+
+<div class="accordion-container">
+	
+		
+	
+	<div class="accordion" data-init-active="false">
+		
+
+
+	
+<div class="accordion-item" id="c30375">
+	<span class="accordion-head">
+		<span class="main-head">Sammlung Bossert</span>
+		
+	</span>
+	<div class="accordion-content">
+		
+
+
+	
+
+
+		<div id="c30374" class="o-cobj o-cobj--default o-cobj--type-text"><div class="s-rte"><p>Diese Sammlung von 199 arabischen, persischen und türkischen Handschriften aus dem 14. bis 19. Jahrhundert verdankt die Albert-Ludwigs-Universität Freiburg einer Schenkung des Altorientalisten Helmut Theodor Bossert (1889−1961). Im Jahr 1958 ließ sich Bossert nach langjährigem Aufenthalt als Professor in Istanbul in Freiburg nieder. Er wurde zum Honorarprofessor ernannt, woraufhin er dem Orientalischen Seminar der Universität seine Sammlung von Handschriften, die er in der Türkei erworben hatte, schenkte. Im Jahr 2017 gingen die Handschriften in den Besitz der Universitätsbibliothek über.</p><p>Die Sammlung wurde von Renate Würsch und Gudrun Schubert in einer 2005 online veröffentlichten Handliste erschlossen. Sie ist auch im <a href="https://katalog.ub.uni-freiburg.de/opac/RDSIndex/Search?lookfor=prnid:134402073&amp;type=allfields&amp;submit=Suchen" target="_blank" class="text-link-internal">Katalog plus&nbsp;nachgewiesen</a></p></div></div>
+	
+
+
+
+
+	</div>
+</div>
+
+<div class="accordion-item" id="c30377">
+	<span class="accordion-head">
+		<span class="main-head">Orientalische Handschriften verschiedener Provenienz</span>
+		
+	</span>
+	<div class="accordion-content">
+		
+
+
+	
+
+
+		<div id="c30376" class="o-cobj o-cobj--default o-cobj--type-text"><div class="s-rte"><p>Hierbei handelt es sich um eine kleinere Gruppe diverser arabischer, osmanischer, hebräischer und koptischer Handschriften sowie eine Palmblatthandschrift, die aus unterschiedlichen Quellen stammen. Einige der Stücke kamen mit dem Nachlass des Alttestamentlers und Orientalisten Johann Leonhard Hug (1765−1846) in die Bibliothek, dem die Universitätsbibliothek Freiburg auch viele abendländische Handschriften zu verdanken hat.</p></div></div>
+	
+
+
+
+
+	</div>
+</div>
+
+<div class="accordion-item" id="c30379">
+	<span class="accordion-head">
+		<span class="main-head">Oriental MAnuscript Resource (OMAR)</span>
+		
+	</span>
+	<div class="accordion-content">
+		
+
+
+	
+
+
+		<div id="c30378" class="o-cobj o-cobj--default o-cobj--type-text"><div class="s-rte"><p>OMAR (Oriental MAnuscript Resource) umfasst Mikrofilme von ca. 2.500 arabischen und Ḥassānīya-Handschriften, die von Ulrich Rebstock, Rainer Oßwald und Tobias Mayer zwischen 1978 und 1997 in Zusammenarbeit mit dem Institut Mauritanien de Recherche Scientifique (IMRS, Nouakchott) in über 300 verschiedenen privaten und öffentlichen Bibliotheken Mauretaniens aufgenommen wurden.&nbsp;</p><p>Durch Digitalisierung der Mikrofilme sind die rund 134.000 Bildseiten der Handschriften in der Datenbank OMAR einsehbar und mit den bibliographischen Metadaten verknüpft.</p></div></div>
+	
+
+
+
+
+	</div>
+</div>
+
+<div class="accordion-item" id="c30381">
+	<span class="accordion-head">
+		<span class="main-head">Kataloge, Literatur</span>
+		
+	</span>
+	<div class="accordion-content">
+		
+
+
+	
+
+
+		<div id="c30380" class="o-cobj o-cobj--default o-cobj--type-text"><div class="s-rte"><ul><li><a href="https://www.qalamos.net/content/collection-wrapper.xed?project=de_25" target="_blank" class="text-link-external">Darstellung der Sammlungen orientalischer Handschriften der UB Freiburg auf Qalamos</a></li><li><a href="https://freidok.uni-freiburg.de/data/1811" target="_blank" class="text-link-external">Schubert, Gudrun; Würsch, Renate: Handschriften des Orientalischen Seminars der Universität Freiburg, Freiburg 2005</a></li><li>Rebstock, Ulrich: Sammlung der arabischen Handschriften in Mauretanien. Kurzbeschreibungen von 2.239 Manuskripteinheiten und Indices, Wiesbaden, 1989.</li><li>Ulrich Rebstock, Ulrich; Oßwald, Rainer; Wuld ʿAbdalqādir, A.: Katalog der arabischen Handschriften in Mauretanien. Beirut: Harrassowitz 1988 (Beiruter Texte und Studien 30)</li></ul></div></div>
+	
+
+
+
+
+	</div>
+</div>
+
+
+
+	</div>
+</div>
+
+				
+		</div>
+		<div class="small-content-col col-md-3 col-sm-4" role="contentinfo" aria-labelledby="rightColLabel">
+			<div class="sr-only" role="heading" aria-level="5" id="rightColLabel">Weiterführende Informationen und Kontakte</div>
+			
+
+
+		<div id="c30397" class="o-cobj o-cobj--default o-cobj--type-list"><div class="vcards-listing"><ul><li class="vcard"><ul><li class="bold" role="heading" aria-level="5" id="abteilung_13">Historische Sammlungen</li><li><span class="sr-only" id="phoneVcard13">Telefonnummer Historische Sammlungen</span><span aria-labelledby="phoneVcard13">+49 761 203 3945</span></li><li><span class="sr-only" id="mailVcard13">E-Mail Historische Sammlungen</span><span aria-labelledby="mailVcard13"><a href="mailto:sammlungen@ub.uni-freiburg.de">sammlungen@ub.uni-freiburg.de</a></span></li></ul></li></ul></div></div>
+	
+
+
+
+
+		<div id="c30391" class="o-cobj o-cobj--default o-cobj--type-shortcut"><a href="https://omar.ub.uni-freiburg.de/" target="_blank" class="simple-link autoheight-grid-element"><span class="link-heading">
+			OMAR
+		</span></a><a href="https://www.qalamos.net/content/index.xed?lang=de" target="_blank" class="simple-link autoheight-grid-element"><span class="link-heading">
+			Qalamos
+		</span></a></div>
+	
+
+
+
+	
+			<a href="https://katalog.ub.uni-freiburg.de/link?expert=az:hs08&amp;source=HOMEPAGE&amp;count=20" target="_blank" class="simple-link autoheight-grid-element">
+				
+	
+	
+		<span class="link-heading">
+			Digitalisate der orientalischen Handschriften 
+		</span>
+	
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+	</div>
+
+		<!--TYPO3SEARCH_end-->
+	</div>
+</div>
+
+<footer id="pageFooter">
+	<div class="container">
+		<nav id="footerNavigation" aria-labelledby="footerNavigation"><ul class="row"><li class="col-sm-3"><span class="nav-title"><a href="/kontakt/">Kontakt</a></span><ul><li><a href="/kontakt/chat/">Chat</a><li><li><a href="/kontakt/kontaktformular/">Kontaktformular</a><li><li><a href="/kontakt/abteilungen-von-a-z/">Abteilungen von A–Z</a><li><li><a href="/kontakt/ansprechpersonen/">Ansprechpersonen</a><li><li><a href="/kontakt/fachreferate/">Fachreferate</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/standorte/">Standorte</a></span><ul><li><a href="/standorte/oeffnungszeiten/">Öffnungszeiten</a><li><li><a href="/standorte/adresse-anfahrt/">Adresse & Anfahrt</a><li><li><a href="/standorte/fachbibliotheken/">Fachbibliotheken</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/rechtliches/">Rechtliches</a></span><ul><li><a href="/rechtliches/barrierefreiheit/">Barrierefreiheit</a><li><li><a href="/rechtliches/benutzungsordnung/">Benutzungsordnung</a><li><li><a href="/rechtliches/datenschutzerklaerung/">Datenschutzerklärung</a><li><li><a href="/rechtliches/gebuehrenordnung/">Gebührenordnung</a><li><li><a href="https://www.ub.uni-freiburg.de/fileadmin/ub/pdf/rechtliches/ab-2025-22.pdf">Hausordnung der Universität</a><li><li><a href="/rechtliches/landeshochschulgesetz/">Landeshochschulgesetz</a><li><li><a href="/rechtliches/nutzungsbedingungen-fuer-digitalisate/">Nutzungsbedingungen für Digitalisate</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/sonstiges/">Sonstiges</a></span><ul><li><a href="/a-bis-z/">A bis Z</a><li><li><a href="/sonstiges/impressum/">Impressum</a><li><li class="target-locked"><a href="/intranet/">Intranet</a></li><li><a href="/sonstiges/ip-adresse/">IP-Adresse</a><li><li><a href="/sonstiges/sitemap/">Sitemap</a><li></ul></li></ul></nav>
+	</div>
+</footer>
+<div id="chatButton"><!-- mibew text link --><a id="mibew-agent-button" title="Chat" alt="Chat" href="https://chat.ub.uni-freiburg.de/chat?locale=de&amp;style=ubfr" rel="nofollow" target="_blank" onclick="Mibew.Objects.ChatPopups['59661f40e237765b'].open();return false;"><i class="fa fa-comments-o" aria-hidden="true"></i></a><script type="text/javascript">(function(){ Mibew.ChatPopup.init({"id":"59661f40e237765b","url":"https:\/\/chat.ub.uni-freiburg.de\/chat?locale=de&style=ubfr","preferIFrame":false,"modSecurity":false,"height":480,"width":640,"resizable":true,"styleLoader":"https:\/\/chat.ub.uni-freiburg.de\/chat\/style\/popup\/ubfr"});})();</script><!-- / mibew text link --></div>
+<script>
+function loadStatus() {
+  var xhttp = new XMLHttpRequest();
+  xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+      document.getElementById("chatButton").style.display = "none";
+    }
+  };
+  xhttp.open("GET", "https://chat.ub.uni-freiburg.de/chatState.txt", true);
+  xhttp.send();
+}
+loadStatus();
+</script>
+
+<div id="instaButton"><!-- insta link --><a id="insta-button" title="Die UB auf Instagram" alt="Die UB auf Instagram" href="https://www.instagram.com/ubfreiburg/" rel="noopener noreferrer" target="_blank"><i><span style="font-family: FontAwesome;"></span></i></a><!-- / insta link --></div>
+
+<div id="hoursButton"><a id="hours-button" title="Öffnungszeiten" alt="Öffnungszeiten" href="/go/zeiten" rel="noopener noreferrer" target="_top"><i class="fa fa-clock-o"></i></a></div>
+
+<span id="toPageTop">
+	<a href="#pageHead" title="Zum Seitenanfang" accesskey="0" aria-label="Zum Seitenanfang">
+		<span class="icon icon-ubfr-arrow-top"></span>
+	</a>
+</span>
+<span id="mediaQueryDetection"></span>
+<script type="text/javascript" src="/js/dist/jquery-ui-1.11.4.custom.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/jquery.mobile-events.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.plugins.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.mediaQueries.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.application.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.controller.min.js?v=0.9.14.7"></script>
+
+
+<!-- Matomo -->
+<script type="text/javascript">
+  var _paq = window._paq || [];
+  _paq.push(["setDoNotTrack", true]);
+  _paq.push(['disableCookies']);
+  _paq.push(['enableHeartBeatTimer', 5]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+
+  function embedTrackingCode() {
+    var u = 'https://analytics.ub.uni-freiburg.de/';
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d = document,
+      g = d.createElement('script'),
+      s = d.getElementsByTagName('script')[0]
+    g.type = 'text/javascript';
+    g.async = true;
+    g.defer = true;
+    g.src = u + 'matomo.js';
+    s.parentNode.insertBefore(g, s);
+  }
+
+  setTimeout(function () {
+    embedTrackingCode();
+  }, 2)
+</script>
+<noscript><p><img src="https://analytics.ub.uni-freiburg.de/matomo.php?idsite=2&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+<!-- End Matomo Code -->
+
+
+<script id="powermail_conditions_container" data-condition-uri="https://www.ub.uni-freiburg.de/suchen-leihen/freiburger-historische-bestaende-digital/orientalische-handschriften/powermail-api/"></script>
+
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Libraries/jquery.datetimepicker.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Libraries/parsley.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Powermail/Tabs.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Powermail/Form.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/ubfr_template_provider/Resources/Public/Dist/js/ubfr-website.main.js?1669372531" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail_cond/Resources/Public/JavaScript/PowermailCondition.min.js?1669372528" type="text/javascript"></script>
+
+
+</body>
+</html>
