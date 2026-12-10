@@ -1,0 +1,56 @@
+{
+  "question": "خلف رابط Brill الدفع هيودّي فين؟",
+  "measured_at": "2026-12-10T01:55:00Z",
+  "verdict_ar": "رابط Brill مش بيودّي لـ subdomain فيه كل الصور مجانًا. المنتج مايكروفيش للبيع. منصة Brill أونلاين (primarysources.brillonline.com) فيها مجموعات تانية مش منجانا برمنغهام. خيط الدفع المفيد للأصل هو خدمة تصوير Cadbury.",
+  "brill_product": {
+    "url": "https://brill.com/display/title/20867",
+    "type": "Microfiche Collection (physical/sale)",
+    "isbn": "978-90-04-21827-7",
+    "agent_fetch": "403 CloudFront from this environment",
+    "leads_to_online_mingana_viewer": false
+  },
+  "hosts_checked": [
+    {
+      "host": "brill.com",
+      "result": "403 to agent"
+    },
+    {
+      "host": "primarysources.brillonline.com",
+      "result": "403; hosts MEMO Leiden/Hungarian etc, not Mingana OLRC paths found"
+    },
+    {
+      "host": "subs.brillonline.com",
+      "result": "403 institutional login portal"
+    },
+    {
+      "host": "ams.brill.com",
+      "result": "403 admin"
+    },
+    {
+      "host": "www.idc.nl",
+      "result": "alive but placeholder 'domain reserved'"
+    },
+    {
+      "host": "idcpublishers.com",
+      "result": "301 -> https://komlog.io/ then 403 challenge"
+    },
+    {
+      "host": "vmr.bham.ac.uk",
+      "result": "DNS empty / dead (old VMR links in ePapers metadata)"
+    },
+    {
+      "host": "vmr-itsee.bham.ac.uk",
+      "result": "DNS empty / dead"
+    }
+  ],
+  "useful_payment_trail_for_originals": {
+    "name": "Cadbury Imaging Services",
+    "url": "https://www.birmingham.ac.uk/facilities/cadbury/imaging-services",
+    "price": "£8 handling + £1 per image/page",
+    "forms": [
+      "https://forms.office.com/e/KAXcfwLAJc",
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=z8oksN7eQUKhXDyX1VPp818ihnTMGj1EsATC6tthGTFURVYzUDNSVFZPVVJRMTRHOE9JSUVSRUkwSC4u"
+    ],
+    "meaning_ar": "ده خيط الدفع اللي ورا الأصل نفسه: تطلب صور أي مخطوط من برمنغهام مقابل فلوس، مش subdomain سري."
+  }
+}
