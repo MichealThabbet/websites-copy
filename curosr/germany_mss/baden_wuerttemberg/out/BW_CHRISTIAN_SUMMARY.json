@@ -1,0 +1,45 @@
+{
+  "state": "Baden-Württemberg",
+  "priority": {
+    "domain": "christian",
+    "order": [
+      "eastern",
+      "western"
+    ]
+  },
+  "libraries_swept": [
+    "bw-01",
+    "bw-02",
+    "bw-03",
+    "bw-04",
+    "bw-05",
+    "bw-06"
+  ],
+  "counts": {
+    "hits_total": 123,
+    "eastern": 31,
+    "christian_unspecified": 20,
+    "western": 72,
+    "errors": 0
+  },
+  "sources_used": [
+    "blb_oai",
+    "europeana",
+    "static_link",
+    "static_page"
+  ],
+  "sources_skipped_known_dead": [
+    "ddb_api_403",
+    "wlb_oai_anubis",
+    "qalamos_botwall",
+    "freiburg_digioai_404",
+    "full_heidelberg_handschriften_oai",
+    "gemini_all_mss_oai_dump"
+  ],
+  "files": {
+    "all": "baden_wuerttemberg/out/BW_CHRISTIAN_HITS.csv",
+    "eastern": "baden_wuerttemberg/out/BW_CHRISTIAN_EASTERN.csv",
+    "western": "baden_wuerttemberg/out/BW_CHRISTIAN_WESTERN.csv"
+  },
+  "errors": []
+}

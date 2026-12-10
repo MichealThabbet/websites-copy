@@ -1,7 +1,7 @@
 # CONTEXT_COMPACT — load this instead of chat history
 
 ## Goal
-Harvest Christian Oriental MSS (Coptic/Syriac/Christian-Arabic/Garshuni/Bohairic/Sahidic/monasteries/saints). Free first. Credit-saving scripts > chat probing.
+Harvest Christian MSS in Germany + Mingana free layer. Domain = all Christian; inside it Eastern first → Western second. Free first. Credit-saving scripts > chat probing.
 
 ## Owner prefs
 Mesho. Arabic OK. Authority=user. No pay pretenses. Save Cursor credits. Batch scripts. Commit/push branch `cursor/mingana-catalog-f603` → PR#1. Work only under `curosr/`.
@@ -17,15 +17,16 @@ Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_
 - Do NOT claim rest is freely downloadable.
 
 ## Germany
+- 16 states order: `germany_mss/STATES_ORDER_AR.md`. Next-session prompt: `germany_mss/NEXT_SESSION_PROMPT_AR.md`.
 - Search dict ~532568 DE terms: `germany_mss/dict/DE_SEARCH_DICT_FULL.txt` (40k was example only).
-- Priority: Christian-general → Eastern → Western.
-- BW CSV 6 libs: `germany_mss/baden_wuerttemberg/BW_LIBRARIES_MUSEUMS.csv`.
+- Priority: Christian domain; Eastern → Western inside it.
+- BW: CSV 6 libs + sweep `baden_wuerttemberg/scripts/sweep_bw_christian.py` → `out/BW_CHRISTIAN_SUMMARY.json` (measured hits in that file).
 - Bayern CSV 22: `germany_mss/bayern/BY_LIBRARIES_MUSEUMS.csv`. Top=BSB München.
 - BSB lesson: MDZ HTML search Anubis-botwalled from cloud IPs. Use `bayern/scripts/sweep_bsb_strong.py` (DDB+Europeana+BSB static+IIIF). Out≈199 rows: `bayern/bsb_mdz/out/BSB_STRONG_CHRISTIAN_ORIENTAL.csv`.
 - CE learning: `docs/solutions/workflow_issues/mdz-anubis-botwall-use-ddb-iiif.md`. AGENTS.md points to `docs/solutions/`.
 
 ## Next
-1. Continue scripted BSB harvest / download free IIIF where allowed.
+1. Session prompt → Berlin (`germany_mss/berlin/`) state-by-state.
 2. Optional: download Mingana 30 free if user says.
 3. Paid rest only via Cadbury/institution — no paywall bypass.
 
