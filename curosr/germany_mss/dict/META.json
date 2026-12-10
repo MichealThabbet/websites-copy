@@ -1,13 +1,21 @@
 {
-  "total_unique_terms": 40000,
-  "target": 40000,
+  "total_unique_terms": 532568,
+  "cap": null,
+  "note": "No hard 40k cap; junk filter only",
   "blocks_premerge": {
     "core": 5560,
-    "saints": 137788,
-    "monasteries": 12538,
-    "bible": 9365,
-    "works": 12062,
+    "saints": 209128,
+    "monasteries": 23690,
+    "bible": 45260,
+    "works": 26910,
     "extra": 4046,
-    "pre_trim_all": 176401
+    "pool": 308860,
+    "with_boost": 533797,
+    "clean": 532568
+  },
+  "files": {
+    "full": "dict/DE_SEARCH_DICT_FULL.txt",
+    "main": "dict/DE_SEARCH_DICT.txt",
+    "optional_40k_slice": "dict/DE_SEARCH_DICT_40K.txt"
   }
 }
