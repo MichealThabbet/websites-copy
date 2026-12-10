@@ -2,3 +2,7 @@ downloads/
 .venv/
 __pycache__/
 *.pyc
+
+# Compound Engineering
+.compound-engineering/*.local.yaml
+.context/compound-engineering/
