@@ -1,0 +1,212 @@
+{
+  "method": "curl_cffi chrome124 impersonation; console-equivalent /display/ link extraction",
+  "robots_sitemaps": [
+    "https://brill.com/sitemap.xml"
+  ],
+  "sitemap_hits": [],
+  "series_products": [
+    {
+      "id": "20867",
+      "page_title": "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts | Brill",
+      "url": "https://brill.com/display/title/20867",
+      "isbn": "978-90-04-21827-7",
+      "fiches": "735",
+      "price_usd": "8,614.00",
+      "is_microfiche": true,
+      "headings": [
+        "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts",
+        "Share link with colleague or librarian"
+      ],
+      "display_links_count": 5
+    },
+    {
+      "id": "20868",
+      "page_title": "Arabic Manuscripts in the OLRC, Birmingham - Islamic Arabic Manuscripts | Brill",
+      "url": "https://brill.com/display/title/20868",
+      "isbn": "978-90-04-21828-4",
+      "fiches": "6305",
+      "price_usd": "73,895.00",
+      "is_microfiche": true,
+      "headings": [
+        "Arabic Manuscripts in the OLRC, Birmingham - Islamic Arabic Manuscripts",
+        "Share link with colleague or librarian"
+      ],
+      "display_links_count": 5
+    },
+    {
+      "id": "20869",
+      "page_title": "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts | Brill",
+      "url": "https://brill.com/display/title/20869",
+      "isbn": "978-90-04-21829-1",
+      "fiches": "2531",
+      "price_usd": "29,663.00",
+      "is_microfiche": true,
+      "headings": [
+        "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts",
+        "Share link with colleague or librarian"
+      ],
+      "display_links_count": 5
+    },
+    {
+      "id": "9789004196407",
+      "page_title": "Arabic Manuscripts in the OLRC, Birmingham",
+      "url": "https://brill.com/display/title/9789004196407",
+      "isbn": "9789004196407",
+      "fiches": "735",
+      "price_usd": null,
+      "is_microfiche": false,
+      "headings": [
+        "Arabic Manuscripts in the OLRC, Birmingham",
+        "Share link with colleague or librarian"
+      ],
+      "display_links_count": 4
+    }
+  ],
+  "note_ar": "20867 صفحة منتج مايكروفيش وليست موسوعة بفصول مداخل قابلة للتصفح. فهرس السلسلة = 3 عناوين تحت package واحد.",
+  "links_by_page": {
+    "20867": [
+      {
+        "title": "Deutsch",
+        "url": "https://brill.com/display/title/20867?language=de",
+        "source": "20867"
+      },
+      {
+        "title": "Login via Institution",
+        "url": "https://brill.com/saml/wayf?target=/display/title/20867",
+        "source": "20867"
+      },
+      {
+        "title": "Islam-Fiche",
+        "url": "https://brill.com/display/title/16094",
+        "source": "20867"
+      },
+      {
+        "title": "Arabic Manuscripts in the SOAS, London",
+        "url": "https://brill.com/display/title/15867",
+        "source": "20867"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts",
+        "url": "https://brill.com/display/title/20869",
+        "source": "20867"
+      }
+    ],
+    "20868": [
+      {
+        "title": "Deutsch",
+        "url": "https://brill.com/display/title/20868?language=de",
+        "source": "20868"
+      },
+      {
+        "title": "Login via Institution",
+        "url": "https://brill.com/saml/wayf?target=/display/title/20868",
+        "source": "20868"
+      },
+      {
+        "title": "Islam-Fiche",
+        "url": "https://brill.com/display/title/16094",
+        "source": "20868"
+      },
+      {
+        "title": "Arabic Manuscripts in the SOAS, London",
+        "url": "https://brill.com/display/title/15867",
+        "source": "20868"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts",
+        "url": "https://brill.com/display/title/20867",
+        "source": "20868"
+      }
+    ],
+    "20869": [
+      {
+        "title": "Deutsch",
+        "url": "https://brill.com/display/title/20869?language=de",
+        "source": "20869"
+      },
+      {
+        "title": "Login via Institution",
+        "url": "https://brill.com/saml/wayf?target=/display/title/20869",
+        "source": "20869"
+      },
+      {
+        "title": "Islam-Fiche",
+        "url": "https://brill.com/display/title/16094",
+        "source": "20869"
+      },
+      {
+        "title": "Arabic Manuscripts in the SOAS, London",
+        "url": "https://brill.com/display/title/15867",
+        "source": "20869"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts",
+        "url": "https://brill.com/display/title/20867",
+        "source": "20869"
+      }
+    ],
+    "9789004196407": [
+      {
+        "title": "Deutsch",
+        "url": "https://brill.com/display/package/9789004196407?language=de",
+        "source": "9789004196407"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts",
+        "url": "https://brill.com/display/title/20867",
+        "source": "9789004196407"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Islamic Arabic Manuscripts",
+        "url": "https://brill.com/display/title/20868",
+        "source": "9789004196407"
+      },
+      {
+        "title": "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts",
+        "url": "https://brill.com/display/title/20869",
+        "source": "9789004196407"
+      }
+    ]
+  },
+  "sitemap_product_locs": [
+    {
+      "url": "https://brill.com/display/title/20867",
+      "title": "Arabic Manuscripts in the OLRC, Birmingham - Christian Arabic Manuscripts"
+    },
+    {
+      "url": "https://brill.com/display/title/20869",
+      "title": "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts"
+    },
+    {
+      "url": "https://brill.com/display/title/20868",
+      "title": "Arabic Manuscripts in the OLRC, Birmingham - Islamic Arabic Manuscripts"
+    }
+  ],
+  "console_equivalent_links_20867": [
+    {
+      "title": "Deutsch",
+      "url": "https://brill.com/display/title/20867?language=de",
+      "source": "20867"
+    },
+    {
+      "title": "Login via Institution",
+      "url": "https://brill.com/saml/wayf?target=/display/title/20867",
+      "source": "20867"
+    },
+    {
+      "title": "Islam-Fiche",
+      "url": "https://brill.com/display/title/16094",
+      "source": "20867"
+    },
+    {
+      "title": "Arabic Manuscripts in the SOAS, London",
+      "url": "https://brill.com/display/title/15867",
+      "source": "20867"
+    },
+    {
+      "title": "Arabic Manuscripts in the OLRC, Birmingham - Syriac Manuscripts",
+      "url": "https://brill.com/display/title/20869",
+      "source": "20867"
+    }
+  ]
+}
