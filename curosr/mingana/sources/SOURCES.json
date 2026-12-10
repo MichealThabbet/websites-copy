@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bham-intro",
+    "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/mingana-collection/introduction",
+    "role": "official totals ~3061; Syriac 660+; Chr Arabic 270",
+    "status": "fetched",
+    "local": "raw/bham_introduction.html"
+  },
+  {
+    "id": "bham-find",
+    "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/mingana-collection/find-out-more",
+    "role": "catalog/access paths; notes full online search incomplete",
+    "status": "fetched",
+    "local": "raw/bham_find_out_more.html"
+  },
+  {
+    "id": "bham-digitized",
+    "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/mingana-collection/digitized-manuscripts",
+    "role": "~70 digitized openly",
+    "status": "fetched",
+    "local": "raw/bham_digitized.html"
+  },
+  {
+    "id": "calmview",
+    "url": "https://calmview.bham.ac.uk/Record.aspx?src=Catalog&id=XMINGANA",
+    "role": "fonds record 3061 manuscripts",
+    "status": "tls_timeout_from_agent"
+  },
+  {
+    "id": "epapers",
+    "url": "https://epapers.bham.ac.uk/view/series/Mingana_Collection.html",
+    "role": "71 digitized images",
+    "status": "fetched",
+    "local": "catalog_full.json"
+  },
+  {
+    "id": "ia-vol1",
+    "url": "https://archive.org/details/MinganaCatalogueOfTheMinganaCollection.I",
+    "role": "Syriac+Garshuni printed catalogue",
+    "status": "downloaded",
+    "local": "catalogs/Mingana_Catalogue_Vol_I_Syriac_Garshuni_text.pdf"
+  },
+  {
+    "id": "ia-vol2",
+    "url": "https://archive.org/details/Book0187Mingana.MinganaII",
+    "role": "Christian Arabic + add Syriac catalogue",
+    "status": "downloaded",
+    "local": "catalogs/Mingana_Catalogue_Vol_II_Christian_Arabic_text.pdf"
+  },
+  {
+    "id": "ia-vol3",
+    "url": "https://archive.org/details/MinganaCatalogueOfTheMinganaCollection.III",
+    "role": "Additional Christian Arabic + Syriac",
+    "status": "downloaded",
+    "local": "catalogs/Mingana_Catalogue_Vol_III_Additional_text.pdf"
+  },
+  {
+    "id": "brill-fiche",
+    "url": "https://brill.com/display/package/9789004196407",
+    "role": "microfiche nearly complete Christian (paid)",
+    "status": "http_403_partial",
+    "local": "raw/brill_mingana.html"
+  },
+  {
+    "id": "manchester-syriac",
+    "url": "https://www.digitalcollections.manchester.ac.uk/collections/syriac",
+    "role": "Rylands Syriac incl. Mingana acquisitions",
+    "status": "fetched",
+    "local": "raw/manchester_syriac.html"
+  },
+  {
+    "id": "manchester-catalogue",
+    "url": "https://library.manchester.ac.uk/rylands/special-collections/search/published-catalogues/syriac-manuscripts/",
+    "role": "Coakley catalogue pointer",
+    "status": "linked"
+  },
+  {
+    "id": "syri-ac",
+    "url": "https://syri.ac/collection/mingana",
+    "role": "digitized Syriac Mingana index",
+    "status": "http_403",
+    "local": "raw/syriac_mingana_collection.html"
+  },
+  {
+    "id": "fihrist",
+    "url": "https://www.fihrist.org.uk/",
+    "role": "union catalogue; Mingana Islamic being added",
+    "status": "not_fully_fetched"
+  }
+]
