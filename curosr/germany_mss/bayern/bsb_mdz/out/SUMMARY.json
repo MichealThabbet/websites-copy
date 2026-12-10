@@ -1,0 +1,10 @@
+{
+  "hits_total": 17,
+  "christian_oriental_focused": 17,
+  "errors": 12,
+  "files": {
+    "csv_all": "bayern/bsb_mdz/out/BSB_MDZ_HITS.csv",
+    "csv_focus": "bayern/bsb_mdz/out/BSB_MDZ_CHRISTIAN_ORIENTAL.csv",
+    "json": "bayern/bsb_mdz/out/BSB_MDZ_HITS.json"
+  }
+}
