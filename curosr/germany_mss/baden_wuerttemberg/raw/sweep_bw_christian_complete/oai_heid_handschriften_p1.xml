@@ -1,0 +1,1249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns='http://www.openarchives.org/OAI/2.0/'><responseDate>2026-12-10T05:47:13Z</responseDate><request verb='ListRecords' metadataPrefix='oai_dc' set='handschriften'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47105</identifier><datestamp>2026-01-07T13:34:37Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Baden, Bestand C, Nr. 15½: Urkunde: Seelgerätsstiftung der Adelheid Ruckelin von Starkenburg zugunsten Kloster Lorschs</dc:title>
+<dc:date>1275</dc:date>
+<dcterms:issued>1275</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_baden_c_nr_15_halb</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471056</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47105</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_baden_c_nr_15_halb/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:43782</identifier><datestamp>2026-01-07T13:34:38Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Baden, Bestand C, Nr. 2: Urkunde: Kloster Lorsch verpfändet seinen Hof zu Wiesloch an die Pfalzgrafen</dc:title>
+<dc:date>1225</dc:date>
+<dcterms:issued>1225</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_baden_c_nr_2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-437824</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.43782</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_baden_c_nr_2/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Benediktiner</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Benedictines</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; König</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; king</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47106</identifier><datestamp>2026-01-07T13:35:57Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Baden, Bestand C, Nr. 37: Urkunde: Übertragung des Patronatsrechts an der Kirche in Wiesloch an Kloster Lorsch</dc:title>
+<dc:date>1293 September 9</dc:date>
+<dcterms:issued>1293 September 9</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_baden_c_nr_37</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471064</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47106</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_baden_c_nr_37/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47107</identifier><datestamp>2026-01-07T13:35:58Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Baden, Bestand C, Nr. 39: Urkunde: Siegfried, genannt Widder, verzichtet auf alle Ansprüche auf den Salzehnten in Wiesloch</dc:title>
+<dc:date>1294 November 14</dc:date>
+<dcterms:issued>1294 November 14</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_baden_c_nr_39</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471073</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47107</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_baden_c_nr_39/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47104</identifier><datestamp>2026-01-07T13:36:32Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Hessen-Darmstadt, Nr. 2: Urkunde: Vergleich zwischen Kloster Lorsch und Konrad von Lichtenstein</dc:title>
+<dc:date>1256 November 27</dc:date>
+<dcterms:issued>1256 November 27</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_hessen_darmstadt_nr_2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471047</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47104</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_hessen_darmstadt_nr_2/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; streitende Partei</dc:subject>
+<dc:subject>Archivum Laureshamense; status; disputing party</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47109</identifier><datestamp>2026-01-07T13:36:33Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Mainz, Nr. 4: Urkunde: Forderungen der Pfalzgrafen gegenüber dem Mainzer Erzbischof</dc:title>
+<dc:date>1344 April</dc:date>
+<dcterms:issued>1344 April</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_mainz_nr_4</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471098</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47109</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_mainz_nr_4/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47108</identifier><datestamp>2026-01-07T13:36:54Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Mainz, Nr. 7: Urkunde: Auszüge aus dem Lorscher Codex über Privilegien des Klosters Lorsch</dc:title>
+<dc:date>1344</dc:date>
+<dcterms:issued>1344</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_mainz_nr_7</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471082</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47108</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_mainz_nr_7/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47112</identifier><datestamp>2026-01-07T13:35:52Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Oberamt Germersheim, Nr. 385: Urkunde: Bestätigung von Königsurkunden zu Rechten des Wormser Hochstifts</dc:title>
+<dc:date>1454 Januar 19</dc:date>
+<dcterms:issued>1454 Januar 19</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_oberamt_germersheim_nr_385</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471127</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47112</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_oberamt_germersheim_nr_385/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Handlungsgegenstand</dc:subject>
+<dc:subject>Archivum Laureshamense; status; object of transaction</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Benediktiner</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Benedictines</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; König</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; king</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47113</identifier><datestamp>2026-01-07T13:36:35Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Oberamt Germersheim, Nr. 489: Urkunde: Kloster Lorsch überträgt dem Pfalzgrafen den durch Handschuhsheim verlaufenden Graben</dc:title>
+<dc:date>1472 August 7</dc:date>
+<dcterms:issued>1472 August 7</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_oberamt_germersheim_nr_489</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471136</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47113</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_oberamt_germersheim_nr_489/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47114</identifier><datestamp>2026-01-07T13:36:55Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Oberamt Germersheim, Nr. 601: Urkunde: Abrede im Streit um den Wein- und Fruchtzehnten zu Neu-Wiesloch</dc:title>
+<dc:date>1497 Juni 12</dc:date>
+<dcterms:issued>1497 Juni 12</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_oberamt_germersheim_nr_601</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471147</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47114</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_oberamt_germersheim_nr_601/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; streitende Partei</dc:subject>
+<dc:subject>Archivum Laureshamense; status; disputing party</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47115</identifier><datestamp>2026-01-07T13:35:58Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Oberamt Germersheim, Nr. 604: Urkunde: Gültverschreibung des Ehepaars Albrecht gegenüber dem Kloster Lorsch</dc:title>
+<dc:date>1497 Februar 25</dc:date>
+<dcterms:issued>1497 Februar 25</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_oberamt_germersheim_nr_604</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471155</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47115</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_oberamt_germersheim_nr_604/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47110</identifier><datestamp>2026-01-07T13:34:38Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Oberamt Heidelberg, Nr. 1: Urkunde: Schiedsspruch im Streit zwischen Kurmainz und Kurpfalz</dc:title>
+<dc:date>1344 Mai 29</dc:date>
+<dcterms:issued>1344 Mai 29</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_oberamt_heidelberg_nr_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471107</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47110</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_oberamt_heidelberg_nr_1/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47103</identifier><datestamp>2026-01-07T13:34:38Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Herrschaft Weinsberg, Löwenstein u.a., Nr. 1: Urkunde: Vergleich zwischen Kurmainz und Kurpfalz hinsichtlich der Rechte am Kloster Lorsch</dc:title>
+<dc:date>1247 September 4</dc:date>
+<dcterms:issued>1247 September 4</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_weinsberg_loewenstein_nr_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471033</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47103</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_weinsberg_loewenstein_nr_1/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Vakanz</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; vacancy</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47111</identifier><datestamp>2026-01-07T13:36:34Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Herrschaft Weinsberg, Löwenstein u.a., Nr. 20: Urkunde: Auf Betreiben König Wenzels angefertigte Urkundenabschriften</dc:title>
+<dc:date>1380 November 15</dc:date>
+<dcterms:issued>1380 November 15</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_weinsberg_loewenstein_nr_20</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471110</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47111</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_weinsberg_loewenstein_nr_20/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47116</identifier><datestamp>2026-01-07T13:36:03Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Herrschaft Weinsberg, Löwenstein u.a., Nr. 57: Urkunde: Weistum über die Rechte am Wildbann im Einhäuser Wald</dc:title>
+<dc:date>1476 Januar 12</dc:date>
+<dcterms:issued>1476 Januar 12</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_weinsberg_loewenstein_nr_57</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471162</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47116</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_weinsberg_loewenstein_nr_57/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; politischer Bezug</dc:subject>
+<dc:subject>Archivum Laureshamense; status; political context</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47117</identifier><datestamp>2026-01-07T13:35:59Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Herrschaft Weinsberg, Löwenstein u.a., Nr. 79: Urkunde: Vergleich zwischen dem Ehepaar Rheynhart und Kloster Lorsch</dc:title>
+<dc:date>1526 März 5</dc:date>
+<dcterms:issued>1526 März 5</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_weinsberg_loewenstein_nr_79</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471179</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47117</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_weinsberg_loewenstein_nr_79/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:47118</identifier><datestamp>2026-01-07T13:35:53Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Geheimes Hausarchiv, Mannheimer Urkunden, Herrschaft Weinsberg, Löwenstein u.a., Nr. 85: Urkunde: Gültverschreibung des Ehepaars Keil gegenüber dem Kloster Lorsch</dc:title>
+<dc:date>1553 Dezember 6</dc:date>
+<dcterms:issued>1553 Dezember 6</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ga_mu_weinsberg_loewenstein_nr_85</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-471187</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.47118</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ga_mu_weinsberg_loewenstein_nr_85/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:41367</identifier><datestamp>2026-01-07T13:36:35Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Rheinpfälzer Urkunden, Nr. 1485: Urkunde: Befehl Heinrichs (VII.), die Brüder des Hofes Marbach nicht zu behindern</dc:title>
+<dc:date>1223</dc:date>
+<dcterms:issued>1223</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ru_1485</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-413677</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.41367</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ru_1485/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Zeuge</dc:subject>
+<dc:subject>Archivum Laureshamense; status; witness</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Benediktiner</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Benedictines</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; König</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; king</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:41364</identifier><datestamp>2026-01-07T13:36:04Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Rheinpfälzer Urkunden, Nr. 1489 A: Urkunde: Kloster Schönau verkauft zwei Höfe in Wattenheim an Kloster Lorsch</dc:title>
+<dc:date>1397 November 16</dc:date>
+<dcterms:issued>1397 November 16</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ru_1489_a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-413640</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.41364</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ru_1489_a/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:41365</identifier><datestamp>2026-01-07T13:36:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Rheinpfälzer Urkunden, Nr. 1489 B: Urkunde: Bevollmächtigung des Abtes von Kloster Eußerthal, Kloster Schönau beim Verkauf zweier Höfe zu unterstützen</dc:title>
+<dc:date>1397 Oktober 26</dc:date>
+<dcterms:issued>1397 Oktober 26</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ru_1489_b</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-413655</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.41365</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ru_1489_b/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:41366</identifier><datestamp>2026-01-07T13:36:34Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>München, Bayerisches Hauptstaatsarchiv, Rheinpfälzer Urkunden, Nr. 1489 C: Urkunde: Bewilligung für Kloster Schönau zum Verkauf von zwei Höfen</dc:title>
+<dc:date>1397 Oktober 17</dc:date>
+<dcterms:issued>1397 Oktober 17</dcterms:issued>
+<dc:rights>http://creativecommons.org/licenses/by-sa/4.0/deed.de</dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/bhsa_ru_1489_c</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-413661</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.41366</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/bhsa_ru_1489_c/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32908</identifier><datestamp>2026-01-07T13:50:19Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 1111: Urkunde: Belehnung des Hans von Itzlingen mit Gütern und Rechten in Berwangen</dc:title>
+<dc:date>1427 Dezember 26</dc:date>
+<dcterms:issued>1427 Dezember 26</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_1111</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329087</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32908</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_1111/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32901</identifier><datestamp>2026-01-07T13:45:44Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 1403: Urkunde: Kloster Lorsch übergibt dem Kanoniker Werner den Zehnten in Damm</dc:title>
+<dc:date>1262 März 21</dc:date>
+<dcterms:issued>1262 März 21</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_1403</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329013</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32901</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_1403/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32904</identifier><datestamp>2026-01-07T13:51:24Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 1404: Urkunde: Ulrich von Steinach bestätigt den Verkauf von 2 Anteilen am Zehnten zu Damm an den Kanoniker Werner</dc:title>
+<dc:date>1286 November 13</dc:date>
+<dcterms:issued>1286 November 13</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_1404</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329049</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32904</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_1404/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32907</identifier><datestamp>2026-01-07T13:45:45Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 1551: Urkunde: Gültverschreibung gegenüber den Geistlichen auf dem Heiligenberg bei Handschuhsheim</dc:title>
+<dc:date>1421 Mai 28</dc:date>
+<dcterms:issued>1421 Mai 28</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_1551</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329076</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32907</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_1551/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32905</identifier><datestamp>2026-01-07T13:43:49Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 1726: Urkunde: Vergleich zwischen Kloster Lorsch und Johann II. von Hirschhorn</dc:title>
+<dc:date>1294 August 28</dc:date>
+<dcterms:issued>1294 August 28</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_1726</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329053</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32905</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_1726/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; streitende Partei</dc:subject>
+<dc:subject>Archivum Laureshamense; status; disputing party</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32917</identifier><datestamp>2026-01-07T13:45:45Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2212: Urkunde: Beglaubigung des Kaufs der Schaffnerei zu Handschuhsheim durch Friedrich von Wasen</dc:title>
+<dc:date>1493 August 2</dc:date>
+<dcterms:issued>1493 August 2</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2212</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329172</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32917</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2212/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32927</identifier><datestamp>2026-01-07T13:50:19Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2226: Urkunde: Verleihung eines Weingartens an das Ehepaar Mack in Handschuhsheim</dc:title>
+<dc:date>1574 August 16</dc:date>
+<dcterms:issued>1574 August 16</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2226</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329279</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32927</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2226/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32928</identifier><datestamp>2026-01-07T13:41:57Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2228: Urkunde: Erbkauf des Ehepaars Schlicksupp von einem Weingarten vom Waisenhaus Handschuhsheim</dc:title>
+<dc:date>1594 April 5</dc:date>
+<dcterms:issued>1594 April 5</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2228</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329288</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32928</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2228/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Waisenhaus Handschuhsheim</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Handschuhsheim orphanage</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32924</identifier><datestamp>2026-01-07T13:50:20Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2230: Urkunde: Erbbestandsverleihung des Waisenhauses Handschuhsheim an das Ehepaar Schmidt</dc:title>
+<dc:date>1599 August 20</dc:date>
+<dcterms:issued>1599 August 20</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2230</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329240</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32924</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2230/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Waisenhaus Handschuhsheim</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Handschuhsheim orphanage</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32925</identifier><datestamp>2026-01-07T13:43:36Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2233: Urkunde: Erbpachtverleihung des Waisenhauses Handschuhsheim zugunsten der Ehepaare Rörich und Schlicksupp</dc:title>
+<dc:date>1600 März 27</dc:date>
+<dcterms:issued>1600 März 27</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2233</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329251</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32925</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2233/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Waisenhaus Handschuhsheim</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Handschuhsheim orphanage</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32929</identifier><datestamp>2026-01-07T13:43:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2234: Urkunde: Erbbestandsverleihung des Ehepaars Artz zu Handschuhsheim</dc:title>
+<dc:date>1602 Mai 14</dc:date>
+<dcterms:issued>1602 Mai 14</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2234</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329295</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32929</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2234/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32914</identifier><datestamp>2026-01-07T13:43:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2240: Urkunde: Das Ehepaar Schuwermann tauscht das Unterpfand eines ewigen Zinses</dc:title>
+<dc:date>1456 Juni 27</dc:date>
+<dcterms:issued>1456 Juni 27</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2240</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329140</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32914</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2240/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; tauschende Partei</dc:subject>
+<dc:subject>Archivum Laureshamense; status; exchanging party</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32915</identifier><datestamp>2026-01-07T13:43:49Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2242: Urkunde: Kloster Lorsch gibt den Augustiner-Chorfrauen zu Handschuhsheim ein Gut in Erbbestand</dc:title>
+<dc:date>1483 Februar 22</dc:date>
+<dcterms:issued>1483 Februar 22</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2242</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329152</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32915</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2242/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32912</identifier><datestamp>2026-01-07T13:45:46Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2249: Urkunde: Güterverkauf des Ehepaars Hund an das Heidelberger Heiliggeiststift</dc:title>
+<dc:date>1450 September 7</dc:date>
+<dcterms:issued>1450 September 7</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2249</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329121</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32912</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2249/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32930</identifier><datestamp>2021-07-21T12:41:30Z</datestamp><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2253: Urkunde: Kloster Schönau leiht von Peter Teschenmacher, Bürger zu Heidelberg, 400 Gulden Kapital und verpfändet dafür seinen Klosterhof zu Handschuhsheim</dc:title>
+<dc:date>1527 Februar 25</dc:date>
+<dcterms:issued>1527 Februar 25</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_43_nr_2253</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329301</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/gla_bestand_43_nr_2253/manifest.json</dc:hasFormat>
+<dc:language>x-unknown</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Urkunden</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32923</identifier><datestamp>2026-01-07T13:43:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2254: Urkunde: Gültverschreibung der Eheleute Heidenstengell und Geiß zugunsten des Waisenhauses Handschuhsheim</dc:title>
+<dc:date>1589 April 23</dc:date>
+<dcterms:issued>1589 April 23</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_2254</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329235</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32923</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_2254/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Waisenhaus Handschuhsheim</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Handschuhsheim orphanage</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32931</identifier><datestamp>2021-07-21T12:42:23Z</datestamp><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 2432: Urkunde: Die Geistliche Güteradministration gibt 2 Morgen und 3 Viertel Weingarten in Heidelberger Gemarkung in Erbbestand</dc:title>
+<dc:date>1544 Januar 26</dc:date>
+<dcterms:issued>1544 Januar 26</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/gla_bestand_43_nr_2432</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329312</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/gla_bestand_43_nr_2432/manifest.json</dc:hasFormat>
+<dc:language>x-unknown</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Urkunden</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32906</identifier><datestamp>2026-01-07T13:43:50Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 3266: Urkunde: Gülte des Johann von Schöllenbach zugunsten der Deutschordenskommende Weinheim</dc:title>
+<dc:date>1364 März 29</dc:date>
+<dcterms:issued>1364 März 29</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_3266</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329065</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32906</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_3266/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32918</identifier><datestamp>2026-01-07T13:45:46Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 3267: Urkunde: Schlichtung im Streit zwischen der Deutschordenskommende Weinheim und den Familienstämmen Walbar und Ritter</dc:title>
+<dc:date>1494 März 12</dc:date>
+<dcterms:issued>1494 März 12</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_3267</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329183</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32918</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_3267/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32921</identifier><datestamp>2026-01-07T13:50:21Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 3268: Urkunde: Beschreibung der Güter, von denen eine bestimmte Gülte an die Deutschordenskommende Weinheim zu entrichten ist</dc:title>
+<dc:date>1523 Juli 26</dc:date>
+<dcterms:issued>1523 Juli 26</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_3268</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329216</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32921</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_3268/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Anrainer</dc:subject>
+<dc:subject>Archivum Laureshamense; status; adjoining owner</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32922</identifier><datestamp>2026-01-07T13:45:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 3275: Urkunde: Kloster Lorsch gibt dem Ehepaar Starck ein Gut in Erbbestand</dc:title>
+<dc:date>1544 Oktober 26</dc:date>
+<dcterms:issued>1544 Oktober 26</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_3275</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329228</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32922</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_3275/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32847</identifier><datestamp>2026-01-07T13:45:47Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 4166: Urkunde: Kloster Lorsch verkauft sein Gut zu Muckensturm an Kloster Schönau</dc:title>
+<dc:date>1222 Mai 20</dc:date>
+<dcterms:issued>1222 Mai 20</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_4166</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-328476</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32847</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_4166/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Benediktiner</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Benedictines</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; König</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; king</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32899</identifier><datestamp>2026-01-07T13:45:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 4825: Urkunde: Ottilie Ruckelin von Bensheim verkauft ihre Güter in Schar an Kloster Schönau</dc:title>
+<dc:date>1224 Februar 12</dc:date>
+<dcterms:issued>1224 Februar 12</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_4825</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-328990</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32899</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_4825/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Benediktiner</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Benedictines</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; König</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; king</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32902</identifier><datestamp>2026-01-07T13:43:50Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 4826: Urkunde: Vergleich zwischen den Klöstern Lorsch und Schönau wegen der Güter zu Schar</dc:title>
+<dc:date>1268 Juni 19</dc:date>
+<dcterms:issued>1268 Juni 19</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_4826</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329023</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32902</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_4826/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; streitende Partei</dc:subject>
+<dc:subject>Archivum Laureshamense; status; disputing party</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32913</identifier><datestamp>2026-01-07T13:45:42Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 5464: Urkunde: Das Ehepaar Buwer kauft von Peter von Weinheim eine Wiese</dc:title>
+<dc:date>1451 Dezember 11</dc:date>
+<dcterms:issued>1451 Dezember 11</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_5464</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329131</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32913</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_5464/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Nennung des Klosters Lorsch</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (vor 1567); Additional charters; Mentioning of Lorsch Monastery</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32926</identifier><datestamp>2026-01-07T13:51:24Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 5469: Urkunde: Waisenhaus Handschuhsheim verkauft Acker an Weinheimer Ehepaar Albrecht</dc:title>
+<dc:date>1604 Dezember 11</dc:date>
+<dcterms:issued>1604 Dezember 11</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_5469</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329260</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32926</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_5469/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Schaffnerei Lorsch (nach 1567); Waisenhaus Handschuhsheim</dc:subject>
+<dc:subject>Archivum Laureshamense; Administration of Lorsch estates (after 1567); Handschuhsheim orphanage</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Nennung</dc:subject>
+<dc:subject>Archivum Laureshamense; status; mentioning</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32916</identifier><datestamp>2026-01-07T13:51:26Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 5609: Urkunde: Kloster Lorsch verpachtet dem Ehepaar Richmann den Wittumhof zu Wiesloch</dc:title>
+<dc:date>1487</dc:date>
+<dcterms:issued>1487</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_5609</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329162</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32916</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_5609/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurpfalz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of the Palatinate</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32909</identifier><datestamp>2026-01-07T13:43:36Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 5626: Urkunde: Kloster Lorsch erteilt Schwarz Reinhard von Sickingen die Zustimmung zur Stiftung eines Altars in der Pfarrkirche zu Wiesloch</dc:title>
+<dc:date>1428 Mai 15</dc:date>
+<dcterms:issued>1428 Mai 15</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_5626</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329099</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32909</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_5626/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Weitere Urkunden; Thematisch wichtige Urkunden</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Additional charters; Significant charters</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Aussteller</dc:subject>
+<dc:subject>Archivum Laureshamense; status; issuer</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32911</identifier><datestamp>2026-01-07T13:51:27Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung55</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Karlsruhe, Generallandesarchiv, Bestand 43, Nr. 5634: Urkunde: Erlaubnis zur Umwandlung von 40 Morgen Acker in Wiesen in Wiesloch</dc:title>
+<dc:date>1445 Mai 28</dc:date>
+<dcterms:issued>1445 Mai 28</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://archivum-laureshamense-digital.de/view/gla_bestand_43_nr_5634</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329119</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32911</dc:identifier>
+<dc:hasFormat>https://archivum-laureshamense-digital.de/view/iiif/gla_bestand_43_nr_5634/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Charter</dc:type>
+<dc:isPartOf>Virtuelles Archiv</dc:isPartOf>
+<dc:isPartOf>Eintrag im Onlinefindbuch des GLA</dc:isPartOf>
+<dc:isPartOf>Nutzungsbedingungen</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Archivum Laureshamense – digital: Lorsch - Archiv</dc:isPartOf>
+<dc:subject>Archivum Laureshamense; Kloster Lorsch (vor 1567); Archiv</dc:subject>
+<dc:subject>Archivum Laureshamense; Lorsch Monastery (before 1567); Archive</dc:subject>
+<dc:subject>Archivum Laureshamense; Status; Empfänger</dc:subject>
+<dc:subject>Archivum Laureshamense; status; beneficiary</dc:subject>
+<dc:subject>Archivum Laureshamense; Ordenszugehörigkeit; Prämonstratenser</dc:subject>
+<dc:subject>Archivum Laureshamense; religious affiliation; Premonstratensians</dc:subject>
+<dc:subject>Archivum Laureshamense; Herrschaftliche Zugehörigkeit; Kurmainz</dc:subject>
+<dc:subject>Archivum Laureshamense; lordship; Electorate of Mainz</dc:subject>
+</oai_dc:dc></metadata></record><resumptionToken>metadataPrefix:oai_dc!set:handschriften!start:50</resumptionToken></ListRecords></OAI-PMH>

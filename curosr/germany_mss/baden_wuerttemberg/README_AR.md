@@ -4,22 +4,26 @@
 النطاق: **الاتجاه المسيحي كله**.  
 داخله: **شرقي أولًا → غربي ثانيًا**.
 
+## قاعدة الكمال
+ممنوع سقف صفحات اصطناعي. القناة المتاحة تُستنفد للنهاية، أو التشغيل يُعلَّم `incomplete` ويفشل.
+
 ## الناتج
-- `BW_LIBRARIES_MUSEUMS.csv` — الجهات المؤكدة (6)
-- `BW_EXCLUDED.csv` — المستبعد/المؤجّل
-- `scripts/sweep_bw_christian.py` — كنس مسيحي حي
-- `out/BW_CHRISTIAN_HITS.csv` · `BW_CHRISTIAN_EASTERN.csv` · `BW_CHRISTIAN_WESTERN.csv` · `BW_CHRISTIAN_SUMMARY.json`
+- `BW_LIBRARIES_MUSEUMS.csv` — 6 جهات مؤكدة
+- `BW_EXCLUDED.csv` — مستبعد/مؤجّل
+- `scripts/sweep_bw_christian.py` — كنس مسيحي كامل للقنوات المتاحة
+- `out/BW_CHRISTIAN_HITS.csv` · EASTERN · WESTERN · SUMMARY · RESUME · JSONL
 
-## ملخص سريع للمؤسسات
-| جهة | شرقي؟ | غربي؟ |
-|---|---|---|
-| UB Freiburg | قبطي مؤكد + Orient | نعم |
-| UB Tübingen | أرمني/أثيوبي/آرامي/عربي كبير | نعم |
-| WLB Stuttgart | Orient ~250 + أثيوبي/أرمني | كنز غربي ضخم |
-| UB Heidelberg Orient | 526 Orient (خلط؛ مش كله مسيحي) | مجموعات غربية منفصلة |
-| BLB Karlsruhe | Orient صغير | غربي مهم |
-| Diözesanbibliothek Rottenburg | لا | مخطوطات مسيحية وسيطة |
+## قياس آخر تشغيل (حي)
+انظر `out/BW_CHRISTIAN_SUMMARY.json`:
+- BLB `blbhs`: scanned 2850 / kept مسيحي داخل الملخص
+- Heidelberg `handschriften` + sets Orient/Palatina/…: scanned إلى النهاية
+- Europeana: ترقيم start=1 للنهاية (سقف API التجريبي ≈1000 لكل استعلام إن وُجد)
 
-## مصادر السكربت (مقاسة)
-شغّال: صفحات CSV · Europeana · BLB OAI محدود.  
-ميت من السحابة: DDB 403 · WLB OAI Anubis · Qalamos جدار · Freiburg digioai 404.
+## OAI المسدود من السحابة (مش إخفاء)
+| جهة | السبب |
+|---|---|
+| WLB Stuttgart | Anubis |
+| Tübingen OpenDigi | timeout |
+| Freiburg digioai | 404 |
+
+لهذه الثلاث: صفحة CSV + Europeana فقط إلى الاستنفاد.

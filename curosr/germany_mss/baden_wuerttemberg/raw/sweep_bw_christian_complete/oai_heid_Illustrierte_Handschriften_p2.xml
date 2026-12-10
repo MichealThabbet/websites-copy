@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T05:47:12Z</responseDate><request resumptionToken='metadataPrefix:oai_dc!set:Illustrierte_Handschriften!start:50' verb='ListRecords'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3026</identifier><datestamp>2026-12-09T13:12:58Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 691: Kalender ∙ Astrologische Texte und Tabellen</dc:title>
+<dc:date>um 1450-1464</dc:date>
+<dcterms:issued>um 1450-1464</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg691</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-30266</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3026</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg691/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2217</identifier><datestamp>2026-12-09T13:13:17Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung1</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Johannes &lt;von Tepl&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 76: Der Ackermann aus Böhmen</dc:title>
+<dc:date>um 1470</dc:date>
+<dcterms:issued>um 1470</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg76</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-22172</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2217</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg76/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Oberdeutsche Bilderhandschriften aus der Bibliotheca Palatina</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:594</identifier><datestamp>2026-12-09T13:13:07Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 761: Medizinische Rezeptsammlungen</dc:title>
+<dc:date>drittes Drittel 16. Jh.</dc:date>
+<dcterms:issued>drittes Drittel 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg761</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-5945</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.594</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg761/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2618</identifier><datestamp>2026-12-09T13:13:17Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 774: Spruchdichtung ∙ Nachrichten</dc:title>
+<dc:date>um 1555</dc:date>
+<dcterms:issued>um 1555</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg774</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-26188</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2618</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg774/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:651</identifier><datestamp>2026-12-09T13:12:58Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Schradin, Johann</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 775: Expostulation Deutschlands gegen Kaiser Karl V. 1546 ∙ Nachrichten</dc:title>
+<dc:date>um 1555</dc:date>
+<dcterms:issued>um 1555</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg775</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-6514</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.651</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg775/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:652</identifier><datestamp>2026-12-09T13:13:21Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 776: Nachrichten ∙ Berichte über den Tod von Georg Martinuzzi, Eduard VI., John Dudley und Juan Diaz</dc:title>
+<dc:date>um 1555</dc:date>
+<dcterms:issued>um 1555</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg776</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-6526</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.652</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg776/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1533</identifier><datestamp>2026-12-09T13:13:26Z</datestamp><setSpec>Illustrierte_Handschriften</setSpec><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 777: Berichte und Dichtung über Herzog Johann Friedrich I. von Sachsen</dc:title>
+<dc:date>um 1555</dc:date>
+<dcterms:issued>um 1555</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg777</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15333</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1533</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg777/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Illustrierte Handschriften</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken /></ListRecords></OAI-PMH>

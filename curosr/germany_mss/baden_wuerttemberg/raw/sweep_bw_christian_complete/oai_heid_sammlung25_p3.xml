@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd' xmlns='http://www.openarchives.org/OAI/2.0/'><responseDate>2026-12-10T05:46:46Z</responseDate><request resumptionToken='metadataPrefix:oai_dc!set:sammlung25!start:100' verb='ListRecords'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19587</identifier><datestamp>2023-09-21T14:32:21Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Wilpert, Joseph</dc:creator>
+<dc:title>Die gottgeweihten Jungfrauen in den ersten Jahrhunderten der Kirche: nach den patristischen Quellen und den Grabdenkmälern dargestellt</dc:title>
+<dc:date>1892</dc:date>
+<dcterms:issued>1892</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1892</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-195876</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19587</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1892/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1362</identifier><datestamp>2023-09-21T14:27:50Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Wilpert, Joseph</dc:creator>
+<dc:title>Die Gewandung der Christen in den ersten Jahrhunderten: vornehmlich nach den Katakomben-Malereien dargestellt</dc:title>
+<dc:date>1898</dc:date>
+<dcterms:issued>1898</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1898</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13621</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1362</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1898/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1339</identifier><datestamp>2023-09-21T14:35:51Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Die Malereien der Katakomben Roms</dc:title>
+<dc:date>1903</dc:date>
+<dcterms:issued>1903</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1903</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13396</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1339</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1903/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1340</identifier><datestamp>2026-01-07T14:13:26Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Die Malereien der Katakomben Roms: Die Malereien der Katakomben Roms</dc:title>
+<dc:date>1903</dc:date>
+<dcterms:issued>1903</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1903a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13408</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1340</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1903a/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2010</identifier><datestamp>2023-09-21T14:32:23Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Wilpert, Joseph  [Hrsg.]</dc:creator>
+<dc:title>Die Malereien der Katakomben Roms</dc:title>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1903ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20104</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2010</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1903ga/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1403</identifier><datestamp>2026-01-07T14:08:28Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Die römischen Mosaiken und Malereien der kirchlichen Bauten vom IV. bis XIII. Jahrhundert: Text: 1. Hälfte</dc:title>
+<dc:date>1916</dc:date>
+<dcterms:issued>1916</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1916bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-14032</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1403</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1916bd1/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1404</identifier><datestamp>2026-01-07T14:16:03Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Die römischen Mosaiken und Malereien der kirchlichen Bauten vom IV. bis XIII. Jahrhundert: Text: 2. Hälfte</dc:title>
+<dc:date>1916</dc:date>
+<dcterms:issued>1916</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1916bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-14046</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1404</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1916bd2/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1405</identifier><datestamp>2026-01-07T14:13:32Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Die römischen Mosaiken und Malereien der kirchlichen Bauten vom IV. bis XIII. Jahrhundert: Tafeln: Mosaiken</dc:title>
+<dc:date>1916</dc:date>
+<dcterms:issued>1916</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1916bd3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-14059</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1405</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1916bd3/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1406</identifier><datestamp>2026-01-07T14:17:40Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Die römischen Mosaiken und Malereien der kirchlichen Bauten vom IV. bis XIII. Jahrhundert: Tafeln: Malereien</dc:title>
+<dc:date>1916</dc:date>
+<dcterms:issued>1916</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1916bd4</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-14066</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1406</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1916bd4/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1402</identifier><datestamp>2023-09-21T14:25:26Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Wilpert, Joseph [Hrsg.]</dc:creator>
+<dc:title>Die römischen Mosaiken und Malereien der kirchlichen Bauten vom IV. bis XIII. Jahrhundert</dc:title>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1916ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-14026</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1402</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1916ga/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1341</identifier><datestamp>2026-01-07T14:08:34Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>I sarcofagi Cristiani Antichi: Testo</dc:title>
+<dc:date>1929</dc:date>
+<dcterms:issued>1929</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1929</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13410</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1341</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1929/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1342</identifier><datestamp>2026-01-07T14:15:18Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>I sarcofagi Cristiani Antichi: Tavole</dc:title>
+<dc:date>1929</dc:date>
+<dcterms:issued>1929</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1929a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13427</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1342</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1929a/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2011</identifier><datestamp>2023-09-21T14:27:36Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Wilpert, Joseph</dc:creator>
+<dc:title>I sarcofagi Cristiani Antichi</dc:title>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1929ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20113</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2011</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1929ga/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1363</identifier><datestamp>2023-09-21T14:35:54Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Wilpert, Joseph</dc:creator>
+<dc:title>Erlebnisse und Ergebnisse im Dienste der christlichen Archäologie: Rückblick auf eine fünfundvierzigjährige wissenschaftliche Tätigkeit in Rom</dc:title>
+<dc:date>1930</dc:date>
+<dcterms:issued>1930</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1930</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13636</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1363</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1930/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2081</identifier><datestamp>2026-01-07T14:11:04Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>I sarcofagi Cristiani Antichi: Testo</dc:title>
+<dc:date>1932</dc:date>
+<dcterms:issued>1932</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1932</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20811</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2081</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1932/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2082</identifier><datestamp>2026-01-07T14:17:41Z</datestamp><setSpec>Archaeologische_Literatur</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>I sarcofagi Cristiani Antichi: Tavole</dc:title>
+<dc:date>1932</dc:date>
+<dcterms:issued>1932</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1932a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20821</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2082</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1932a/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Archäologische Literatur</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2083</identifier><datestamp>2026-01-07T14:13:33Z</datestamp><setSpec>Archaeologische_Literatur</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>I sarcofagi Cristiani Antichi: Supplemento</dc:title>
+<dc:date>1936</dc:date>
+<dcterms:issued>1936</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wilpert1936</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20836</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2083</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wilpert1936/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Archäologische Literatur</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25054</identifier><datestamp>2026-01-07T14:16:21Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Altchristliche und byzantinische Kunst: Die altchristliche Kunst von ihren Anfängen bis zur Mitte des ersten Jahrtausends</dc:title>
+<dc:date>1914</dc:date>
+<dcterms:issued>1914</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wulff1914bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-250549</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25054</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wulff1914bd1/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Handbuch der Kunstwissenschaft</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25055</identifier><datestamp>2026-01-07T14:17:35Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Altchristliche und byzantinische Kunst: Die byzantinische Kunst von der ersten Blüte bis zu ihrem Ausgang</dc:title>
+<dc:date>1914</dc:date>
+<dcterms:issued>1914</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wulff1914bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-250558</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25055</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wulff1914bd2/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Handbuch der Kunstwissenschaft</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25053</identifier><datestamp>2023-09-21T14:22:38Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Wulff, Oskar</dc:creator>
+<dc:title>Handbuch der Kunstwissenschaft: Altchristliche und byzantinische Kunst</dc:title>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wulff1914ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-250536</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25053</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wulff1914ga/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25056</identifier><datestamp>2026-01-07T14:17:38Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Altchristliche und byzantinische Kunst: Bibliographisch-kritischer Nachtrag</dc:title>
+<dc:date>[1939]</dc:date>
+<dcterms:issued>[1939]</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/wulff1939bd3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-250566</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25056</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/wulff1939bd3/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Handbuch der Kunstwissenschaft</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken /></ListRecords></OAI-PMH>
