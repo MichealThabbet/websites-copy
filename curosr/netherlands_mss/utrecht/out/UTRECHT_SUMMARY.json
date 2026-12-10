@@ -10,11 +10,15 @@
     "digitised_titles_on_object_list": 29357,
     "metadata_fetched": 29357,
     "manuscripts_type": 1292,
-    "christian_total": 727,
-    "christian_eastern": 80,
-    "christian_unspecified": 330,
+    "christian_total": 683,
+    "christian_eastern": 44,
+    "christian_unspecified": 322,
     "christian_western": 317,
-    "pdfs_downloaded": 0
+    "pdfs_downloaded": 0,
+    "classification": "v4_audited",
+    "note_ar": "الرقم الأول 727 كان فيه إيجابيات كاذبة (أسماء أشخاص/كلمات ضعيفة). بعد مراجعة التصنيف: الإجمالي المسيحي أدناه.",
+    "v1_inflated_total": 727,
+    "confidence_ar": "مراجع بعد كشف إيجابيات كاذبة؛ التصنيف بالكلمات من العنوان/الوصف مش قراءة صفحة بصفحة لكل مخطوط."
   },
   "files": {
     "object_list": "netherlands_mss/utrecht/out/UTRECHT_OBJECT_LIST.csv",
