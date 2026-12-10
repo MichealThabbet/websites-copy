@@ -86,5 +86,30 @@
     "url": "https://www.fihrist.org.uk/",
     "role": "union catalogue; Mingana Islamic being added",
     "status": "not_fully_fetched"
+  },
+  {
+    "id": "arca-irht",
+    "url": "https://arca.irht.cnrs.fr/ark:/63955/md51hh63wj68",
+    "role": "IRHT Paris microfiche Christian Arabic 272",
+    "status": "fetched",
+    "local": "raw/locations/arca_irht_christian_arabic.html"
+  },
+  {
+    "id": "melbourne-microfilm",
+    "url": "http://cat.lib.unimelb.edu.au/record=b6423658~S30",
+    "role": "Melbourne microfilm set of Mingana",
+    "status": "linked"
+  },
+  {
+    "id": "usj-microfiche-list",
+    "url": "https://usj.edu.lb/sites/usj/files/2025-12/Mss_Microfiches.pdf",
+    "role": "lists Birmingham Mingana Chr Arabic 1-272",
+    "status": "linked"
+  },
+  {
+    "id": "brill-chr-arabic-title",
+    "url": "https://brill.com/display/title/20867",
+    "role": "Christian Arabic 735 fiches paid",
+    "status": "http_403_from_agent"
   }
 ]

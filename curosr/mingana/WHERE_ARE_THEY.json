@@ -1,0 +1,100 @@
+{
+  "question": "هم فين؟",
+  "plain_answer": "الأصل كله في برمنغهام. صور قليلة على النت. نسخ شبه كاملة على مايكروفيش/مايكروفيلم في أماكن تانية.",
+  "places": [
+    {
+      "id": "birmingham-cadbury",
+      "name_ar": "1) برمنغهام — Cadbury Research Library",
+      "what": "الأصل المادي ≈3061 مخطوط (منها ≈660 سرياني مسيحي + ≈270–272 عربي مسيحي)",
+      "access": "مكان الحفظ الرسمي. الدخول للباحثين المسجلين. طلب صور عبر خدمة التصوير.",
+      "online": "مش كله أونلاين",
+      "urls": [
+        "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/mingana-collection",
+        "https://calmview.bham.ac.uk/Record.aspx?src=Catalog&id=XMINGANA"
+      ]
+    },
+    {
+      "id": "epapers",
+      "name_ar": "2) برمنغهام — ePapers (صور مجانية جزئية)",
+      "what": "71 مخطوط مُرقمن بالصور فقط (منها ≈30 مسيحي)",
+      "access": "مفتوح على النت",
+      "online": "نعم جزئي",
+      "urls": [
+        "https://epapers.bham.ac.uk/view/series/Mingana_Collection.html"
+      ]
+    },
+    {
+      "id": "catalogues-ia",
+      "name_ar": "3) كتالوجات Mingana I–III (وصف كامل تقريبًا)",
+      "what": "كتب الفهرس اللي بتوصف السرياني والعربي المسيحي واحد واحد",
+      "access": "محمّلة عندنا في curosr/mingana/catalogs/ + Internet Archive",
+      "online": "نعم (وصف مش صور المخطوط)",
+      "urls": [
+        "https://archive.org/details/MinganaCatalogueOfTheMinganaCollection.I",
+        "https://archive.org/details/Book0187Mingana.MinganaII",
+        "https://archive.org/details/MinganaCatalogueOfTheMinganaCollection.III"
+      ]
+    },
+    {
+      "id": "brill-microfiche",
+      "name_ar": "4) Brill/IDC — مايكروفيش (شبه كامل المسيحي)",
+      "what": "عربي مسيحي 272 مخطوط = 735 فيش · سرياني ≈2531 فيش",
+      "access": "مدفوع/مؤسسي. يُشترى أو يُطالع في مكتبات مشتركة. Cadbury نفسها عندها المايكروفيش للعرض.",
+      "online": "مش مجاني كامل",
+      "urls": [
+        "https://brill.com/display/title/20867",
+        "https://brill.com/display/package/9789004196407"
+      ],
+      "price_note_usd_christian_arabic": 8614
+    },
+    {
+      "id": "irht-paris",
+      "name_ar": "5) باريس — IRHT/CNRS (نسخة مايكروفيش للعربي المسيحي)",
+      "what": "نفس مجموعة العربي المسيحي 272 كاملة على MF 66159 (735 إطار)",
+      "access": "مؤسسة بحث فرنسية — مطالعة/طلب عبر IRHT",
+      "online": "سجل ARCA موجود؛ الصور نفسها مش مفتوحة كاملة هنا",
+      "urls": [
+        "https://arca.irht.cnrs.fr/ark:/63955/md51hh63wj68"
+      ]
+    },
+    {
+      "id": "melbourne-microfilm",
+      "name_ar": "6) ملبورن — University of Melbourne (مايكروفيلم)",
+      "what": "لفات مايكروفيلم واسعة لمنجانا (سرياني + عربي مسيحي + إسلامي)",
+      "access": "مكتبة جامعية — طلب مطالعة اللفات",
+      "online": "لا (مايكروفيلم)",
+      "urls": [
+        "http://cat.lib.unimelb.edu.au/record=b6423658~S30"
+      ]
+    },
+    {
+      "id": "manchester-rylands",
+      "name_ar": "7) مانشستر — John Rylands (مجموعة منفصلة مرتبطة بمنجانا)",
+      "what": "≈70 مخطوط سرياني؛ جزء اقتناه Mingana. 10 مخطوطات كانت في مانشستر وانتقلت لبرمنغهام وبقت ضمن منجانا (مثل Syr. 5,10,11,84,86,89,112,124,148,544).",
+      "access": "أصل في مانشستر. رقمي جزئي جدًا: MS 4,6,16,24,44,52",
+      "online": "جزئي جدًا",
+      "urls": [
+        "https://www.digitalcollections.manchester.ac.uk/collections/syriac",
+        "https://library.manchester.ac.uk/rylands/special-collections/search/published-catalogues/syriac-manuscripts/"
+      ],
+      "digitized_now": [
+        "Syriac MS 4",
+        "Syriac MS 6",
+        "Syriac MS 16",
+        "Syriac MS 24",
+        "Syriac MS 44",
+        "Syriac MS 52"
+      ]
+    },
+    {
+      "id": "usj-beirut-irht-list",
+      "name_ar": "8) قائمة IRHT/بيروت توثّق وجود نسخ",
+      "what": "قائمة مايكروفيش تذكر BIRMINGHAM MINGANA ARABE CHRÉTIEN 1-272 + تشكيلة سرياني",
+      "access": "دليل فهرسة (مش استضافة صور عامة)",
+      "online": "PDF قائمة",
+      "urls": [
+        "https://usj.edu.lb/sites/usj/files/2025-12/Mss_Microfiches.pdf"
+      ]
+    }
+  ]
+}
