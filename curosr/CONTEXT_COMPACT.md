@@ -26,8 +26,13 @@ Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_
 - BSB lesson: MDZ HTML search Anubis-botwalled from cloud IPs. Use `bayern/scripts/sweep_bsb_strong.py` (DDB+Europeana+BSB static+IIIF). Out≈199 rows: `bayern/bsb_mdz/out/BSB_STRONG_CHRISTIAN_ORIENTAL.csv`.
 - CE learning: `docs/solutions/workflow_issues/mdz-anubis-botwall-use-ddb-iiif.md`. AGENTS.md points to `docs/solutions/`.
 
+## Utrecht (NL)
+- Portal objects.library.uu.nl; official page ~750 medieval + 1000+ post-medieval.
+- Measured: see `netherlands_mss/utrecht/out/UTRECHT_SUMMARY.json` (29357 digitised titles; Manuscripts + Christian counts there).
+- Package zip: `netherlands_mss/utrecht/UTRECHT_SWEEP_PACKAGE.zip`
+
 ## Next
-1. Session prompt → Berlin (`germany_mss/berlin/`) state-by-state.
+1. Finish Utrecht PDF downloads if still running; then Berlin.
 2. Optional: download Mingana 30 free if user says.
 3. Paid rest only via Cadbury/institution — no paywall bypass.
 

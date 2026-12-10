@@ -1,0 +1,26 @@
+{
+  "library": "Universiteitsbibliotheek Utrecht — Special Collections",
+  "portal": "https://objects.library.uu.nl/reader/object-list",
+  "official_claim_seen_on_page": {
+    "medieval_mss_approx": "750 (UU collections/manuscripts page)",
+    "post_medieval_mss_approx": "1000+ (same page)",
+    "libguide_medieval_approx": "700"
+  },
+  "measured": {
+    "digitised_titles_on_object_list": 29357,
+    "metadata_fetched": 29357,
+    "manuscripts_type": 1292,
+    "christian_total": 727,
+    "christian_eastern": 80,
+    "christian_unspecified": 330,
+    "christian_western": 317,
+    "pdfs_downloaded": 0
+  },
+  "files": {
+    "object_list": "netherlands_mss/utrecht/out/UTRECHT_OBJECT_LIST.csv",
+    "manuscripts": "netherlands_mss/utrecht/out/UTRECHT_MANUSCRIPTS.csv",
+    "christian": "netherlands_mss/utrecht/out/UTRECHT_CHRISTIAN.csv",
+    "pdf_dir": "netherlands_mss/utrecht/out/files/"
+  },
+  "note_ar": "العد المقاس من Type=Manuscript على بوابة objects. ادعاء الموقع ≈750 وسيط + 1000+ حديث. الملفات=PDF المفتوح (robots تمنع IIIF tiles)."
+}
