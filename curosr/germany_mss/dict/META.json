@@ -1,0 +1,13 @@
+{
+  "total_unique_terms": 40000,
+  "target": 40000,
+  "blocks_premerge": {
+    "core": 5560,
+    "saints": 137788,
+    "monasteries": 12538,
+    "bible": 9365,
+    "works": 12062,
+    "extra": 4046,
+    "pre_trim_all": 176401
+  }
+}
