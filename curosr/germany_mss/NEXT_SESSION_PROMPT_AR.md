@@ -3,13 +3,14 @@
 CONTEXT_COMPACT — حمّل الملفات دي بدل تاريخ الشات:
 1) `GENERAL_STRICT_OWNER_AGENT_INSTRUCTIONS_AR.txt`
 2) `curosr/CONTEXT_COMPACT.md`
-3) `curosr/SESSION_SKILLS.md`
-4) `AGENTS.md`
-5) هذا الملف `curosr/germany_mss/NEXT_SESSION_PROMPT_AR.md`
-6) `curosr/germany_mss/STATES_ORDER_AR.md`
+3) `curosr/CREDIT_SAVE_PROTOCOL.md`  ← توفير رصيد HARD
+4) `curosr/SESSION_SKILLS.md`
+5) `AGENTS.md`
+6) هذا الملف `curosr/germany_mss/NEXT_SESSION_PROMPT_AR.md`
+7) `curosr/germany_mss/STATES_ORDER_AR.md`
 
 ## المالك
-Mesho. عربي. السلطة = المستخدم. وفّر رصيد Cursor. سكربتات batch > سبر شات. الشغل تحت `curosr/` فقط. فرع: `cursor/mingana-catalog-f603` → PR#1.
+Mesho. عربي. السلطة = المستخدم. **توفير الرصيد فرض:** سكربتات batch > سبر شات · ردود قصيرة · بلا مقالات. الشغل تحت `curosr/` فقط. فرع: `cursor/mingana-catalog-f603` → PR#1.
 
 ## الأولوية (مثبّتة)
 النطاق = الاتجاه المسيحي كله.

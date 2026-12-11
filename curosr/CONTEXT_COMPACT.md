@@ -4,9 +4,9 @@
 Harvest Christian MSS in Germany + Mingana free layer. Domain = all Christian; inside it Eastern first → Western second. Free first. Credit-saving scripts > chat probing.
 
 ## Owner prefs
-Mesho. Arabic OK. Authority=user. No pay pretenses. Save Cursor credits. Batch scripts. Commit/push branch `cursor/mingana-catalog-f603` → PR#1. Work only under `curosr/`.
+Mesho. Arabic OK. Authority=user. No pay pretenses. **CREDIT_SAVE HARD:** `curosr/CREDIT_SAVE_PROTOCOL.md` — scripts > chat; short replies; ≤2 skills. Commit/push branch `cursor/mingana-catalog-f603` → PR#1. Work only under `curosr/`.
 When owner asks for a file or a set of files: put them in a `.zip` under `curosr/` and give the **full raw download URL** — do not make him re-ask.
-Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_AGENT_INSTRUCTIONS_AR.txt` §9). Pick ≤2 skills by task; default sweeps = scripts only.
+Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT…` §9–§10). Default sweeps = scripts only.
 
 ## Mingana (Birmingham)
 - Free digital Christian≈30 on ePapers (~4784 JPEG, ~1.4GiB). Catalog: `mingana/catalog_full.json`, `MINGANA_CATALOG_AR.md`.
