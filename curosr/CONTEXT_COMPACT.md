@@ -32,7 +32,7 @@ Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT…` §
 - Measured: see `netherlands_mss/utrecht/out/UTRECHT_SUMMARY.json` (29357 digitised titles; Manuscripts + Christian counts there).
 - Package zip: `netherlands_mss/utrecht/UTRECHT_SWEEP_PACKAGE.zip`
 
-- EN5 package (US/UK/CA/AU/NZ libs + Egyptian Christian keywords): `english_mss/EN5_CHRISTIAN_MSS_PACKAGE.zip` / `curosr/EN5_CHRISTIAN_MSS_PACKAGE.zip`.
+- EN5 package EXPANDED: FULL keywords ~2.29M + CORE 80k + libs 168 (US 50-state coverage): `curosr/EN5_CHRISTIAN_MSS_PACKAGE.zip`.
 
 ## Next
 1. Finish Utrecht PDF downloads if still running; then Berlin.

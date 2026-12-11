@@ -6,3 +6,6 @@ __pycache__/
 # Compound Engineering
 .compound-engineering/*.local.yaml
 .context/compound-engineering/
+
+# Huge generated FULL lexicon lives inside EN5 zip; keep CORE in git
+curosr/english_mss/out/EN_EGYPTIAN_CHRISTIAN_SEARCH_KEYWORDS.txt
