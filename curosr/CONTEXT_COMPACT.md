@@ -18,6 +18,7 @@ Skills router: `curosr/SESSION_SKILLS.md` (+ `AGENTS.md`, `GENERAL_STRICT_OWNER_
 - Do NOT claim rest is freely downloadable.
 
 ## Germany
+- National ranked libs+keywords zip: `germany_mss/national/DE_CHRISTIAN_MSS_NATIONAL_PACKAGE.zip` (also `curosr/DE_CHRISTIAN_MSS_NATIONAL_PACKAGE.zip`). CSV 70 ranked; keywords ~25k verified+expanded.
 - 16 states order: `germany_mss/STATES_ORDER_AR.md`. Next-session prompt: `germany_mss/NEXT_SESSION_PROMPT_AR.md`.
 - Search dict ~532568 DE terms: `germany_mss/dict/DE_SEARCH_DICT_FULL.txt` (40k was example only).
 - Priority: Christian domain; Eastern → Western inside it.
