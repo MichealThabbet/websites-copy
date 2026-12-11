@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd' xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'><responseDate>2026-12-10T05:46:44Z</responseDate><request metadataPrefix='oai_dc' verb='ListRecords' set='sammlung25'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55963</identifier><datestamp>2023-09-21T10:13:20Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Neapel_und_Campanien</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Achelis, Hans</dc:creator>
+<dc:title>Die Katakomben von Neapel</dc:title>
+<dc:date>1936</dc:date>
+<dcterms:issued>1936</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/achelis1936</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-559630</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55963</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/achelis1936/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Neapel und Campanien</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Neapel und Campanien</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19211</identifier><datestamp>2023-09-21T10:19:03Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>ausstellungskataloge</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Exposition Internationale d&apos;Art Byzantin &lt;1931, Paris&gt; [Hrsg.]</dc:creator>
+<dc:title>Exposition internationale d&apos;art byzantin: 28 Mai - 9 Juillet 1931, Palais du Louvre</dc:title>
+<dc:date>1931</dc:date>
+<dcterms:issued>1931</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/art_byzantin1931</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-192111</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19211</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/art_byzantin1931/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Ausstellungskataloge</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:17584</identifier><datestamp>2023-09-21T10:24:17Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ballu, Albert</dc:creator>
+<dc:title>Le monastère byzantin de Tébessa</dc:title>
+<dc:date>1897</dc:date>
+<dcterms:issued>1897</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ballu1897</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-175842</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.17584</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ballu1897/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Archäologie; Architektur; Bauten; Klöster und Einsiedeleien</dc:subject>
+<dc:subject>archaeology; architecture; buildings; monasteries and hermitages</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:26714</identifier><datestamp>2023-09-21T10:26:35Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Barozzi, Serafino</dc:creator>
+<dc:title>Pianta E Spaccato Della Celebre Chiesa Di S. Vitale Di Ravenna</dc:title>
+<dc:date>1782</dc:date>
+<dcterms:issued>1782</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/barozzi1782</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-267149</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.26714</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/barozzi1782/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Cicognara; Parte Seconda; Vedute di Città e Descrizioni di Monumenti, e Antichità, Templi, Palazzi, ed altri Edificj grandiosi fuori di Roma</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Vedute di Città e Descrizioni di Monumenti, e Antichità, Templi, Palazzi, ed altri Edificj grandiosi fuori di Roma</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:74040</identifier><datestamp>2025-06-20T14:54:17Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Neapel_und_Campanien</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Bellermann, Christian Friedrich</dc:creator>
+<dc:title>Über die ältesten christlichen Begräbnissstätten und besonders die Katakomben zu Neapel mit ihren Wandgemälden: ein Beitrag zur christlichen Alterthumskunde</dc:title>
+<dc:date>1839</dc:date>
+<dcterms:issued>1839</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/bellermann1839</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-740409</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.74040</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/bellermann1839/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Neapel und Campanien</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:62974</identifier><datestamp>2023-09-21T10:37:14Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Berstel, Hans</dc:creator>
+<dc:title>Forschungen zur Formgeschichte der Kunst aller Zeiten und Völker: Das Raumproblem in der altchristlichen Malerei</dc:title>
+<dc:date>1920</dc:date>
+<dcterms:issued>1920</dcterms:issued>
+<dc:rights>http://rightsstatements.org/vocab/InC/1.0/ </dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/berstel1920</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-629743</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.62974</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/berstel1920/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Forschungen zur Formgeschichte der Kunst aller Zeiten und Völker</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:49468</identifier><datestamp>2023-09-21T10:43:15Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Bock, Franz; Svenigorodskij, Aleksandr V.</dc:creator>
+<dc:title>Die byzantinischen Zellenschmelze der Sammlung Dr. Alex. von Swenigorodskoi und das darüber veröffentlichte Prachtwerk: archäologisch-kunstgeschichtliche Studie</dc:title>
+<dc:date>1896</dc:date>
+<dcterms:issued>1896</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/bock1896</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-494689</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.49468</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/bock1896/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:language>grc</dc:language>
+<dc:language>el</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:15328</identifier><datestamp>2023-09-21T10:44:35Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>vd17</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Roma Subterranea Novissima: In Qva Post Antonivm Bosivm Antesignanvm, Jo: Severanum Congreg. Oratorii Presbyterum, Et celebres alios Scriptores Antiqua Christianorum Et praecipue Martyrum Coemeteria, Tituli, Monimenta, Epitaphia, Inscriptiones, Ac Nobiliora Sanctorum Sepulchra Sex Libris Distincta Illustrantur Et Quamplurimae Res Ecclesiasticae Iconibus Graphice describuntur, ac multiplici tum sacra, tum profana eruditione declarantur</dc:title>
+<dc:date>1659</dc:date>
+<dcterms:issued>1659</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/bosio1659bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-153287</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.15328</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/bosio1659bd1/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 17. Jahrhunderts</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:15329</identifier><datestamp>2023-09-21T10:39:29Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>vd17</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Roma Subterranea Novissima: In Qva Post Antonivm Bosivm Antesignanvm, Jo: Severanum Congreg. Oratorii Presbyterum, Et celebres alios Scriptores Antiqua Christianorum Et praecipue Martyrum Coemeteria, Tituli, Monimenta, Epitaphia, Inscriptiones, Ac Nobiliora Sanctorum Sepulchra Sex Libris Distincta Illustrantur Et Quamplurimae Res Ecclesiasticae Iconibus Graphice describuntur, ac multiplici tum sacra, tum profana eruditione declarantur</dc:title>
+<dc:date>1659</dc:date>
+<dcterms:issued>1659</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/bosio1659bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-153297</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.15329</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/bosio1659bd2/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 17. Jahrhunderts</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:15353</identifier><datestamp>2026-04-24T11:42:57Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>vd17</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Aringhi, Paolo; Bosio, Antonio [Hrsg.]; Severano, Giovanni [Hrsg.]</dc:creator>
+<dc:title>Roma Subterranea Novissima: In Qva Post Antonivm Bosivm Antesignanvm, Jo: Severanum Congreg. Oratorii Presbyterum, Et celebres alios Scriptores Antiqua Christianorum Et praecipue Martyrum Coemeteria, Tituli, Monimenta, Epitaphia, Inscriptiones, Ac Nobiliora Sanctorum Sepulchra Sex Libris Distincta Illustrantur Et Quamplurimae Res Ecclesiasticae Iconibus Graphice describuntur, ac multiplici tum sacra, tum profana eruditione declarantur</dc:title>
+<dc:date>1659-1659</dc:date>
+<dcterms:issued>1659-1659</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/bosio1659ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-153532</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.15353</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/bosio1659ga/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Verzeichnis der im deutschen Sprachbereich erschienenen Drucke des 17. Jahrhunderts</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1383</identifier><datestamp>2023-10-30T12:41:54Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Vetera Monimenta: In quibus praecipuè Musiva Opera Sacrarum, Profanarumque Aedium Structura, Ac nonnulli antiqui Ritus Dißertationibus, Iconibusque illustrantur</dc:title>
+<dc:date>1690</dc:date>
+<dcterms:issued>1690</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ciampini1690bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13832</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1383</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ciampini1690bd1/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Archäologie; Architektur; Bauten; Kirchen</dc:subject>
+<dc:subject>archaeology; architecture; buildings; churches</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1382</identifier><datestamp>2025-02-04T04:10:56Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ciampini, Giovanni Giustino</dc:creator>
+<dc:title>Vetera Monimenta: In quibus praecipuè Musiva Opera Sacrarum, Profanarumque Aedium Structura, Ac nonnulli antiqui Ritus Dißertationibus, Iconibusque illustrantur</dc:title>
+<dc:date>1690-1699</dc:date>
+<dcterms:issued>1690-1699</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ciampini1690ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13825</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1382</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ciampini1690ga/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1381</identifier><datestamp>2023-09-21T10:56:53Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Ciampini, Giovanni Giustino</dc:creator>
+<dc:title>De Sacris Ædificiis A Constantino Magno Constructis: Synopsis Historica</dc:title>
+<dc:date>1693</dc:date>
+<dcterms:issued>1693</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ciampini1693</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13812</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1381</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ciampini1693/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1390</identifier><datestamp>2023-10-30T12:41:53Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>cicognara</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Vetera Monimenta: In quibus praecipuè Musiva Opera Sacrarum, Profanarumque Aedium Structura, Ac nonnulli antiqui Ritus Dißertationibus, Iconibusque illustrantur</dc:title>
+<dc:date>1699</dc:date>
+<dcterms:issued>1699</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ciampini1699bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13900</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1390</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ciampini1699bd2/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Cicognara</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Archäologie; Architektur; Bauten; Kirchen</dc:subject>
+<dc:subject>archaeology; architecture; buildings; churches</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+<dc:subject>Cicognara; Parte Seconda; Roma Antica e Moderna</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:49578</identifier><datestamp>2023-09-21T11:07:17Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Delehaye, Hippolyte</dc:creator>
+<dc:title>Les origines du culte des martyrs</dc:title>
+<dc:date>1933</dc:date>
+<dcterms:issued>1933</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/delehaye1933</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-495781</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.49578</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/delehaye1933/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Subsidia hagiographica</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1188</identifier><datestamp>2023-09-21T11:21:59Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1864</dc:date>
+<dcterms:issued>1864</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1864</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11885</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1188</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1864/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1189</identifier><datestamp>2023-09-21T11:22:00Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1864</dc:date>
+<dcterms:issued>1864</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1864a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11891</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1189</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1864a/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2009</identifier><datestamp>2024-08-16T10:51:54Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>De Rossi, Giovanni Battista</dc:creator>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1864-1880</dc:date>
+<dcterms:issued>1864-1880</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1864ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-20092</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2009</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1864ga/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1190</identifier><datestamp>2023-09-21T11:18:46Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1867</dc:date>
+<dcterms:issued>1867</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1867</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11900</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1190</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1867/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1191</identifier><datestamp>2023-09-21T11:04:05Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1867</dc:date>
+<dcterms:issued>1867</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1867a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11911</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1191</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1867a/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1192</identifier><datestamp>2023-09-21T11:08:00Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1877</dc:date>
+<dcterms:issued>1877</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1877</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11925</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1192</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1877/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1193</identifier><datestamp>2023-09-21T11:08:26Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>1877</dc:date>
+<dcterms:issued>1877</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1877a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11937</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1193</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1877a/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1194</identifier><datestamp>2023-09-21T11:18:48Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>La Roma sotterranea cristiana</dc:title>
+<dc:date>[ca. 1880]</dc:date>
+<dcterms:issued>[ca. 1880]</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/derossi1880</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-11948</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1194</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/derossi1880/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32976</identifier><datestamp>2023-09-21T11:09:14Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>L&apos; église et les mosaïques du couvent de Saint-Luc en Phocide</dc:title>
+<dc:date>1889</dc:date>
+<dcterms:issued>1889</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1889</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329768</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32976</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1889/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliothèque des Ecoles Françaises d&apos;Athènes et de Rome</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:16902</identifier><datestamp>2023-09-21T11:08:24Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>Quellen_zur_Geschichte_der_Kunstgeschichte</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>L &apos; Afrique byzantine: histoire de la domination byzantine en Afrique (533-709)</dc:title>
+<dc:date>1896</dc:date>
+<dcterms:issued>1896</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1896</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-169027</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.16902</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1896/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>Quellen zur Geschichte der Kunstgeschichte</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Archäologie; Topographie; Topographie, allgemein</dc:subject>
+<dc:subject>archaeology; topography; topography, in general</dc:subject>
+<dc:subject>Archäologie; Architektur; Architektur, allgemein</dc:subject>
+<dc:subject>archaeology; architecture; architecture, in general</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25231</identifier><datestamp>2023-09-21T11:23:32Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Études byzantines: introd. à l&apos;histoire de Byzance ; les études d&apos;histoire byzantine en 1905</dc:title>
+<dc:date>1905</dc:date>
+<dcterms:issued>1905</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1905</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252318</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25231</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1905/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25222</identifier><datestamp>2023-09-21T11:09:18Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Figures byzantines</dc:title>
+<dc:date>1908</dc:date>
+<dcterms:issued>1908</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1908bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252226</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25222</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1908bd1/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25223</identifier><datestamp>2023-09-21T11:09:21Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Figures byzantines</dc:title>
+<dc:date>1908</dc:date>
+<dcterms:issued>1908</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1908bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252232</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25223</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1908bd2/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25221</identifier><datestamp>2024-08-16T11:04:37Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Figures byzantines</dc:title>
+<dc:date>1908</dc:date>
+<dcterms:issued>1908</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1908ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252212</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25221</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1908ga/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:32975</identifier><datestamp>2023-09-21T11:05:57Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Dans l&apos;orient byzantin</dc:title>
+<dc:date>1917</dc:date>
+<dcterms:issued>1917</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1917</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-329755</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.32975</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1917/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Collection d&apos;études d&apos;histoire et d&apos;archeologie</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+<dc:subject>Archäologie; Religion; Religion, allgemein</dc:subject>
+<dc:subject>archaeology; religion; religion, in general</dc:subject>
+<dc:subject>Archäologie; Religion; griechische Religion</dc:subject>
+<dc:subject>archaeology; religion; Greek religions</dc:subject>
+<dc:subject>Archäologie; Religion; römische Religion</dc:subject>
+<dc:subject>archaeology; religion; Roman religion</dc:subject>
+<dc:subject>Archäologie; Religion; religiös-philosophische Bewegungen und Sekten</dc:subject>
+<dc:subject>archaeology; religion; religious-philosophical movements and sects</dc:subject>
+<dc:subject>Archäologie; Religion; orientalische und ägyptische Religionen</dc:subject>
+<dc:subject>archaeology; religion; Oriental and Egyptian religions</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:33674</identifier><datestamp>2023-09-21T11:08:36Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Histoire de l&apos;empire byzantin</dc:title>
+<dc:date>1919</dc:date>
+<dcterms:issued>1919</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1919</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-336741</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.33674</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1919/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:42859</identifier><datestamp>2023-09-21T11:10:32Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Byzance: grandeur et décadence</dc:title>
+<dc:date>1920</dc:date>
+<dcterms:issued>1920</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1920</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-428595</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.42859</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1920/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliothèque de philosophie scientifique</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25225</identifier><datestamp>2023-09-21T11:10:37Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Manuel d&apos;art byzantin</dc:title>
+<dc:date>1925</dc:date>
+<dcterms:issued>1925</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1925bd1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252259</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25225</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1925bd1/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25224</identifier><datestamp>2024-08-16T11:05:38Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Manuel d&apos;art byzantin</dc:title>
+<dc:date>1925-1926</dc:date>
+<dcterms:issued>1925-1926</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1925ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252248</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25224</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1925ga/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:42858</identifier><datestamp>2023-09-21T11:23:36Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Choses et gens de Byzance</dc:title>
+<dc:date>1926</dc:date>
+<dcterms:issued>1926</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1926</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-428582</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.42858</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1926/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Collection d&apos;études d&apos;histoire et d&apos;archéologie</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:25226</identifier><datestamp>2023-09-21T11:19:44Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Manuel d&apos;art byzantin</dc:title>
+<dc:date>1926</dc:date>
+<dcterms:issued>1926</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1926bd2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-252268</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.25226</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1926bd2/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:36836</identifier><datestamp>2023-09-21T11:05:59Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Diehl, Charles; Conférences La Société Byzantine à l&apos;Époque des Comnènes &lt;1929, Bucureşti&gt; [Hrsg.]</dc:creator>
+<dc:title>La Société byzantine à l&apos;époque des comnènes: conférences faites à Bucarest (avril 1929)</dc:title>
+<dc:date>1929</dc:date>
+<dcterms:issued>1929</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1929</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-368363</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.36836</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1929/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:42164</identifier><datestamp>2023-09-21T11:23:39Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>La peinture byzantine</dc:title>
+<dc:date>1933</dc:date>
+<dcterms:issued>1933</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1933</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-421649</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.42164</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1933/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Histoire de l&apos;art byzantin</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:33673</identifier><datestamp>2023-09-21T11:10:40Z</datestamp><setSpec>Getty</setSpec><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Diehl, Charles</dc:creator>
+<dc:title>Les grands problèmes de l&apos;histoire byzantine: 1 Carte</dc:title>
+<dc:date>1943</dc:date>
+<dcterms:issued>1943</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/diehl1943</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-336736</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.33673</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/diehl1943/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Coll. Armand Colin. 237</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Getty</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:4919</identifier><datestamp>2023-09-21T11:13:45Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Dobschütz, Ernst von</dc:creator>
+<dc:title>Christusbilder: Untersuchungen zur christlichen Legende</dc:title>
+<dc:date>1899</dc:date>
+<dcterms:issued>1899</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/dobschuetz1899</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-49199</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.4919</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/dobschuetz1899/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:language>de</dc:language>
+<dc:language>la</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Texte und Untersuchungen zur Geschichte der altchristlichen Literatur</dc:isPartOf>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:14717</identifier><datestamp>2023-09-21T11:21:40Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Le grand palais de Constantinople et le livre des cérémonies</dc:title>
+<dc:date>1910</dc:date>
+<dcterms:issued>1910</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1910</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-147170</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.14717</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1910/manifest.json</dc:hasFormat>
+<dc:language>la</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:15567</identifier><datestamp>2023-09-21T11:33:41Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Sainte-Sophie de Constantinople: étude de topographie d&apos;apres les cérémonies</dc:title>
+<dc:date>1910</dc:date>
+<dcterms:issued>1910</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1910a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-155676</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.15567</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1910a/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19210</identifier><datestamp>2023-09-21T11:13:21Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Mélanges d&apos;histoire et d&apos;archéologie byzantines</dc:title>
+<dc:date>1917</dc:date>
+<dcterms:issued>1917</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1917a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-192108</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19210</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1917a/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:14270</identifier><datestamp>2023-09-21T11:21:45Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Mission archéologique de Constantinople</dc:title>
+<dc:date>1921</dc:date>
+<dcterms:issued>1921</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1921</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-142703</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.14270</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1921/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19216</identifier><datestamp>2023-09-21T11:17:06Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Les Arts somptuaires de Byzance: étude sur l&apos;art impérial de Constantinople</dc:title>
+<dc:date>1923</dc:date>
+<dcterms:issued>1923</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1923</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-192168</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19216</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1923/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:14716</identifier><datestamp>2023-09-21T11:15:43Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>La miniature byzantine: ouvrage accomp. de la reprod. de 140 miniatures</dc:title>
+<dc:date>1926</dc:date>
+<dcterms:issued>1926</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1926</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-147163</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.14716</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1926/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19215</identifier><datestamp>2023-09-21T11:29:33Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Ebersolt, Jean</dc:creator>
+<dc:title>Orient et occident: recherches sur les influences byzantines et orientales en France avant les croisades</dc:title>
+<dc:date>1928</dc:date>
+<dcterms:issued>1928</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/ebersolt1928</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-192156</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19215</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/ebersolt1928/manifest.json</dc:hasFormat>
+<dc:language>fr</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1394</identifier><datestamp>2026-01-07T13:45:27Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Storia della arte cristiana nei primi otto secoli della chiesa: corredata della Collezione di tutti i monumenti di pittura e scultura ; incisi in rame su 500 tavole ed illustr.: Pitture cimiteriali</dc:title>
+<dc:date>1873</dc:date>
+<dcterms:issued>1873</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/garrucci1873bd2_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13948</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1394</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/garrucci1873bd2_1/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1393</identifier><datestamp>2024-10-21T12:15:34Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Garrucci, Raffaele</dc:creator>
+<dc:title>Storia della arte cristiana nei primi otto secoli della chiesa: corredata della Collezione di tutti i monumenti di pittura e scultura ; incisi in rame su 500 tavole ed illustr.</dc:title>
+<dc:date>1873-1881</dc:date>
+<dcterms:issued>1873-1881</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/garrucci1873ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13932</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1393</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/garrucci1873ga/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1395</identifier><datestamp>2026-01-07T13:43:14Z</datestamp><setSpec>Kunstwissenschaftliche_Literatur</setSpec><setSpec>UBHD</setSpec><setSpec>druckschriften</setSpec><setSpec>sammlung25</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Storia della arte cristiana nei primi otto secoli della chiesa: corredata della Collezione di tutti i monumenti di pittura e scultura ; incisi in rame su 500 tavole ed illustr.: Pitture non cimiteriali</dc:title>
+<dc:date>1876</dc:date>
+<dcterms:issued>1876</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/garrucci1876bd3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-13955</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1395</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/garrucci1876bd3/manifest.json</dc:hasFormat>
+<dc:language>it</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Frühchristliche und byzantinische Kunst</dc:isPartOf>
+<dc:isPartOf>Kunstwissenschaftliche Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Druckschriften</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Frühchristliche und Byzantinische Kunst</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken>metadataPrefix:oai_dc!set:sammlung25!start:50</resumptionToken></ListRecords></OAI-PMH>

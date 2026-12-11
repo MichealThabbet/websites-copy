@@ -1,0 +1,329 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T06:19:15Z</responseDate><request resumptionToken='oai_dc/handschriften///sta-b1-107' verb='ListRecords'>http://diglit.ub.uni-freiburg.de/oai</request><ListRecords><record><header><identifier>oai:dl.ub.uni-freiburg.de:16384</identifier><datestamp>2026-10-27T00:22:47Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung6</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Meyer, Johannes</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 108 (olim: IX KH e 10): Johannes Meyer</dc:title>
+<dc:date>[ca. 1482-1484]</dc:date>
+<dcterms:issued>[ca. 1482-1484]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-108</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-163845</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:16380</identifier><datestamp>2026-07-27T14:22:45Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 110: Lebensbeschreibungen Adelhauser Klosterfrauen</dc:title>
+<dc:date>[1761]</dc:date>
+<dcterms:issued>[1761]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-110</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-163809</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18259</identifier><datestamp>2026-07-27T14:22:47Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 112: Jahrzeit- und Zinsbuch des Klosters Adelhausen</dc:title>
+<dc:date>[1. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-112</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-182599</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18260</identifier><datestamp>2026-07-27T14:22:56Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Jacobus de Voragine [Mitarb.]</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 115: Heiligenlegenden</dc:title>
+<dc:date>[3. Drittel 15. Jh.]</dc:date>
+<dcterms:issued>[3. Drittel 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-115</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-182602</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:16381</identifier><datestamp>2026-10-27T00:23:16Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Meyer, Johannes</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 147: Ämterbuch S. Agnes</dc:title>
+<dc:date>[1481]</dc:date>
+<dcterms:issued>[1481]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-147</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-163812</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18261</identifier><datestamp>2026-07-27T14:23:19Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 159: Dominikus-Legende</dc:title>
+<dc:date>ca. 1459-1461</dc:date>
+<dcterms:issued>ca. 1459-1461</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-159</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-182613</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18563</identifier><datestamp>2026-07-27T14:23:36Z</datestamp><setSpec>sammlung6</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Tauler, Johannes [Mitarb.]; Eckhard, Meister [Mitarb.]; Nicolaus de Dinkelspuhel [Mitarb.]</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 163 (olim: IX KH e k 5): Erbauungsbuch</dc:title>
+<dc:date>[um 1501-1502; 1506; 1518-1521]</dc:date>
+<dcterms:issued>[um 1501-1502; 1506; 1518-1521]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-163</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-185639</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:16382</identifier><datestamp>2026-07-27T14:23:50Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Meyer, Johannes</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 202: Sammelband Johannes Meyer</dc:title>
+<dc:date>[um 1469-1470]</dc:date>
+<dcterms:issued>[um 1469-1470]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-202</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-163823</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:16383</identifier><datestamp>2026-10-27T00:23:25Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Meyer, Johannes</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 203: Johannes Meyer</dc:title>
+<dc:date>[1481]</dc:date>
+<dcterms:issued>[1481]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-203</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-163833</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18587</identifier><datestamp>2026-07-27T14:24:00Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 346 : Missale, Fragment</dc:title>
+<dc:date>[wohl 11. Jh., 2. Drittel]</dc:date>
+<dcterms:issued>[wohl 11. Jh., 2. Drittel]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-346</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-185870</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18589</identifier><datestamp>2026-07-27T14:24:01Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 353: Fragmente</dc:title>
+<dc:date>[Ende 15./Anfang 16. Jh.]</dc:date>
+<dcterms:issued>[Ende 15./Anfang 16. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b1-353</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-185890</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18262</identifier><datestamp>2026-07-27T14:24:11Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 3 Nr. 25: Liber ordinarius</dc:title>
+<dc:date>[15. Jh.]</dc:date>
+<dcterms:issued>[15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b3-025</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-182624</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18263</identifier><datestamp>2026-07-27T14:24:15Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 3 Nr. 27: Liber Ordinarius, deutsch</dc:title>
+<dc:date>ca. 1498</dc:date>
+<dcterms:issued>ca. 1498</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b3-027</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-182639</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:18564</identifier><datestamp>2026-10-27T00:23:36Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Stadtarchiv Freiburg i. Br., B 4 Nr. 17: Urbar Adelhausen 1423</dc:title>
+<dc:date>1423</dc:date>
+<dcterms:issued>1423</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/sta-b4-017</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-185646</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:154</identifier><datestamp>2026-07-24T17:47:51Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Steyrer, Philipp Jakob; Bürgi, Ulrich</dc:creator>
+<dc:title>Erzbischöfliches Ordinariat Freiburg, Frei 164: StP SK 1: Annales prioratus S. Ulrici in Nigra Sylva</dc:title>
+<dc:date>1749</dc:date>
+<dcterms:issued>1749</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/steyrer1749</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-1543</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Quellen zur Klostergeschichte; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbey History Source; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Schriften der Äbte; Ulrich Bürgi</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbots Writings; Ulrich Bürgi</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Schriften der Äbte; Philip Jakob Steyrer</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbots Writings; Philip Jakob Steyrer</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:90</identifier><datestamp>2026-07-24T17:48:35Z</datestamp><setSpec>sammlung1</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Steyrer, Philipp Jakob</dc:creator>
+<dc:title>Erzbischöfliches Ordinariat Freiburg, Frei 164: StP SK 5: Continuatio Protocolli Capituli Monaster. S. Petri In Sylva Nigra Ordinis SS. P. Benedicti: Coepta cum Anno Jubilaeo 1750 Anno Primo Rdmi DD. Philippi Jacobi Abbatis SSti. Insulati ZZ.</dc:title>
+<dc:date>1750</dc:date>
+<dcterms:issued>1750</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/steyrer1750</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-909</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Quellen zur Klostergeschichte; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbey History Source; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Schriften der Äbte; Philip Jakob Steyrer</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbots Writings; Philip Jakob Steyrer</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19679</identifier><datestamp>2026-07-27T14:41:11Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Wiltz, Melchior [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 11 an INK: Conclusiones De causa proprietatis et possessionis</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582h</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196792</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19680</identifier><datestamp>2026-07-27T14:41:12Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Grunwald, Stephanus [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 17 an INK: Theses de fideiussoribus</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582i</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196802</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19681</identifier><datestamp>2026-07-27T14:41:13Z</datestamp><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Apelius, Johannes [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 13 an INK: Pronunciata de injurjis: Quae Deo opt. max. Duce &amp; Auspice, consentiente  item clarissimo Iurisconsultissimo Viro Domino Decano Iacobo Streithio ceterisq[ue] Iuridica facultatis in celeberrima Friburgensium Brisgoiae Academia Proceribus</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582j</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196819</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19666</identifier><datestamp>2026-07-27T14:41:16Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Stridacher, Johannes</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 10 an INK: Repetitio ex L. Idem 3 C. de locato et conducto</dc:title>
+<dc:date>[1581]</dc:date>
+<dcterms:issued>[1581]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/stridacher1581</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196662</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:230</identifier><datestamp>2026-10-26T12:30:27Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Erzbischöfliches Ordinariat Freiburg, Frei 164: StP SK Cod. ms. 15: [Stundenbuch]</dc:title>
+<dc:date>[ca. 1456-1461]</dc:date>
+<dcterms:issued>[ca. 1456-1461]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/stundenbuch1456</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2304</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Kaufeintrag Philipp Jakob Steyrer</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Accepit Philipp Jakob Steyrer</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:202</identifier><datestamp>2026-07-24T17:50:27Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Thomas de Aquino</dc:creator>
+<dc:title>Erzbischöfliches Ordinariat Freiburg, Frei 164: StP SK Cod. ms. 8: Summa contra gentiles</dc:title>
+<dc:date>[ca. 1449-1453]</dc:date>
+<dcterms:issued>[ca. 1449-1453]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/thomas1449</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2021</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:96</identifier><datestamp>2026-07-24T17:51:09Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ulrich von dem Türlin</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 521: Ulrich von dem Türlin, Arabel, Fragment</dc:title>
+<dc:date>[letztes Drittel 13. Jh.]</dc:date>
+<dcterms:issued>[letztes Drittel 13. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/tuerlin1266</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-965</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:182</identifier><datestamp>2026-07-24T17:52:42Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Rauscher, Heinrich</dc:creator>
+<dc:title>Erzbischöfliches Ordinariat Freiburg, Frei 164: StP SK 17: Vollständiger Unterricht alles dessen, was die Layenbrüder zu St. Peter zu beobachten haben</dc:title>
+<dc:date>1782</dc:date>
+<dcterms:issued>1782</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/unterricht1782</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-1823</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+<dc:subject>Virtuelle Bibliothek St. Peter; Quellen zur Klostergeschichte; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Abbey History Source; Holding St. Peter</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:554</identifier><datestamp>2026-07-24T17:54:00Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Verzeichnis der ausgeliehenen Bücher aus der Seminariums-Bibliothek von 1862 bis 1883</dc:title>
+<dc:date>ca. 1883</dc:date>
+<dcterms:issued>ca. 1883</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/verzeichnis1883</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-5544</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:21028</identifier><datestamp>2026-07-27T17:28:48Z</datestamp><setSpec>sammlung29</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Meier, John [Sonst.]</dc:creator>
+<dc:title>Wagenaufschriften</dc:title>
+<dc:date>1914-1918</dc:date>
+<dcterms:issued>1914-1918</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/wagenaufschriften</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-210287</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Varia</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:229</identifier><datestamp>2026-07-24T17:54:30Z</datestamp><setSpec>sammlung1</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Weininger, Coelestin</dc:creator>
+<dc:title>Florilegium Sacrum cum Fasciculo Myrrhae: seu Selectae Orationes cum meditationibus &amp; Lytanijs de Passione Domini Iesu Chri[sti] ; Ad Simplicem Usum</dc:title>
+<dc:date>1736</dc:date>
+<dcterms:issued>1736</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/weininger1736</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2295</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Virtuelle Bibliothek Sankt Peter im Schwarzwald</dc:ispartof>
+<dc:subject>Virtuelle Bibliothek St. Peter; Hist. Bestand; Handschriften; Bestand Frei 164 St. Peter</dc:subject>
+<dc:subject>Virtual Library St. Peter; Hist. Collection; Manuscripts; Holding St. Peter</dc:subject>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:222</identifier><datestamp>2026-07-24T17:55:29Z</datestamp><setSpec>sammlung6</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Mechtler, Bartholomäus</dc:creator>
+<dc:title>Kath. Kirchengemeinde St. Georg, Wyhlen, [ohne Signatur]: Anniversarbuch Wyhlen</dc:title>
+<dc:date>1533</dc:date>
+<dcterms:issued>1533</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/wyhlen1533</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2226</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Klosterkultur am Oberrhein</dc:ispartof>
+</oai_dc:dc></metadata></record></ListRecords></OAI-PMH>

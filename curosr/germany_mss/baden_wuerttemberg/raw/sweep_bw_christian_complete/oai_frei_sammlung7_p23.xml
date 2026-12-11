@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T06:19:43Z</responseDate><request resumptionToken='oai_dc/sammlung7///hss1453' verb='ListRecords'>http://diglit.ub.uni-freiburg.de/oai</request><ListRecords><record><header><identifier>oai:dl.ub.uni-freiburg.de:212</identifier><datestamp>2026-07-24T17:14:34Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Otto von Passau</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 331: Die vierundzwanzig Alten</dc:title>
+<dcterms:alternative>Otto von Passau, Hs. 331</dcterms:alternative>
+<dc:date>1437</dc:date>
+<dcterms:issued>1437</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/hss331</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2128</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:302</identifier><datestamp>2026-10-26T11:59:54Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Schulmeister, Nikolaus [Sonst.]; Marquard von Lindau [Mitarb.]; Ludolphus de Saxonia [Mitarb.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 335: Lektionar</dc:title>
+<dc:date>[1468]</dc:date>
+<dcterms:issued>[1468]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/hss335</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-3028</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:317</identifier><datestamp>2026-07-24T17:15:19Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 702: Evangeliar, Fragment</dc:title>
+<dcterms:alternative>Evangeliar</dcterms:alternative>
+<dc:date>[1. Hälfte 8. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 8. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/hss702</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-3175</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19957</identifier><datestamp>2026-07-27T04:23:02Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Geissinger, Joseph Felizian</dc:creator>
+<dc:title>Jahrs Buch der Kapplaney Buchholz von Bayerischer Herrschaft de anno 1783</dc:title>
+<dc:date>1783-1806</dc:date>
+<dcterms:issued>1783-1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/kapplaney1783</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-199572</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7594</identifier><datestamp>2026-07-25T05:28:28Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Deutsches Volksliedarchiv, Freiburg, HL 617: Lieder-Buch aufs Clavier</dc:title>
+<dc:date>1807</dc:date>
+<dcterms:issued>1807</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/liederbuch1807</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-75940</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:9993</identifier><datestamp>2026-07-25T05:34:08Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Löwe, Johann Jakob; Fabricius, Werner [Gefeierte Pers.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., F 9580: Canon Perpet à 6. voc: Werner, dich, dich muß man loben, weil Apollo dich erhoben</dc:title>
+<dc:date>[ca. 1650]</dc:date>
+<dcterms:issued>[ca. 1650]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/loew1650</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-99934</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:97</identifier><datestamp>2026-07-24T17:19:46Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Lullus, Raimundus [Angebl. Verf.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1450: De secreto septem instrumentorum generalium artis magne</dc:title>
+<dc:date>[ca. 1690-1710]</dc:date>
+<dcterms:issued>[ca. 1690-1710]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/lullus1690</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-978</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7680</identifier><datestamp>2026-07-25T06:27:24Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-Masʿūd, Aḥmad Ibn-ʿAlī; Zanǧānī, ʿAbd-al-Wahhāb Ibn-Ibrāhīm az-</dc:creator>
+<dc:title>Marāḥ al-arwāḥ (Sammelhandschrift)</dc:title>
+<dc:date>1780 = 1194 h.</dc:date>
+<dcterms:issued>1780 = 1194 h.</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos001</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76803</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7681</identifier><datestamp>2026-07-25T06:27:38Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Maġnīsāwī, Aḥmad Ibn-Muḥammad al-</dc:creator>
+<dc:title>Šarḥ al-Fiqh al-akbar (Sammelhandschrift)</dc:title>
+<dc:date>[1769/70] = 1183 h.</dc:date>
+<dcterms:issued>[1769/70] = 1183 h.</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos002</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76813</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7682</identifier><datestamp>2026-07-25T06:27:53Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-al-Ǧazarī, Muḥammad Ibn-Muḥammad</dc:creator>
+<dc:title>ʿUddat al-Ḥiṣn al-ḥaṣīn (Sammelhandschrift)</dc:title>
+<dc:date>1598 = 1006 h.</dc:date>
+<dcterms:issued>1598 = 1006 h.</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos003</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76820</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7683</identifier><datestamp>2026-07-25T06:28:07Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Astarābādī, al-Ḥasan Ibn-Muḥammad al-</dc:creator>
+<dc:title>Al- Wāfīya fi šarḥ al-kāfīya</dc:title>
+<dc:date>[o. J.]</dc:date>
+<dcterms:issued>[o. J.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos004</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76833</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7684</identifier><datestamp>2026-07-25T06:28:27Z</datestamp><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Qazwīnī, Ḥakīmšāh Muḥammad Ibn-Mubārak al-</dc:creator>
+<dc:title>Ḥāšiyat Šarḥ al-ʿaqāʾid li&apos;t-Taftāzānī (Sammelhandschrift)</dc:title>
+<dc:date>1556 = 963 h.</dc:date>
+<dcterms:issued>1556 = 963 h.</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos005</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76841</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7685</identifier><datestamp>2026-07-25T06:28:34Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ḥusāmaddīn al-Ḥasan al-Kātī</dc:creator>
+<dc:title>Šarḥ Īsāġūğī</dc:title>
+<dc:date>[o. J.]</dc:date>
+<dcterms:issued>[o. J.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos006</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76857</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7686</identifier><datestamp>2026-07-25T06:28:40Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abū l-Layṯ Naṣr b. Muḥammad as-Samarqandī</dc:creator>
+<dc:title>al-Muqaddima fī ṣ-ṣalāt</dc:title>
+<dc:date>[o. J.]</dc:date>
+<dcterms:issued>[o. J.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos007</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76868</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7687</identifier><datestamp>2026-07-25T06:28:46Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-Āǧurrūm, Muḥammad Ibn-Muḥammad; Azharī, Ḫālid Ibn-ʿAbdallāh al-</dc:creator>
+<dc:title>Arabische Sammelhandschrift </dc:title>
+<dc:date>1014h = [1606]</dc:date>
+<dcterms:issued>1014h = [1606]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos008</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76873</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7688</identifier><datestamp>2026-07-25T06:28:50Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>ʿAbd-al-Qādir al-Ǧīlānī, Ibn-Abī-Ṣāliḥ</dc:creator>
+<dc:title>Aṣ- Ṣalāt aṣ-ṣaġīr (Sammelhandschrift)</dc:title>
+<dc:date>[15.?-19.? Jh.]</dc:date>
+<dcterms:issued>[15.?-19.? Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos009</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76882</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7689</identifier><datestamp>2026-07-25T06:28:56Z</datestamp><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-Ḥaǧar al-Haiṯamī, Aḥmad Ibn-Muḥammad</dc:creator>
+<dc:title>al-Fatḥ al-mubīn</dc:title>
+<dc:date>1428 = 831 h.</dc:date>
+<dcterms:issued>1428 = 831 h.</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos010</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76890</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7690</identifier><datestamp>2026-07-25T06:29:17Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Saǧāwandī, Sirāǧ-ad-Dīn Muḥammad Ibn-Muḥammad as-</dc:creator>
+<dc:title>Sammelhandschrift</dc:title>
+<dc:date>1167h = [1753/54]</dc:date>
+<dcterms:issued>1167h = [1753/54]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos011</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76903</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7691</identifier><datestamp>2026-07-25T06:29:33Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Suyūṭī, Ǧalāl-ad-Dīn ʿAbd-ar-Raḥmān Ibn-Abī-Bakr as-</dc:creator>
+<dc:title>Lubb al-lubāb fı̄ taḥrı̄r al-ansāb </dc:title>
+<dc:date>958h = [1551]</dc:date>
+<dcterms:issued>958h = [1551]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos012</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76919</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7692</identifier><datestamp>2026-07-25T06:29:43Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Taftazānī, Masʿūd Ibn-ʿUmar at-</dc:creator>
+<dc:title>Šarḥ Taṣrīf al-ʿIzzī </dc:title>
+<dc:date>981h = [1574]</dc:date>
+<dcterms:issued>981h = [1574]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos013</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76921</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7693</identifier><datestamp>2026-07-25T06:29:47Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Sanūsī, Muḥammad Ibn-Yūsuf as-</dc:creator>
+<dc:title>Umm al-barāhīn</dc:title>
+<dc:date>1108h = [1697]</dc:date>
+<dcterms:issued>1108h = [1697]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos014</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76932</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7694</identifier><datestamp>2026-07-25T06:29:49Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ḥātimī, Muḥammad Ibn-al-Ḥasan al-</dc:creator>
+<dc:title>Ar- Risāla al-Ḥātimīya </dc:title>
+<dc:date>1287h = [1870]</dc:date>
+<dcterms:issued>1287h = [1870]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos015</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76940</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:7695</identifier><datestamp>2026-07-25T06:30:05Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Sammelhandschrift (Erbrecht, arab.-osmanisch)</dc:title>
+<dc:date>1091h = [1680]</dc:date>
+<dcterms:issued>1091h = [1680]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos016</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-76953</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:6764</identifier><datestamp>2026-07-25T06:30:14Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Arabische Sammelhandschrift </dc:title>
+<dc:date>[18./19. Jh.]</dc:date>
+<dcterms:issued>[18./19. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/msbos199</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-67640</dc:identifier>
+<dc:language>ara</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:20013</identifier><datestamp>2026-07-27T08:42:42Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Musikalien-Leih-Abonnement</dc:title>
+<dc:date>1894-1920</dc:date>
+<dcterms:issued>1894-1920</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/musikalien_leih_abonnement18XX</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-200134</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19683</identifier><datestamp>2026-07-27T13:09:33Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Schmidlin, David [Präses]; Thévenin, Gilles [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 25 an INK: Discussio legis Frater a fratre D. De Condictione indebiti </dc:title>
+<dc:date>[1582]</dc:date>
+<dcterms:issued>[1582]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/schmidlin1582b</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196832</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:211</identifier><datestamp>2026-07-24T17:45:50Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Remboldi, Remboldus [Sonst.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 179: Speculum humanae salvationis [mit deutscher Übersetzung]: Spiegel menschlicher behaltnis</dc:title>
+<dc:date>[1436]</dc:date>
+<dcterms:issued>[1436]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/speculum1436</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2116</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19679</identifier><datestamp>2026-07-27T14:41:11Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Wiltz, Melchior [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 11 an INK: Conclusiones De causa proprietatis et possessionis</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582h</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196792</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19680</identifier><datestamp>2026-07-27T14:41:12Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Grunwald, Stephanus [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 17 an INK: Theses de fideiussoribus</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582i</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196802</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19681</identifier><datestamp>2026-07-27T14:41:13Z</datestamp><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Streit, Jakob [Präses]; Apelius, Johannes [Resp.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 13 an INK: Pronunciata de injurjis: Quae Deo opt. max. Duce &amp; Auspice, consentiente  item clarissimo Iurisconsultissimo Viro Domino Decano Iacobo Streithio ceterisq[ue] Iuridica facultatis in celeberrima Friburgensium Brisgoiae Academia Proceribus</dc:title>
+<dc:date>1582</dc:date>
+<dcterms:issued>1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/streit1582j</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196819</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19666</identifier><datestamp>2026-07-27T14:41:16Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Stridacher, Johannes</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 10 an INK: Repetitio ex L. Idem 3 C. de locato et conducto</dc:title>
+<dc:date>[1581]</dc:date>
+<dcterms:issued>[1581]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/stridacher1581</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196662</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:96</identifier><datestamp>2026-07-24T17:51:09Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ulrich von dem Türlin</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 521: Ulrich von dem Türlin, Arabel, Fragment</dc:title>
+<dc:date>[letztes Drittel 13. Jh.]</dc:date>
+<dcterms:issued>[letztes Drittel 13. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/tuerlin1266</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-965</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record></ListRecords></OAI-PMH>

@@ -1,0 +1,516 @@
+{
+  "summary": {
+    "hits_total": 199,
+    "focused": 199,
+    "errors": 24,
+    "note": "MDZ HTML search blocked by Anubis bot-wall; used DDB + Europeana + BSB static + IIIF",
+    "files": {
+      "all": "bayern/bsb_mdz/out/BSB_STRONG_HITS.csv",
+      "focus": "bayern/bsb_mdz/out/BSB_STRONG_CHRISTIAN_ORIENTAL.csv",
+      "inventory": "bayern/bsb_mdz/out/BSB_PAGE_INVENTORY.json"
+    }
+  },
+  "errors": [
+    {
+      "source": "ddb",
+      "query": "Cod.copt",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.copt&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.copt",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.copt%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.syr",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.syr&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.syr",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.syr%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.armen",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.armen&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.armen",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.armen%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.aethiop",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.aethiop&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Cod.aethiop",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Cod.aethiop%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "koptische Handschrift",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=koptische%20Handschrift&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "koptische Handschrift",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=koptische%20Handschrift%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "syrische Handschrift",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=syrische%20Handschrift&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "syrische Handschrift",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=syrische%20Handschrift%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "armenische Handschrift München",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=armenische%20Handschrift%20M%C3%BCnchen&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "armenische Handschrift München",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=armenische%20Handschrift%20M%C3%BCnchen%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "äthiopische Handschrift München",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=%C3%A4thiopische%20Handschrift%20M%C3%BCnchen&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "äthiopische Handschrift München",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=%C3%A4thiopische%20Handschrift%20M%C3%BCnchen%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "christlich-arabisch München",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=christlich-arabisch%20M%C3%BCnchen&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "christlich-arabisch München",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=christlich-arabisch%20M%C3%BCnchen%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Garschuni München",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Garschuni%20M%C3%BCnchen&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Garschuni München",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Garschuni%20M%C3%BCnchen%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Bayerische Staatsbibliothek Koptisch",
+      "error": "Failed to perform, curl: (35) TLS connect error: error:100000f7:SSL routines:OPENSSL_internal:WRONG_VERSION_NUMBER. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Bayerische%20Staatsbibliothek%20Koptisch&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Bayerische Staatsbibliothek Koptisch",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Bayerische%20Staatsbibliothek%20Koptisch%20Bayerische%20Staatsbibliothek&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Bayerische Staatsbibliothek Syrisch",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Bayerische%20Staatsbibliothek%20Syrisch&rows=100"
+    },
+    {
+      "source": "ddb",
+      "query": "Bayerische Staatsbibliothek Syrisch",
+      "error": "status 403",
+      "url": "https://api.deutsche-digitale-bibliothek.de/search?query=Bayerische%20Staatsbibliothek%20Syrisch%20Bayerische%20Staatsbibliothek&rows=100"
+    }
+  ],
+  "sample_focus": [
+    {
+      "source": "bsb_static",
+      "query": "koptisch",
+      "title": "BSB Orient page: koptisch",
+      "url": "https://www.bsb-muenchen.de/sammlungen/orient/sprachen/koptisch/",
+      "provider": "Bayerische Staatsbibliothek",
+      "facts": "ienst Dokumentlieferung Altes Buch Hochauflösende Digitalisate über DaFo (Daten für die Forschung) Fotos aus dem Bildarchiv eBooks on Demand Besuche vo || Ostlesesaal Lesesaal Musik/Karten/Bilder Lesesaal Handschriften und Alte Drucke Arbeitsplatz in einem Forschungslesesaal buchen Arbeits- und Studienaufen || sches Lexikon Bayerns Propylaeum osmikon musiconn Handschriftenportal BSB-Ink online VD 16 VD 17 VD 18 Deutsche Biographie Biographie-Portal Bildarchiv s || ung Bestände chevron_right Zur "
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb00008257",
+      "title": "bsb00008257",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008257/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00008257",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb00026277",
+      "title": "bsb00026277",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00026277/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00026277",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb00051697",
+      "title": "bsb00051697",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00051697/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00051697",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb10224071",
+      "title": "bsb10224071",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10224071/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10224071",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb10522487",
+      "title": "bsb10522487",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10522487/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10522487",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "koptisch",
+      "id": "bsb10627438",
+      "title": "bsb10627438",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10627438/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10627438",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_static",
+      "query": "aethiopisch",
+      "title": "BSB Orient page: aethiopisch",
+      "url": "https://www.bsb-muenchen.de/sammlungen/orient/sprachen/aethiopisch/",
+      "provider": "Bayerische Staatsbibliothek",
+      "facts": "ienst Dokumentlieferung Altes Buch Hochauflösende Digitalisate über DaFo (Daten für die Forschung) Fotos aus dem Bildarchiv eBooks on Demand Besuche vo || Ostlesesaal Lesesaal Musik/Karten/Bilder Lesesaal Handschriften und Alte Drucke Arbeitsplatz in einem Forschungslesesaal buchen Arbeits- und Studienaufen || sches Lexikon Bayerns Propylaeum osmikon musiconn Handschriftenportal BSB-Ink online VD 16 VD 17 VD 18 Deutsche Biographie Biographie-Portal Bildarchiv s || ung Bestände chevron_right Zur "
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb00008257",
+      "title": "bsb00008257",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008257/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00008257",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb00051697",
+      "title": "bsb00051697",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00051697/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00051697",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb00162433",
+      "title": "bsb00162433",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00162433/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00162433",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb10218836",
+      "title": "bsb10218836",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10218836/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10218836",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb10218837",
+      "title": "bsb10218837",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10218837/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10218837",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "aethiopisch",
+      "id": "bsb10690991",
+      "title": "bsb10690991",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10690991/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb10690991",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_page_link",
+      "query": "aethiopisch",
+      "title": "027a6661-b7f0-4928-ad20-696de491bb5f",
+      "url": "https://www.digitale-sammlungen.de/de/c/027a6661-b7f0-4928-ad20-696de491bb5f",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_static",
+      "query": "arabisch",
+      "title": "BSB Orient page: arabisch",
+      "url": "https://www.bsb-muenchen.de/sammlungen/orient/sprachen/arabisch/",
+      "provider": "Bayerische Staatsbibliothek",
+      "facts": "ienst Dokumentlieferung Altes Buch Hochauflösende Digitalisate über DaFo (Daten für die Forschung) Fotos aus dem Bildarchiv eBooks on Demand Besuche vo || Ostlesesaal Lesesaal Musik/Karten/Bilder Lesesaal Handschriften und Alte Drucke Arbeitsplatz in einem Forschungslesesaal buchen Arbeits- und Studienaufen || sches Lexikon Bayerns Propylaeum osmikon musiconn Handschriftenportal BSB-Ink online VD 16 VD 17 VD 18 Deutsche Biographie Biographie-Portal Bildarchiv s || ung Bestände chevron_right Zur "
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00008269",
+      "title": "bsb00008269",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008269/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00008269",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00013024",
+      "title": "bsb00013024",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00013024/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00013024",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00018809",
+      "title": "bsb00018809",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00018809/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00018809",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00022566",
+      "title": "bsb00022566",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00022566/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00022566",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00026277",
+      "title": "bsb00026277",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00026277/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00026277",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00036301",
+      "title": "bsb00036301",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036301/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00036301",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00036421",
+      "title": "bsb00036421",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036421/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00036421",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00037515",
+      "title": "bsb00037515",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037515/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00037515",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00037517",
+      "title": "bsb00037517",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037517/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00037517",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00037534",
+      "title": "bsb00037534",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037534/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00037534",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00040328",
+      "title": "bsb00040328",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00040328/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00040328",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00045957",
+      "title": "bsb00045957",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00045957/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00045957",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00045958",
+      "title": "bsb00045958",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00045958/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00045958",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00047627",
+      "title": "bsb00047627",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047627/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00047627",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00047628",
+      "title": "bsb00047628",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047628/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00047628",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00047630",
+      "title": "bsb00047630",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047630/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00047630",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00047640",
+      "title": "bsb00047640",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047640/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00047640",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00048406",
+      "title": "bsb00048406",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00048406/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00048406",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00065964",
+      "title": "bsb00065964",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00065964/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00065964",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00077202",
+      "title": "bsb00077202",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00077202/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00077202",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00089768",
+      "title": "bsb00089768",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00089768/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00089768",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00096317",
+      "title": "bsb00096317",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00096317/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00096317",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00096819",
+      "title": "bsb00096819",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00096819/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00096819",
+      "provider": "Bayerische Staatsbibliothek"
+    },
+    {
+      "source": "bsb_iiif",
+      "query": "arabisch",
+      "id": "bsb00103377",
+      "title": "bsb00103377",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00103377/manifest",
+      "view_url": "https://www.digitale-sammlungen.de/de/view/bsb00103377",
+      "provider": "Bayerische Staatsbibliothek"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "state": "Bayern",
+  "priority_rules": {
+    "1": "مسيحي عام",
+    "2": "مسيحي شرقي",
+    "3": "مسيحي غربي"
+  },
+  "counts": {
+    "total_listed": 22,
+    "keep_yes": 12,
+    "investigate": 10,
+    "eastern_very_high_high": 7
+  },
+  "top_targets": [
+    "by-01 BSB München",
+    "by-02 St. Bonifaz/Andechs",
+    "by-03 Eichstätt Christlicher Orient",
+    "by-04 Erlangen",
+    "by-22 MDZ"
+  ]
+}

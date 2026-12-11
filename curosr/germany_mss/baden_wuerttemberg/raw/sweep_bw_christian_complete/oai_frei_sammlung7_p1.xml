@@ -1,0 +1,415 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T06:19:16Z</responseDate><request verb='ListRecords' metadataPrefix='oai_dc' set='sammlung7'>http://diglit.ub.uni-freiburg.de/oai</request><ListRecords><record><header><identifier>oai:dl.ub.uni-freiburg.de:214</identifier><datestamp>2026-07-24T16:44:17Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Philo, Alexandrinus</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 63: Philo Judaeus, Fragment</dc:title>
+<dc:date>[1. Hälfte 7. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 7. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/antiphonarium1450</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2142</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:23151</identifier><datestamp>2026-07-25T20:08:28Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Töpplin, Elsbet [SchreiberIn]</dc:creator>
+<dc:title>Augustinermuseum Freiburg i. Br., Inv.-Nr. 2025/018:  Antiphonarium und Evangelium für Gründonnerstag - Augustinermuseum, Inv.-Nr. 2025/018</dc:title>
+<dc:date>[vor 1476]</dc:date>
+<dcterms:issued>[vor 1476]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/antiphonarium_2025018</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-231515</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19682</identifier><datestamp>2026-07-25T20:25:02Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Apelius, Johannes</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 1277, 12 an INK: Conclusiones De probationibus et praesumptionibus</dc:title>
+<dc:date>13.7.1582</dc:date>
+<dcterms:issued>13.7.1582</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/apelius1582</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-196828</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:98</identifier><datestamp>2026-10-26T10:41:51Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Augustinus, Aurelius; Isidorus Hispalensis; Bernardus Claraevallensis; Ausonius, Decimus Magnus; Hildebertus Lavardinensis; Reinfridus [Sonst.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 9: Sammelhandschrift Augustinus – Isidorus Hispalensis</dc:title>
+<dc:date>[2. Hälfte 12. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/augustinus1151</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-981</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:19953</identifier><datestamp>2026-07-25T21:31:52Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Geissinger, Joseph Felizian</dc:creator>
+<dc:title>Stadtarchiv Freiburg i. Br., B 1 Nr. 48: Zusamentrag von den Herzogen von Zähringen</dc:title>
+<dc:date>1782</dc:date>
+<dcterms:issued>1782</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/b1-h48</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-199537</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:20020</identifier><datestamp>2026-07-25T21:32:18Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Geissinger, Joseph Felizian</dc:creator>
+<dc:title>Protocoll der Zunft zum Elephanten</dc:title>
+<dc:date>1789</dc:date>
+<dcterms:issued>1789</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/b5-hXXIII</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-200205</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:208</identifier><datestamp>2026-07-24T17:03:12Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Burchardus Wormaciensis; Innocentius II., Papst; Paschalis II., Papst; Bernoldus Constantiensis [Sonst.]; Eberhardus, Constantiensis [Begr.]</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Hs. 7: Sammelhandschrift Burchardus Wormatiensis</dc:title>
+<dcterms:alternative>Hs. 7</dcterms:alternative>
+<dc:date>[ca. 1034–1046]</dc:date>
+<dcterms:issued>[ca. 1034–1046]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/decretorum1034</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-2085</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15162</identifier><datestamp>2026-07-26T14:14:54Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 1: Fragment aus Antiphonarium</dc:title>
+<dc:date>[15. Jh.]</dc:date>
+<dcterms:issued>[15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151624</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15171</identifier><datestamp>2026-07-26T14:14:55Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 10: Fragment aus Missale</dc:title>
+<dc:date>[1. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm10</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151716</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15172</identifier><datestamp>2026-07-26T14:14:56Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 11: Fragment aus Missale</dc:title>
+<dc:date>[1. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm11</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151722</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15173</identifier><datestamp>2026-07-26T14:14:57Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 12: Fragment aus Tonar</dc:title>
+<dcterms:alternative>Tonar, Fragment</dcterms:alternative>
+<dc:date>[2. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm12</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151730</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15174</identifier><datestamp>2026-07-26T14:14:59Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 13: Fragment aus Antiphonarium</dc:title>
+<dc:date>[2. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm13</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151743</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15176</identifier><datestamp>2026-07-26T14:15:00Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 14: Fragment aus Antiphonarium</dc:title>
+<dc:date>[1. Hälfte 12. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm14</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151766</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15177</identifier><datestamp>2026-07-26T14:15:01Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 15: Fragment aus Missale</dc:title>
+<dc:date>[2. Hälfte 15. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm15</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151777</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15178</identifier><datestamp>2026-07-26T14:15:02Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 16: Fragment aus Nokturnale</dc:title>
+<dc:date>[2. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm16</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151780</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15179</identifier><datestamp>2026-07-26T14:15:03Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm 17: Fragment aus Graduale</dc:title>
+<dc:date>[12. Jh.]</dc:date>
+<dcterms:issued>[12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm17</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151798</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15180</identifier><datestamp>2026-07-26T14:15:03Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 18: Absolutionen und Benediktionen, Fragment</dc:title>
+<dc:date>[1. Hälfte 18. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 18. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm18</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151801</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15181</identifier><datestamp>2026-07-26T14:15:04Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 19: Fragment aus Antiphonarium</dc:title>
+<dc:date>[2. Hälfte 15. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm19</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151813</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15163</identifier><datestamp>2026-07-26T14:15:05Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 2: Fragment aus Graduale</dc:title>
+<dc:date>[2. Hälfte 12. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151637</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15231</identifier><datestamp>2026-07-26T14:15:07Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 20: Fragmente aus Antiphonarium</dc:title>
+<dc:date>[2. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm20</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-152314</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15232</identifier><datestamp>2026-07-26T14:15:08Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 21: Fragmente aus Antiphonarium</dc:title>
+<dc:date>[15. Jh.]</dc:date>
+<dcterms:issued>[15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm21</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-152328</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15233</identifier><datestamp>2026-07-26T14:15:09Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 22: Fragment aus Reimoffizium</dc:title>
+<dc:date>[1. Hälfte 15. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm22</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-152339</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14125</identifier><datestamp>2026-07-26T14:15:10Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 23: Fragmente aus Sequentiar</dc:title>
+<dc:date>[13. Jh.]</dc:date>
+<dcterms:issued>[13. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm23</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141255</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14126</identifier><datestamp>2026-07-26T14:15:11Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 24: Fragment aus Missale</dc:title>
+<dc:date>[2. Hälfte 12. Jh. / 1. Hälfte 13. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 12. Jh. / 1. Hälfte 13. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm24</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141260</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14127</identifier><datestamp>2026-07-26T14:15:12Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 25: Fragment aus Missale</dc:title>
+<dc:date>[2. Hälfte 12. Jh. / 1. Hälfte 13. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 12. Jh. / 1. Hälfte 13. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm25</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141277</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14128</identifier><datestamp>2026-07-26T14:15:13Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 26: Gebetbuch, Fragment</dc:title>
+<dc:date>[um 1500]</dc:date>
+<dcterms:issued>[um 1500]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm26</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141285</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14129</identifier><datestamp>2026-07-26T14:15:15Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Paulus, Diaconus</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 27: Historia Romana, Fragment</dc:title>
+<dcterms:alternative>Paulus Diaconus, Fragment</dcterms:alternative>
+<dc:date>[1. Hälfte 12. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm27</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141296</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14131</identifier><datestamp>2026-07-26T14:15:16Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 28: Fragment aus Sequentiar</dc:title>
+<dc:date>[2. Hälfte 15. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm28</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141312</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14132</identifier><datestamp>2026-07-26T14:15:17Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 29: Fragmente aus Gradualien</dc:title>
+<dc:date>[2. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm29</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141323</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:15164</identifier><datestamp>2026-07-26T14:15:18Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 3: Fragment aus Antiphonarium</dc:title>
+<dc:date>[12. Jh.]</dc:date>
+<dcterms:issued>[12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-151642</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14133</identifier><datestamp>2026-07-26T14:15:19Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 30: Fragment aus Missale</dc:title>
+<dc:date>[1. Hälfte 15. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 15. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm30</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141333</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14143</identifier><datestamp>2026-07-26T14:15:20Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 31: Fragment aus Responsoriale</dc:title>
+<dc:date>[1. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm31</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141437</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14144</identifier><datestamp>2026-07-26T14:15:21Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 32: Sententiae e libris Salomonis bibliae sacrae, Fragment</dc:title>
+<dc:date>[etwa 2. Viertel 9. Jh.]</dc:date>
+<dcterms:issued>[etwa 2. Viertel 9. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm32</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141440</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14145</identifier><datestamp>2026-07-26T14:15:22Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 33: Missale, Fragment</dc:title>
+<dc:date>[14. Jh.]</dc:date>
+<dcterms:issued>[14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm33</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141453</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14146</identifier><datestamp>2026-07-26T14:15:25Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Iordanus, de Quedlinburgo</dc:creator>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 34: Sermones de tempore, Fragment</dc:title>
+<dcterms:alternative>Jordanus de Quedlinburg, Fragment</dcterms:alternative>
+<dc:date>[1. Hälfte 14. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 14. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm34</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141466</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14147</identifier><datestamp>2026-07-26T14:15:26Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 35: Nekrolog, Fragment</dc:title>
+<dc:date>[um 1300 (vor 1326)]</dc:date>
+<dcterms:issued>[um 1300 (vor 1326)]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm35</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141471</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14148</identifier><datestamp>2026-07-26T14:15:27Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 36: Missale, Fragment</dc:title>
+<dc:date>[11. Jh.]</dc:date>
+<dcterms:issued>[11. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm36</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141487</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14150</identifier><datestamp>2026-07-26T14:15:28Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 37: Missale, Fragment</dc:title>
+<dc:date>[1. Hälfte 11. Jh.]</dc:date>
+<dcterms:issued>[1. Hälfte 11. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm37</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141507</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14151</identifier><datestamp>2026-07-26T14:15:29Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung7</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 38: Missale, Fragment</dc:title>
+<dc:date>[12. Jh.]</dc:date>
+<dcterms:issued>[12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm38</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141516</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:14152</identifier><datestamp>2026-07-26T14:15:31Z</datestamp><setSpec>sammlung7</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsbibliothek Freiburg i. Br., Fragm. 39: Missale, Fragment</dc:title>
+<dc:date>[2. Hälfte 12. Jh.]</dc:date>
+<dcterms:issued>[2. Hälfte 12. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/fragm39</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-141529</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Freiburger Handschriften</dc:ispartof>
+</oai_dc:dc></metadata></record><resumptionToken>oai_dc/sammlung7///fragm39</resumptionToken></ListRecords></OAI-PMH>

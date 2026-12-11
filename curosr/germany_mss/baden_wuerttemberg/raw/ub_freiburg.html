@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html class="no-js" lang="de">
+<head>
+
+<meta charset="utf-8">
+<!-- 
+	This website is powered by TYPO3 - inspiring people to share!
+	TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.
+	TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.
+	Information and contribution at https://typo3.org/
+-->
+
+
+<link rel="shortcut icon" href="/images/icons/ub-freiburg.ico" type="image/vnd.microsoft.icon">
+<title>Universitätsbibliothek Freiburg: Universitätsbibliothek Freiburg</title>
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<meta name="generator" content="TYPO3 CMS" />
+<meta name="description" content="Die Universitätsbibliothek Freiburg ist die zentrale wissenschaftliche Bibliothek der Albert-Ludwigs-Universität Freiburg mit Angeboten zu Literatur, Lernen, Forschen und Publizieren." />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0" />
+<meta name="twitter:card" content="summary" />
+
+
+<link rel="stylesheet" type="text/css" href="/css/vendor/bootstrap.min.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/css/screen.css?1793094814" media="all">
+<link rel="stylesheet" type="text/css" href="/typo3conf/ext/ubfr_template_provider/Resources/Public/Dist/css/ubfr-website.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/fa/css/font-awesome.min.css?1669372531" media="all">
+<link rel="stylesheet" type="text/css" href="/css/leaflet/leaflet.css?1785232324" media="all">
+
+
+
+
+<script src="/js/dist/modernizr.custom.2.8.3.min.js?1669372531" type="text/javascript"></script>
+<!--[if lt IE 9]><script src="/js/dist/respond.min.js?1669372531" type="text/javascript"></script><![endif]-->
+<script src="/js/dist/jquery-1.11.2.min.js?1669372531" type="text/javascript"></script>
+<script src="https://chat.ub.uni-freiburg.de/js/compiled/chat_popup.js" type="text/javascript"></script>
+<script src="/js/leaflet/leaflet.js?1785230489" type="text/javascript"></script>
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Library",
+  "@id": "https://www.ub.uni-freiburg.de/#library",
+  "name": "Universitätsbibliothek Freiburg",
+  "alternateName": [
+    "UB Freiburg",
+    "University Library Freiburg"
+  ],
+  "description": "Die Universitätsbibliothek Freiburg ist die zentrale wissenschaftliche Bibliothek der Albert-Ludwigs-Universität Freiburg.",
+  "url": "https://www.ub.uni-freiburg.de/",
+  "logo": "https://www.ub.uni-freiburg.de/fileadmin/ub/images/web/ub_logo.png",
+  "image": "https://www.ub.uni-freiburg.de/fileadmin/ub/images/web/Universitaetsbibliothek_Freiburg_Foto_Juergen_Gocke_Universitaet_Freiburg.jpg",
+  "sameAs": [
+    "https://isil.staatsbibliothek-berlin.de/isil/DE-25",
+    "https://d-nb.info/gnd/31816-4",
+    "https://www.wikidata.org/wiki/Q2496308",
+    "https://de.wikipedia.org/wiki/Universitätsbibliothek_Freiburg",
+    "https://en.wikipedia.org/wiki/University_Library_Freiburg"
+  ],
+  "telephone": "+49 761 203 3918",
+  "email": "info@ub.uni-freiburg.de",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Platz der Universität 2",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg im Breisgau",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE"
+  },
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Albert-Ludwigs-Universität Freiburg",
+    "alternateName": "University of Freiburg",
+    "url": "https://www.uni-freiburg.de/",
+    "sameAs": [
+      "https://ror.org/0245cg223",
+      "https://d-nb.info/gnd/2024338-8",
+      "https://www.wikidata.org/wiki/Q153987",
+      "https://de.wikipedia.org/wiki/Albert-Ludwigs-Universität_Freiburg",
+      "https://en.wikipedia.org/wiki/University_of_Freiburg"
+    ]
+  }
+}
+</script>
+<link rel="apple-touch-icon" href="/images/icons/ubfr-touch-32.png">
+<link rel="apple-touch-icon" sizes="57x57" href="/images/icons/ubfr-touch-32.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/images/icons/ubfr-touch-60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/images/icons/ubfr-touch-72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/images/icons/ubfr-touch-76.png">
+<link rel="apple-touch-icon" sizes="96x96" href="/images/icons/ubfr-touch-96.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/images/icons/ubfr-touch-114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/images/icons/ubfr-touch-120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/images/icons/ubfr-touch-144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/images/icons/ubfr-touch-152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/icons/ubfr-touch-180.png">
+<link rel="search" type="application/opensearchdescription+xml" title="Katalog plus" href="https://www.ub.uni-freiburg.de/fileadmin/ub/xml/OpenSearchDescription/opac_ub_freiburg.xml" />
+<link rel="alternate" hreflang="de-DE" href="https://www.ub.uni-freiburg.de/"/>
+<link rel="alternate" hreflang="en-US" href="https://www.ub.uni-freiburg.de/en/"/>
+<link rel="alternate" hreflang="x-default" href="https://www.ub.uni-freiburg.de/"/>
+
+<link rel="canonical" href="https://www.ub.uni-freiburg.de/"/>
+
+
+</head>
+<body class="page-layout-start section-color-7">
+
+
+<nav class="sr-only sr-only-focusable">
+	<ul>
+		<li><a accesskey="1" href="#mainNavigation">Zur Hauptnavigation dieser Seite</a></li>
+		<li><a accesskey="2" href="#mainContent">Zum Hauptinhalt dieser Seite</a></li>
+		<li><a accesskey="3" href="#miniSearch">Zur Suche</a></li>
+	</ul>
+</nav>
+<div id="fixedSidePanel">
+        <a href="https://www.uni-freiburg.de/" target="_blank"><img src="/images/ufr-logo-black.png" title="Universität Freiburg" alt="Universität Freiburg" /></a>
+</div>
+
+<div id="metaNavigationPanel">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<a id="closeMetaLayer"><span class="icon icon-ubfr-close"></span></a>
+				<div class="meta-content">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<header id="pageHead" style="background-image: url('https://www.ub.uni-freiburg.de/fileadmin/_processed_/e/b/csm_IMG_7634-bearb-2_ada15e8046.jpg');">
+	<div class="container">
+		<div class="header-banner">
+			<button type="button" class="toggle-navigation area-outset" data-target="#mainUiPanel">
+				<span class="sr-only">Navigation ein- / ausblenden</span>
+				<span class="icon icon-ubfr-bars"></span>
+			</button>
+			<div id="pageLogo" role="banner">
+	<a href="/">
+		<img src="/images/ubf.logo_website_l-1.svg" alt="Zur Startseite der Universitätsbibliothek Freiburg" />
+	</a>
+</div>
+			<div id="mainUiPanel" class="collapsed page-start" role="navigation">
+				<button type="button" class="toggle-navigation" data-target="#mainUiPanel">
+					<span class="sr-only">Navigation ein- / ausblenden</span>
+					<span class="icon icon-ubfr-bars"></span>
+				</button>
+				
+<nav id="metaNavigation" aria-labelledby="metaNavigation">
+	
+		<ul>
+			
+				<li>
+					
+							<a href="/kontakt-kurz/"
+							   data-menu-uid="4389"
+							   data-ajax-request="/kontakt-kurz/rawcontent/">
+								Kontakt
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/konto/"
+							   data-menu-uid="4317"
+							   data-ajax-request="/konto/rawcontent/">
+								Konto
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/infos-fuer/"
+							   data-menu-uid="4328"
+							   data-ajax-request="/infos-fuer/rawcontent/">
+								Infos für ...
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/fachportale/"
+							   data-menu-uid="4270"
+							   data-ajax-request="/fachportale/rawcontent/">
+								Fachportale
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/freie-plaetze/"
+							   data-menu-uid="4374"
+							   data-ajax-request="/freie-plaetze/rawcontent/">
+								Freie Plätze
+							</a>
+						
+				</li>
+			
+				<li>
+					
+							<a href="/a-bis-z/">
+								A bis Z
+							</a>
+						
+				</li>
+			
+		</ul>
+	
+</nav>
+
+
+					<nav id="websiteSearch">
+		<ul>
+			<li><a href="https://katalog.ub.uni-freiburg.de/opac/Web/" title="Diese Website durchsuchen" alt="Diese Website durchsuchen"><i class="fa fa-search"></i></a></li>
+		</ul>
+	</nav>
+
+					<nav id="signLanguage" aria-labelledby="signLanguage">
+		<ul>
+			<li><a href="/go/gebaerdensprache" title="Gebärdensprache Mediathek"><i class="fa fa-sign-language"></i></a></li>
+		</ul>
+	</nav>
+
+					<nav id="easyLanguage" aria-labelledby="easyLanguage">
+		<ul>
+			<li><a href="/go/leichte_sprache" title="Leichte Sprache"><i class="fa fa-universal-access"></i></a></li>
+		</ul>
+	</nav>
+
+				
+
+	<nav id="languageSwitch" aria-labelledby="languageSwitch">
+		<ul><li><a href="/en/">en</a></li><li class="ui-state-active"><a href="/">de</a></li></ul>
+	</nav>
+
+
+				<nav id="mainNavigation" aria-labelledby="mainNavigation">
+	<ul class="mainlevel"><li class="collapsed has-sub" data-menu-id="5159"><a href="/suchen-leihen/"><span class="link-label">Suchen & Leihen</span><span class="toggle-subnav" data-target=".child-5159"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/suchen-leihen/">Suchen & Leihen im Überblick</a></span><ul class="sublevel-1 child-5159"><li class="collapsed has-sub"><a href="/suchen-leihen/was-finde-ich-wo/"><span class="link-label">Was finde ich wo?</span><span class="toggle-subnav" data-target=".child-3794"></span></a><ul class="sublevel-2 collapsed child-3794"><li><a href="https://katalog.ub.uni-freiburg.de"><span>Katalog plus</span></a></li><li><a href="/suchen-leihen/was-finde-ich-wo/neuerwerbungen/"><span>Neuerwerbungen</span></a></li><li><a href="/suchen-leihen/was-finde-ich-wo/standnummern/"><span>Standnummern</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/praesenzbestaende/"><span class="link-label">Präsenzbestände</span><span class="toggle-subnav" data-target=".child-4232"></span></a><ul class="sublevel-2 collapsed child-4232"><li><a href="/suchen-leihen/praesenzbestaende/lesesaalbestaende/"><span>Lesesaalbestände</span></a></li><li><a href="/suchen-leihen/praesenzbestaende/tages-und-wochenzeitungen/"><span>Tages- und Wochenzeitungen</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/digitale-bibliothek/"><span class="link-label">Digitale Bibliothek</span><span class="toggle-subnav" data-target=".child-3599"></span></a><ul class="sublevel-2 collapsed child-3599"><li><a href="/suchen-leihen/digitale-bibliothek/datenbanken/"><span>Datenbanken</span></a></li><li><a href="/suchen-leihen/digitale-bibliothek/e-books/"><span>E-Books</span></a></li><li><a href="/suchen-leihen/digitale-bibliothek/e-journals/"><span>E-Journals</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/freiburger-historische-bestaende-digital/"><span class="link-label">Freiburger historische Bestände – digital</span><span class="toggle-subnav" data-target=".child-14"></span></a></li><li class="collapsed"><a href="/suchen-leihen/anmeldung-zur-ausleihe/"><span>Anmeldung zur Ausleihe</span></a></li><li class="collapsed has-sub"><a href="/suchen-leihen/wie-leihe-ich-aus/"><span class="link-label">Wie leihe ich aus?</span><span class="toggle-subnav" data-target=".child-1008"></span></a><ul class="sublevel-2 collapsed child-1008"><li><a href="/suchen-leihen/wie-leihe-ich-aus/adressaenderung/"><span>Adressänderung</span></a></li><li><a href="/suchen-leihen/wie-leihe-ich-aus/verlust-von-ausweis-medien-oder-schliessfachchips/"><span>Verlust von Ausweis, Medien oder Schließfachchips</span></a></li></ul></li><li class="collapsed has-sub"><a href="/suchen-leihen/fernleihe-und-dokumentlieferdienste/"><span class="link-label">Fernleihe und Dokumentlieferdienste</span><span class="toggle-subnav" data-target=".child-1070"></span></a><ul class="sublevel-2 collapsed child-1070"><li><a href="/suchen-leihen/fernleihe-und-dokumentlieferdienste/campus-scandienst/"><span>Campus-Scandienst</span></a></li></ul></li><li class="collapsed"><a href="/suchen-leihen/geraeteausleihe/"><span>Geräteausleihe</span></a></li><li class="collapsed"><a href="/suchen-leihen/digitalisierungsservice/"><span>Digitalisierungsservice</span></a></li><li class="collapsed"><a href="/suchen-leihen/anschaffungsvorschlag/"><span>Anschaffungsvorschlag</span></a></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="5160"><a href="/lernen-arbeiten/"><span class="link-label">Lernen & Arbeiten</span><span class="toggle-subnav" data-target=".child-5160"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/lernen-arbeiten/">Lernen & Arbeiten im Überblick</a></span><ul class="sublevel-1 child-5160"><li class="collapsed has-sub"><a href="/lernen-arbeiten/einfuehrungen-und-kurse/"><span class="link-label">Einführungen und Kurse</span><span class="toggle-subnav" data-target=".child-1120"></span></a><ul class="sublevel-2 collapsed child-1120"><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/fuehrungen/"><span>Führungen</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/angebote-fuer-schuelergruppen/"><span>Angebote für Schülergruppen</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/medienkompetenz/"><span>Medienkompetenz</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/coffee-lectures/"><span>Coffee Lectures</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/ki-im-studium/"><span>KI im Studium</span></a></li><li><a href="/lernen-arbeiten/einfuehrungen-und-kurse/wissensschub/"><span>WissensschUB</span></a></li></ul></li><li class="collapsed"><a href="/lernen-arbeiten/literaturverwaltung/"><span>Literaturverwaltung</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/arbeitsplaetze/"><span class="link-label">Arbeitsplätze</span><span class="toggle-subnav" data-target=".child-1212"></span></a><ul class="sublevel-2 collapsed child-1212"><li><a href="/lernen-arbeiten/arbeitsplaetze/einzelarbeitsplaetze/"><span>Einzelarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/gruppenarbeitsplaetze/"><span>Gruppenarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/medienarbeitsplaetze/"><span>Medienarbeitsplätze</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/schulungsraeume/"><span>Schulungsräume</span></a></li><li><a href="/lernen-arbeiten/arbeitsplaetze/eltern-kind-raum/"><span>Eltern-Kind-Raum</span></a></li></ul></li><li class="collapsed"><a href="/lernen-arbeiten/regeln-und-freiheiten/"><span>Regeln und Freiheiten</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/barrierefreie-bibliothek/"><span class="link-label">Barrierefreie Bibliothek</span><span class="toggle-subnav" data-target=".child-1138"></span></a></li><li class="collapsed"><a href="/lernen-arbeiten/scannen-kopieren-drucken/"><span>Scannen, kopieren, drucken</span></a></li><li class="collapsed"><a href="/lernen-arbeiten/internet-telefon-und-steckdosen/"><span>Internet, Telefon und Steckdosen</span></a></li><li class="collapsed"><a href="/lernen-arbeiten/fundsachen/"><span>Fundsachen</span></a></li><li class="collapsed has-sub"><a href="/lernen-arbeiten/schliessfaecher/"><span class="link-label">Schließfächer</span><span class="toggle-subnav" data-target=".child-3506"></span></a></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="5162"><a href="/forschen-publizieren/"><span class="link-label">Forschen & Publizieren</span><span class="toggle-subnav" data-target=".child-5162"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/forschen-publizieren/">Forschen & Publizieren im Überblick</a></span><ul class="sublevel-1 child-5162"><li class="collapsed has-sub"><a href="/forschen-publizieren/open-science/"><span class="link-label">Open Science</span><span class="toggle-subnav" data-target=".child-4980"></span></a><ul class="sublevel-2 collapsed child-4980"><li><a href="/forschen-publizieren/open-science/open-access/"><span>Open Access</span></a></li><li><a href="/forschen-publizieren/open-science/forschungsdaten-open-data/"><span>Forschungsdaten / Open Data</span></a></li><li><a href="/forschen-publizieren/open-science/open-educational-resources/"><span>Open Educational Resources</span></a></li></ul></li><li class="collapsed has-sub"><a href="/forschen-publizieren/digital-humanities/"><span class="link-label">Digital Humanities</span><span class="toggle-subnav" data-target=".child-5167"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/digitale-infrastrukturen/"><span class="link-label">Digitale Infrastrukturen</span><span class="toggle-subnav" data-target=".child-5168"></span></a><ul class="sublevel-2 collapsed child-5168"><li><a href="/forschen-publizieren/digitale-infrastrukturen/doi-kontaktstelle/"><span>DOI-Kontaktstelle</span></a></li></ul></li><li class="collapsed"><a href="/forschen-publizieren/forschungsunterstuetzung/"><span>Forschungsunterstützung</span></a></li><li class="collapsed"><a href="/forschen-publizieren/medienproduktion/"><span>Medienproduktion</span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/veranstaltungsaufzeichnung/"><span class="link-label">Veranstaltungsaufzeichnung</span><span class="toggle-subnav" data-target=".child-5032"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/fachliche-unterstuetzung/"><span class="link-label">Fachliche Unterstützung</span><span class="toggle-subnav" data-target=".child-128"></span></a></li><li class="collapsed has-sub"><a href="/forschen-publizieren/fachportale/"><span class="link-label">Fachportale</span><span class="toggle-subnav" data-target=".child-805"></span></a><ul class="sublevel-2 collapsed child-805"><li><a href="/forschen-publizieren/fachportale/allgemeines-studium-lehre-forschung/"><span>Allgemeines – Studium, Lehre, Forschung</span></a></li><li><a href="/forschen-publizieren/fachportale/rechts-wirtschafts-und-sozialwissenschaften/"><span>Rechts-, Wirtschafts- und Sozialwissenschaften</span></a></li><li><a href="/forschen-publizieren/fachportale/naturwissenschaften-mathematik-medizin/"><span>Naturwissenschaften, Mathematik, Medizin</span></a></li><li><a href="/forschen-publizieren/fachportale/geistes-und-kulturwissenschaften/"><span>Geistes- und Kulturwissenschaften</span></a></li></ul></li></ul></div></div></li><li class="collapsed has-sub" data-menu-id="54"><a href="/ihre-ub/"><span class="link-label">Die UB</span><span class="toggle-subnav" data-target=".child-54"></span></a><div class="submenu-layer"><div class="submenu-content"><span class="section-title"><a href="/ihre-ub/">Die UB im Überblick</a></span><ul class="sublevel-1 child-54"><li class="collapsed has-sub"><a href="/ihre-ub/aktuelle-nachrichten/"><span class="link-label">Aktuelle Nachrichten</span><span class="toggle-subnav" data-target=".child-26"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/veranstaltungen/"><span class="link-label">Veranstaltungen</span><span class="toggle-subnav" data-target=".child-5"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/presse-und-oeffentlichkeitsarbeit/"><span class="link-label">Presse- und Öffentlichkeitsarbeit</span><span class="toggle-subnav" data-target=".child-1071"></span></a><ul class="sublevel-2 collapsed child-1071"><li><a href="/ihre-ub/presse-und-oeffentlichkeitsarbeit/pressespiegel/"><span>Pressespiegel</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/das-neue-gebaeude/"><span class="link-label">Das UB-Gebäude</span><span class="toggle-subnav" data-target=".child-3678"></span></a><ul class="sublevel-2 collapsed child-3678"><li><a href="/ihre-ub/das-neue-gebaeude/architektur/"><span>Architektur</span></a></li><li><a href="/ihre-ub/das-neue-gebaeude/jubilaeum-2025-10-jahre-neues-gebaeude/"><span>Jubiläum 2025: 10 Jahre neues Gebäude</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/bibliotheksprofil/"><span class="link-label">Bibliotheksprofil</span><span class="toggle-subnav" data-target=".child-1046"></span></a><ul class="sublevel-2 collapsed child-1046"><li><a href="/ihre-ub/bibliotheksprofil/ub-in-zahlen/"><span>UB in Zahlen</span></a></li><li><a href="/ihre-ub/bibliotheksprofil/struktur/"><span>Organisationsstruktur</span></a></li></ul></li><li class="collapsed has-sub"><a href="/ihre-ub/historische-sammlungen/"><span class="link-label">Historische Sammlungen</span><span class="toggle-subnav" data-target=".child-863"></span></a></li><li class="collapsed"><a href="/medienzentrum/"><span>Medienzentrum</span></a></li><li class="collapsed"><a href="/standorte/fachbibliotheken/"><span>Fachbibliotheken</span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/kooperationen-und-projekte/"><span class="link-label">Kooperationen und Projekte</span><span class="toggle-subnav" data-target=".child-4240"></span></a></li><li class="collapsed has-sub"><a href="/ihre-ub/ub-als-arbeitgeber/"><span class="link-label">UB als Arbeitgeber</span><span class="toggle-subnav" data-target=".child-4238"></span></a></li></ul></div></div></li></ul>
+</nav>
+
+			</div>
+			<div id="miniSearch" role="search">
+	<form action="https://katalog.ub.uni-freiburg.de/link" method="get">
+		<span class="input-flush">
+			<label for="SearchField" class="sr-only sr-only-focusable">Diese Website durchsuchen</label>
+			<input class="searchfield input-prompt" type="text" id="SearchField" name="simple" data-placeholder="Suche ..." placeholder="Suche ...">
+			<span class="flush-button hidden"><span class="icon icon-fa-close-circle"></span></span>
+		</span>
+		<button id="mainSearchButton" aria-label="Suchen" type="submit"><span class="icon icon-ubfr-search"></span></button>
+		<input type="hidden" name="searchSelection" value="katalog" />
+		<input type="hidden" name="source" value="homepage" />
+		
+	</form>
+</div>
+
+		</div>
+		<div class="header-banner-print">
+	<img src="/images/ub.logo_de_sw_web-druck.svg" alt="Universitätsbibliothek Freiburg" />
+</div>
+	</div>
+</header>
+<div id="contentWrapper">
+	
+	
+<div class="fluid-box bg-color-2">
+	<div class="fluid-box-content">
+		<span class="box-title">Aktuelles – bleiben Sie informiert!</span>
+		
+
+
+	
+
+		
+
+	
+		<div class="latest-news-teaser autoheight-grid-container">
+	<ul class="row">
+		
+			<li class="col-lg-3 col-sm-6">
+				
+
+
+		<div class="news-teaser-item autoheight-grid-element">
+	
+
+    
+            <a href="/ihre-ub/aktuelle-nachrichten/universitaetsbibliothek-vom-24122026-bis-03012027-geschlossen/">
+                
+    
+    <span class="news-date">25.11.2026</span>
+    <span class="news-title">Universitätsbibliothek vom 24.12.2026 bis 03.01.2027 geschlossen</span>
+    
+			<span class="news-teaser">
+				Bitte beachten Sie: Die UB und ihre Fachbibliotheken bleiben vom 24.12.2026 bis 03.01.2027 geschlossen. 
+Am 23.12.2026 und am 04. und 05.01.2027 gelten für einige Fachbibliotheken gesonderte Öffnungs- und Servicezeiten.
+			</span>
+    
+
+            </a>
+        
+</div>
+			</li>
+		
+			<li class="col-lg-3 col-sm-6">
+				
+
+
+		<div class="news-teaser-item autoheight-grid-element">
+	
+
+    
+            <a href="/ihre-ub/aktuelle-nachrichten/ki-im-studium-grundlagen-grenzen-gute-praxis-1/">
+                
+    
+    <span class="news-date">25.11.2026</span>
+    <span class="news-title">KI im Studium: Grundlagen, Grenzen, gute Praxis</span>
+    
+			<span class="news-teaser">
+				Studierende aller Fachrichtungen können sich über Einsatzmöglichkeiten generativer KI informieren. Die Schulung wird im Wintersemester an vier Terminen angeboten.
+			</span>
+    
+
+            </a>
+        
+</div>
+			</li>
+		
+			<li class="col-lg-3 col-sm-6">
+				
+
+
+		<div class="news-teaser-item autoheight-grid-element">
+	
+
+    
+            <a href="/ihre-ub/aktuelle-nachrichten/medienproduktion-kurse-ab-dem-21102026/">
+                
+    
+    <span class="news-date">14.10.2026</span>
+    <span class="news-title">Medienproduktion: Kurse im Wintersemester</span>
+    
+			<span class="news-teaser">
+				Im Wintersemester bietet das Medienzentrum wieder Kurse in verschiedenen Bereichen der Medienproduktion an, darunter Foto- und Videobearbeitung sowie Kameratechnik.
+Jetzt online anmelden und Plätze sichern.
+			</span>
+    
+
+            </a>
+        
+</div>
+			</li>
+		
+			<li class="col-lg-3 col-sm-6">
+				
+
+
+		<div class="news-teaser-item autoheight-grid-element">
+	
+
+    
+            <a href="/ihre-ub/aktuelle-nachrichten/fuehrungen-durch-die-universitaetsbibliothek-1/">
+                
+    
+    <span class="news-date">05.10.2026</span>
+    <span class="news-title">Führungen durch die Universitätsbibliothek</span>
+    
+			<span class="news-teaser">
+				Lernen Sie die UB kennen – melden Sie sich einfach online an!
+			</span>
+    
+
+            </a>
+        
+</div>
+			</li>
+		
+	</ul>
+	<div class="row">
+		<div class="col-lg-3 col-lg-offset-9">
+			<span class="simple-link autoheight-grid-element">
+				<span class="link-heading">
+					<a href="/ihre-ub/aktuelle-nachrichten/"><span>Alle Meldungen</span></a>
+				</span>
+			</span>
+		</div>
+	</div>
+</div>
+	
+
+
+	
+
+
+
+
+	</div>
+</div>
+
+<div class="fluid-box bg-color-4">
+	<div class="fluid-box-content">
+		<span class="box-title">Entdecken Sie!</span>
+		
+
+
+	
+<div id="c13121"
+     class="gridcontainer row autoheight-grid-container">
+	
+	
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/standorte/oeffnungszeiten/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Standorte</span>
+	
+	
+		<span class="link-heading">
+			Öffnungszeiten
+		</span>
+	
+	
+		<span class="link-caption">Besuchen Sie uns an jedem Tag der Woche.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+
+		<div id="c16288" class="o-cobj o-cobj--default o-cobj--type-image"><div class="o-images"><div class="o-imagegallery"><div class="o-imagegallery__row row"><div class="o-imagegallery__col col-md-12"><figure class="o-image o-image--non-responsive"><img class="o-image__img" title="Nord-Fassade der UB Freiburg mit Spiegelung des Stadttheaters." alt="Nord-Fassade der UB Freiburg mit Spiegelung des Stadttheaters." src="/fileadmin/_processed_/c/4/csm_20150812-2147b_ac07296242.jpg" width="812" height="441" /></figure></div></div></div></div></div>
+	
+
+
+		</div>
+		
+			<div class="clearfix visible-sm-block visible-md-block"></div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="https://www.ub.uni-freiburg.de/infos-fuer/erstsemester/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Infos für ...</span>
+	
+	
+		<span class="link-heading">
+			Infos für Erstsemester
+		</span>
+	
+	
+		<span class="link-caption">Alles, was Sie für Ihre ersten Schritte in der UB benötigen, haben wir für Sie zusammengefasst. So erfahren Sie das Wichtigste auf einen Blick.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/lernen-arbeiten/arbeitsplaetze/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Arbeiten
+		</span>
+	
+	
+		<span class="link-caption">Nutzen Sie unsere 1.250 Einzelarbeitsplätze in vier Lesesälen für konzentriertes Arbeiten. Im Parlatorium darf an weiteren 500 Arbeitsplätzen auch laut gelacht und lebhaft diskutiert werden.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+
+
+</div>
+
+
+
+	</div>
+</div>
+
+<div class="fluid-box bg-color-3">
+	<div class="fluid-box-content">
+		<span class="box-title">Wir unterstützen Sie</span>
+		
+
+
+	
+<div id="c20266"
+     class="gridcontainer row autoheight-grid-container">
+	
+	
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/kontakt/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Kontakt</span>
+	
+	
+		<span class="link-heading">
+			Wir sind für Sie da!
+		</span>
+	
+	
+		<span class="link-caption">Sie finden uns an der Information im Foyer. Oder rufen Sie uns an, senden Sie uns eine E-Mail, nutzen Sie den Chat oder das Kontaktformular.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/forschen-publizieren/forschungsunterstuetzung/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			E-Science
+		</span>
+	
+	
+		<span class="link-caption">Wir begleiten Sie mit unserem E-Science-Angebot während des gesamten Forschungszyklus.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/forschen-publizieren/fachliche-unterstuetzung/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			Fachliche Unterstützung
+		</span>
+	
+	
+		<span class="link-caption">Unsere Fachreferentinnen und Fachreferenten unterstützen Sie in Einzelberatungen, Workshops sowie mit Informationen in den Fachportalen.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="https://freidok.uni-freiburg.de" title="FreiDok plus" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			FreiDok plus
+		</span>
+	
+	
+		<span class="link-caption">Wir bieten Ihnen eine Plattform, auf der Sie weltweit veröffentlichen können. Publizieren Sie die Ergebnisse Ihrer Arbeit oder Ihre Forschungsdaten einfach auf FreiDok plus.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+			<div class="clearfix visible-sm-block visible-md-block"></div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/lernen-arbeiten/literaturverwaltung/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Literaturverwaltung
+		</span>
+	
+	
+		<span class="link-caption">Profitieren Sie von den umfangreichen Möglichkeiten eines Literaturverwaltungsprogramms. In unseren Schulungen erfahren Sie, wie Sie diese nutzen können.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/einfuehrungen-und-kurse/angebote-fuer-schuelergruppen/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Angebote für Schülergruppen
+		</span>
+	
+	
+		<span class="link-caption">Als Lehrperson können Sie Ihre Schülergruppe für einen Kurs oder einen selbstständigen Besuch anmelden.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/lernen-arbeiten/barrierefreie-bibliothek/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Barrierefreie Bibliothek
+		</span>
+	
+	
+		<span class="link-caption">Erfahren Sie mehr über unsere Angebote zur Barrierefreiheit.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/einfuehrungen-und-kurse/fuehrungen/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Führungen
+		</span>
+	
+	
+		<span class="link-caption">Wir führen Sie durch unsere Bibliothek! Bei einer Bibliotheksführung zeigen wir Ihnen unser Gebäude und die Möglichkeiten, die Sie hier haben.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+
+
+</div>
+
+
+
+	</div>
+</div>
+
+
+
+		<div id="c15583" class="o-cobj o-cobj--default o-cobj--type-html"><div class="static-quotes-box"><div class="static-bg-1"></div><div class="static-bg-2"></div><div class="static-quote-1 quote-bubble bottom-right"><span class="quote">
+     Der laute und der leise Bereich sind getrennt. Um Störungen zu minimieren, kann man nur im Erdgeschoss die Seiten wechseln.
+    </span></div><div class="static-quote-2 quote-bubble bottom-left"><span class="quote">
+      Transparent, licht und modern. Alles Wichtige über die Geschichte und die Benutzung der UB erfahre ich bei einer Führung.
+    </span><span class="link"><a href="/lernen-arbeiten/einfuehrungen-und-kurse/fuehrungen/" class="link-internal">Führungen</a></span></div><div class="static-quote-3 quote-bubble bottom-right"><span class="quote">
+      Geschützt und trocken. In der Fahrradgarage parke ich mein Fahrrad am besten. 
+    </span><span class="link"><a href="/standorte/adresse-anfahrt/" class="link-internal">Fahrradgarage</a></span></div></div></div>
+	
+
+
+<div class="fluid-box bg-color-8">
+	<div class="fluid-box-content">
+		<span class="box-title">So geht&#039;s!</span>
+		
+
+
+	
+<div id="c13132"
+     class="gridcontainer row autoheight-grid-container">
+	
+	
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/suchen-leihen/anmeldung-zur-ausleihe/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Suchen & Leihen</span>
+	
+	
+		<span class="link-heading">
+			Anmeldung zur Ausleihe
+		</span>
+	
+	
+		<span class="link-caption">Wir sind offen für alle. Egal, ob Sie an der Uni Freiburg oder an einer anderen Freiburger Hochschule studieren oder arbeiten, ob Sie vom Universitätsklinikum kommen oder die UB als Externer nutzen möchten – kommen Sie an die Information.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+
+		<div id="c26089" class="o-cobj o-cobj--default o-cobj--type-image"><div class="o-images"><div class="o-imagegallery"><div class="o-imagegallery__row row"><div class="o-imagegallery__col col-md-12"><figure class="o-image"><img class="o-image__img" title="Information im Foyer mit Benutzer*innen" alt="Information im Foyer mit Benutzer*innen" src="/fileadmin/_processed_/1/4/csm__Q8A9083_258401cf13.jpg" width="812" height="541" /></figure></div></div></div></div></div>
+	
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/suchen-leihen/was-finde-ich-wo/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Suchen & Leihen</span>
+	
+	
+		<span class="link-heading">
+			Bücher und mehr
+		</span>
+	
+	
+		<span class="link-caption">Die UB Freiburg bietet Ihnen gut 3,5 Millionen Medien an! Gezielt suchen können Sie über den Katalog plus. Zusätzlich bieten wir Ihnen umfassende Werkzeuge für die Recherche.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/schliessfaecher/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Schließfächer
+		</span>
+	
+	
+		<span class="link-caption">Bitte schließen Sie Jacken, Taschen sowie Lebensmittel in den Schließfächern im Erdgeschoss ein. Diese können Sie mit Ihrem Bibliotheksausweis auf- und zuschließen.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+			<div class="clearfix visible-sm-block visible-md-block"></div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/lernen-arbeiten/internet-telefon-und-steckdosen/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Flächendeckendes WLAN
+		</span>
+	
+	
+		<span class="link-caption">Mitglieder und Angehörige der Universität Freiburg können sich mit dem WLAN verbinden. Auch Mitglieder weiterer wissenschaftlicher Einrichtungen verbinden sich per eduroam.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/scannen-kopieren-drucken/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Kopieren, Scannen, Drucken
+		</span>
+	
+	
+		<span class="link-caption">In den Kopierräumen der Lesesäle und im 1. UG können Sie Bücher, Dokumente und andere Vorlagen vervielfältigen. Nutzen Sie hierfür die Kuario-App oder die Payboxen.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/forschen-publizieren/open-science/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			Open Science
+		</span>
+	
+	
+		<span class="link-caption">Ziel von Open Science ist es, wissenschaftliche Ergebnisse frei zugänglich, nachnutzbar und nachvollziehbar zu machen. Wir unterstützen Sie bei allen Anliegen und Fragen rund um Open Access, Open Data und Open Educational Resources.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/kontakt/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Kontakt</span>
+	
+	
+		<span class="link-heading">
+			Alle Antworten
+		</span>
+	
+	
+		<span class="link-caption">An der Information helfen wir Ihnen, alles in der UB zu verstehen. Wir sind für Sie da. Zögern Sie nicht, uns zu fragen – das ist oft der schnellste Weg zur richtigen Antwort.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+
+
+</div>
+
+
+
+	</div>
+</div>
+
+<div class="fluid-box bg-color-1">
+	<div class="fluid-box-content">
+		<span class="box-title">Medienzentrum</span>
+		
+
+
+	
+<div id="c13131"
+     class="gridcontainer row autoheight-grid-container">
+	
+	
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/suchen-leihen/geraeteausleihe/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Suchen & Leihen</span>
+	
+	
+		<span class="link-heading">
+			Equipmentausleihe
+		</span>
+	
+	
+		<span class="link-caption">Kameras, Geräte zur Tonaufnahme, Fotoapparate – nutzen Sie unser vielfältiges Sortiment für Ihr universitäres Projekt. Geöffnet Mo–Fr 10–12 und 13–16 Uhr.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+
+		<div id="c20984" class="o-cobj o-cobj--default o-cobj--type-image"><div class="o-images"><div class="o-imagegallery"><div class="o-imagegallery__row row"><div class="o-imagegallery__col col-md-12"><figure class="o-image"><img class="o-image__img" title="Medienservice Theke" alt="Medienservice Theke" src="/fileadmin/_processed_/f/6/csm_theke1_189a3c839b.jpg" width="812" height="541" /></figure></div></div></div></div></div>
+	
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/forschen-publizieren/veranstaltungsaufzeichnung/livestream/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			Livestream
+		</span>
+	
+	
+		<span class="link-caption">Veranstaltungen live streamen, weltweit oder für einen definierten Personenkreis, wir unterstützen Sie dabei oder nutzen Sie einfach die automatisierte Livestreamtechnik.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/arbeitsplaetze/medienarbeitsplaetze/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Studios, Schnittplätze und mehr
+		</span>
+	
+	
+		<span class="link-caption">Schneiden Sie Filme, bearbeiten Sie Fotos oder produzieren Sie Beiträge im Radio- und TV-Studio.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+			<div class="clearfix visible-sm-block visible-md-block"></div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/forschen-publizieren/veranstaltungsaufzeichnung/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			Veranstaltungsaufzeichnung
+		</span>
+	
+	
+		<span class="link-caption">Sie möchten eine Veranstaltung aufzeichnen und anschließend das Video veröffentlichen? Wir realisieren die technische Umsetzung oder nutzen Sie einfach die automatisierte Aufzeichnungstechnik.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="/lernen-arbeiten/einfuehrungen-und-kurse/medienkompetenz/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			Kurse, Trainings und Beratung
+		</span>
+	
+	
+		<span class="link-caption">Video, Audio, Online - was man warum, wie und womit kommuniziert.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/forschen-publizieren/medienproduktion/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Forschen & Publizieren</span>
+	
+	
+		<span class="link-heading">
+			Produzieren lassen
+		</span>
+	
+	
+		<span class="link-caption">Imagefilm, Erklärvideo, Dokumentation. Bei uns können sie individuelle Filmprojekte und Medienproduktionen in Auftrag geben.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+
+	
+			<a href="https://www.unicross.uni-freiburg.de/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Lernen & Arbeiten</span>
+	
+	
+		<span class="link-heading">
+			uniCROSS
+		</span>
+	
+	
+		<span class="link-caption">Studierende berichten crossmedial über ihre Themen. Dabei lernen sie journalistisches Arbeiten und die multimediale Darstellung wissenschaftlicher Themen. Werfen Sie hier einen Blick auf die uniCROSS-Website!</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+
+
+</div>
+
+
+
+	</div>
+</div>
+
+<div class="fluid-box bg-color-5">
+	<div class="fluid-box-content">
+		<span class="box-title">Fachbibliotheken</span>
+		
+
+
+	
+<div id="c25817"
+     class="gridcontainer row autoheight-grid-container">
+	
+	
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+
+		<div id="c25818" class="o-cobj o-cobj--default o-cobj--type-image"><div class="o-images"><div class="o-imagegallery"><div class="o-imagegallery__row row"><div class="o-imagegallery__col col-md-12"><figure class="o-image"><img class="o-image__img" title="Ost-Fassade vom Kollegiengebäude IV" alt="Ost-Fassade vom Kollegiengebäude IV" src="/fileadmin/_processed_/3/5/csm_kgiv_9e7e12363b.jpg" width="812" height="541" /></figure></div></div></div></div></div>
+	
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/standorte/fachbibliotheken/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Standorte</span>
+	
+	
+		<span class="link-heading">
+			Fachbibliotheken
+		</span>
+	
+	
+		<span class="link-caption">In über 50 Fachbibliotheken der Universität stehen Ihnen Literatur und Arbeitsplätze zur Verfügung.</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+			<div class="clearfix visible-sm-block visible-md-block"></div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+	
+			<a href="/standorte/fachbibliotheken/" class="simple-link autoheight-grid-element">
+				
+	
+		<span class="section-title">Standorte</span>
+	
+	
+		<span class="link-heading">
+			Standorte und Öffnungszeiten
+		</span>
+	
+	
+		<span class="link-caption">Alle Bibliotheken von A–Z</span>
+	
+
+			</a>
+		
+
+
+
+
+
+
+
+		</div>
+		
+	
+		<div class="col-lg-3 col-sm-6">
+			
+
+
+		<div id="c28181" class="o-cobj o-cobj--default o-cobj--type-image"><div class="o-images"><div class="o-imagegallery"><div class="o-imagegallery__row row"><div class="o-imagegallery__col col-md-12"><figure class="o-image"><a href="https://uni-freiburg.de/lageplaene/" title="Lagepläne"><img class="o-image__img" title="Lagepläne" alt="Lagepläne" src="/fileadmin/user_upload/stadtplan_weiss.jpg" width="679" height="453" /></a></figure></div></div></div></div></div>
+	
+
+
+		</div>
+		
+	
+
+
+</div>
+
+
+
+	</div>
+</div>
+
+
+</div>
+<footer id="pageFooter">
+	<div class="container">
+		<nav id="footerNavigation" aria-labelledby="footerNavigation"><ul class="row"><li class="col-sm-3"><span class="nav-title"><a href="/kontakt/">Kontakt</a></span><ul><li><a href="/kontakt/chat/">Chat</a><li><li><a href="/kontakt/kontaktformular/">Kontaktformular</a><li><li><a href="/kontakt/abteilungen-von-a-z/">Abteilungen von A–Z</a><li><li><a href="/kontakt/ansprechpersonen/">Ansprechpersonen</a><li><li><a href="/kontakt/fachreferate/">Fachreferate</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/standorte/">Standorte</a></span><ul><li><a href="/standorte/oeffnungszeiten/">Öffnungszeiten</a><li><li><a href="/standorte/adresse-anfahrt/">Adresse & Anfahrt</a><li><li><a href="/standorte/fachbibliotheken/">Fachbibliotheken</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/rechtliches/">Rechtliches</a></span><ul><li><a href="/rechtliches/barrierefreiheit/">Barrierefreiheit</a><li><li><a href="/rechtliches/benutzungsordnung/">Benutzungsordnung</a><li><li><a href="/rechtliches/datenschutzerklaerung/">Datenschutzerklärung</a><li><li><a href="/rechtliches/gebuehrenordnung/">Gebührenordnung</a><li><li><a href="https://www.ub.uni-freiburg.de/fileadmin/ub/pdf/rechtliches/ab-2025-22.pdf">Hausordnung der Universität</a><li><li><a href="/rechtliches/landeshochschulgesetz/">Landeshochschulgesetz</a><li><li><a href="/rechtliches/nutzungsbedingungen-fuer-digitalisate/">Nutzungsbedingungen für Digitalisate</a><li></ul></li><li class="col-sm-3"><span class="nav-title"><a href="/sonstiges/">Sonstiges</a></span><ul><li><a href="/a-bis-z/">A bis Z</a><li><li><a href="/sonstiges/impressum/">Impressum</a><li><li class="target-locked"><a href="/intranet/">Intranet</a></li><li><a href="/sonstiges/ip-adresse/">IP-Adresse</a><li><li><a href="/sonstiges/sitemap/">Sitemap</a><li></ul></li></ul></nav>
+	</div>
+</footer>
+<div id="chatButton"><!-- mibew text link --><a id="mibew-agent-button" title="Chat" alt="Chat" href="https://chat.ub.uni-freiburg.de/chat?locale=de&amp;style=ubfr" rel="nofollow" target="_blank" onclick="Mibew.Objects.ChatPopups['59661f40e237765b'].open();return false;"><i class="fa fa-comments-o" aria-hidden="true"></i></a><script type="text/javascript">(function(){ Mibew.ChatPopup.init({"id":"59661f40e237765b","url":"https:\/\/chat.ub.uni-freiburg.de\/chat?locale=de&style=ubfr","preferIFrame":false,"modSecurity":false,"height":480,"width":640,"resizable":true,"styleLoader":"https:\/\/chat.ub.uni-freiburg.de\/chat\/style\/popup\/ubfr"});})();</script><!-- / mibew text link --></div>
+<script>
+function loadStatus() {
+  var xhttp = new XMLHttpRequest();
+  xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+      document.getElementById("chatButton").style.display = "none";
+    }
+  };
+  xhttp.open("GET", "https://chat.ub.uni-freiburg.de/chatState.txt", true);
+  xhttp.send();
+}
+loadStatus();
+</script>
+
+<div id="instaButton"><!-- insta link --><a id="insta-button" title="Die UB auf Instagram" alt="Die UB auf Instagram" href="https://www.instagram.com/ubfreiburg/" rel="noopener noreferrer" target="_blank"><i><span style="font-family: FontAwesome;"></span></i></a><!-- / insta link --></div>
+
+<div id="hoursButton"><a id="hours-button" title="Öffnungszeiten" alt="Öffnungszeiten" href="/go/zeiten" rel="noopener noreferrer" target="_top"><i class="fa fa-clock-o"></i></a></div>
+
+<span id="toPageTop">
+	<a href="#pageHead" title="Zum Seitenanfang" accesskey="0" aria-label="Zum Seitenanfang">
+		<span class="icon icon-ubfr-arrow-top"></span>
+	</a>
+</span>
+<span id="mediaQueryDetection"></span>
+<script type="text/javascript" src="/js/dist/jquery-ui-1.11.4.custom.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/jquery.mobile-events.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.plugins.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.mediaQueries.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.application.min.js?v=0.9.14.7"></script>
+<script type="text/javascript" src="/js/dist/ub.web.controller.min.js?v=0.9.14.7"></script>
+
+
+<!-- Matomo -->
+<script type="text/javascript">
+  var _paq = window._paq || [];
+  _paq.push(["setDoNotTrack", true]);
+  _paq.push(['disableCookies']);
+  _paq.push(['enableHeartBeatTimer', 5]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+
+  function embedTrackingCode() {
+    var u = 'https://analytics.ub.uni-freiburg.de/';
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d = document,
+      g = d.createElement('script'),
+      s = d.getElementsByTagName('script')[0]
+    g.type = 'text/javascript';
+    g.async = true;
+    g.defer = true;
+    g.src = u + 'matomo.js';
+    s.parentNode.insertBefore(g, s);
+  }
+
+  setTimeout(function () {
+    embedTrackingCode();
+  }, 2)
+</script>
+<noscript><p><img src="https://analytics.ub.uni-freiburg.de/matomo.php?idsite=2&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+<!-- End Matomo Code -->
+
+
+<script id="powermail_conditions_container" data-condition-uri="https://www.ub.uni-freiburg.de/powermail-api/"></script>
+
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Libraries/jquery.datetimepicker.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Libraries/parsley.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Powermail/Tabs.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail/Resources/Public/JavaScript/Powermail/Form.min.js?1637146349" type="text/javascript"></script>
+<script src="/typo3conf/ext/ubfr_template_provider/Resources/Public/Dist/js/ubfr-website.main.js?1669372531" type="text/javascript"></script>
+<script src="/typo3conf/ext/powermail_cond/Resources/Public/JavaScript/PowermailCondition.min.js?1669372528" type="text/javascript"></script>
+
+
+
+</body>
+</html>

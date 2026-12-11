@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd' xmlns='http://www.openarchives.org/OAI/2.0/'><responseDate>2026-12-10T05:47:09Z</responseDate><request verb='ListRecords' set='sammlung34' metadataPrefix='oai_dc'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:4105</identifier><datestamp>2026-12-09T13:14:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Nicephorus Gregoras</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 129: Synagoge</dc:title>
+<dc:date>Mitte 14. Jh.</dc:date>
+<dcterms:issued>Mitte 14. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec129</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-41058</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.4105</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec129/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19908</identifier><datestamp>2026-12-09T13:13:48Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 132: Sammelhandschrift</dc:title>
+<dc:date>2. Hälfte 15. Jh.</dc:date>
+<dcterms:issued>2. Hälfte 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec132</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-199089</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19908</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec132/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:5020</identifier><datestamp>2026-12-09T13:13:34Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Plutarchus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 153: Moralia</dc:title>
+<dc:date>10./11. Jh.</dc:date>
+<dcterms:issued>10./11. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec153</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-50202</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.5020</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec153/manifest.json</dc:hasFormat>
+<dc:language>el</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:5091</identifier><datestamp>2026-12-09T13:13:35Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 155: Philologische Sammelhandschrift</dc:title>
+<dc:date>1475–1500</dc:date>
+<dcterms:issued>1475–1500</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec155</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-50914</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.5091</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec155/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:20964</identifier><datestamp>2026-12-09T13:13:29Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 168: Vitae parallelae</dc:title>
+<dc:date>11./12. Jh.</dc:date>
+<dcterms:issued>11./12. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec168</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-209643</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.20964</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec168/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:59368</identifier><datestamp>2026-12-09T13:13:26Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Plutarchus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 168-169: Vitae parallelae</dc:title>
+<dc:date>11./12. Jh.</dc:date>
+<dcterms:issued>11./12. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec168ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-593689</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec168ga/manifest.json</dc:hasFormat>
+<dc:language>x-unknown</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:20963</identifier><datestamp>2026-12-09T13:13:31Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 169: Vitae parallelae</dc:title>
+<dc:date>11./12. Jh.</dc:date>
+<dcterms:issued>11./12. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec169</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-209630</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.20963</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec169/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:57360</identifier><datestamp>2026-12-09T13:14:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Isaac Tzetzes; Lycophron; Aeschylus; Hesiodus; Cleomedes</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 18: Zusammengesetzte Handschrift</dc:title>
+<dc:date>I. Ende 13. Jh. / II. um 1300</dc:date>
+<dcterms:issued>I. Ende 13. Jh. / II. um 1300</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec18_v2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-573608</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.57360</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec18_v2/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19870</identifier><datestamp>2026-12-09T13:14:13Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Homerus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 222: Ilias cum scholiis</dc:title>
+<dc:date>2. Hälfte des 15. Jhs. und Ende des 13./Anfang des 14. Jhs.</dc:date>
+<dcterms:issued>2. Hälfte des 15. Jhs. und Ende des 13./Anfang des 14. Jhs.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec222</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-198708</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19870</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec222/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3449</identifier><datestamp>2026-12-09T13:13:37Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 23: Anthologia Palatina</dc:title>
+<dc:date>Mitte 10. Jh.</dc:date>
+<dcterms:issued>Mitte 10. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec23</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-34495</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3449</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec23/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Annotationen zum digitalen Faksimile</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3450</identifier><datestamp>2026-12-09T13:14:15Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Thucydides</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 252: Historiae</dc:title>
+<dc:date>Ende 9. Jh.</dc:date>
+<dcterms:issued>Ende 9. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec252</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-34507</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3450</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec252/manifest.json</dc:hasFormat>
+<dc:language>el</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:21007</identifier><datestamp>2026-12-09T13:13:27Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Lycophron; Isaac Tzetzes [Bearb.]</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 264: Alexandra mit Scholien</dc:title>
+<dc:date>1. Hälfte 15. Jh.</dc:date>
+<dcterms:issued>1. Hälfte 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec264</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-210077</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.21007</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec264/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:16260</identifier><datestamp>2026-12-09T13:13:43Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Lycophron; Michael Apostoles</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 272: Sammelhandschrift</dc:title>
+<dc:date>I. Ende 15. Jh./Anfang 16. Jh. / II. 1465–1470</dc:date>
+<dcterms:issued>I. Ende 15. Jh./Anfang 16. Jh. / II. 1465–1470</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec272</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-162601</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.16260</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec272/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:10203</identifier><datestamp>2026-12-09T13:13:39Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 281: Philosophisch-theologische Sammelhandschrift</dc:title>
+<dc:date>14. Januar 1040</dc:date>
+<dcterms:issued>14. Januar 1040</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec281</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-102032</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.10203</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec281/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:22138</identifier><datestamp>2026-12-09T13:14:17Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Plutarch</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 283: Vitae parallelae</dc:title>
+<dc:date>Ende 10. Jh. (Einzelbll. 14. oder 15. Jh.)</dc:date>
+<dcterms:issued>Ende 10. Jh. (Einzelbll. 14. oder 15. Jh.)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec283</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-221380</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.22138</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec283/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:21978</identifier><datestamp>2026-12-09T13:13:30Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Iohannes Reuchlin; Gregorius Pardus; Gregorius Corinthus; Iohannes Philoponus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 292: Grammatische Sammelhandschrift</dc:title>
+<dc:date>I. Spätes 15. oder frühes 16. Jh. / II. 2. Hälfte 15./Anf. 16. Jh. / III. 14. oder 15. Jh. / IV. 15./16. Jh. / V. um 1490</dc:date>
+<dcterms:issued>I. Spätes 15. oder frühes 16. Jh. / II. 2. Hälfte 15./Anf. 16. Jh. / III. 14. oder 15. Jh. / IV. 15./16. Jh. / V. um 1490</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec292</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-219787</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.21978</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec292/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3359</identifier><datestamp>2026-12-09T13:13:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Nicephoros Gregoras</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 299: Historiae Romanae</dc:title>
+<dc:date>Mitte 16. Jh.</dc:date>
+<dcterms:issued>Mitte 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec299</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-33596</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3359</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec299/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:21008</identifier><datestamp>2026-12-09T13:13:33Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 341: Sammelhandschrift</dc:title>
+<dc:date>Übergang vom 15. zum 16. Jh.</dc:date>
+<dcterms:issued>Übergang vom 15. zum 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec341</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-210082</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.21008</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec341/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:21191</identifier><datestamp>2026-12-09T13:13:35Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 353: Scholia in Pythias 5-12 Pindari</dc:title>
+<dc:date>Anfang 16. Jh.</dc:date>
+<dcterms:issued>Anfang 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec353</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-211910</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.21191</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec353/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:4661</identifier><datestamp>2026-12-09T13:13:44Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 356: Rhetorisches Handbuch</dc:title>
+<dc:date>Ende 13. bis Anfang 14. Jh.</dc:date>
+<dcterms:issued>Ende 13. bis Anfang 14. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec356</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-46619</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.4661</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec356/manifest.json</dc:hasFormat>
+<dc:language>el</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:22441</identifier><datestamp>2026-12-09T13:13:28Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 375: Sammelhandschrift</dc:title>
+<dc:date>2. Hälfte 10. Jh.</dc:date>
+<dcterms:issued>2. Hälfte 10. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec375</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-224410</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.22441</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec375/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:22611</identifier><datestamp>2026-12-09T13:13:51Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 393: Taktische Schriften</dc:title>
+<dc:date>1570-1578</dc:date>
+<dcterms:issued>1570-1578</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec393</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-226113</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.22611</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec393/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:303</identifier><datestamp>2026-12-09T13:13:36Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 398: Sammelhandschrift</dc:title>
+<dc:date>Ende 9. Jh.</dc:date>
+<dcterms:issued>Ende 9. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec398</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3033</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.303</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec398/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:5375</identifier><datestamp>2026-12-09T13:13:54Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 40: Philologische Sammelhandschrift</dc:title>
+<dc:date>1. Viertel 14. Jh.</dc:date>
+<dcterms:issued>1. Viertel 14. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec40</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-53752</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.5375</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec40/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:21009</identifier><datestamp>2026-12-09T13:13:46Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 415: Sammelhandschrift</dc:title>
+<dc:date>Mitte 16. Jh.</dc:date>
+<dcterms:issued>Mitte 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec415</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-210099</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.21009</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec415/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:4988</identifier><datestamp>2026-12-09T13:13:56Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 43: Zusammengesetzte Handschrift</dc:title>
+<dc:date>I. 2. Hälfte 13. Jh. / II. und III. Mitte 14. Jh.</dc:date>
+<dcterms:issued>I. 2. Hälfte 13. Jh. / II. und III. Mitte 14. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec43</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-49880</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.4988</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec43/manifest.json</dc:hasFormat>
+<dc:language>el</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3594</identifier><datestamp>2026-12-09T13:13:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Homerus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 45: Odyssea cum argumentis et scholiis</dc:title>
+<dc:date>1201–1202 und Mitte 13. Jh.</dc:date>
+<dcterms:issued>1201–1202 und Mitte 13. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec45</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-35948</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3594</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec45/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Monograph</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:6538</identifier><datestamp>2026-12-09T13:13:48Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Athenaeus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 47: Deipnosophistae</dc:title>
+<dc:date>1505-1506</dc:date>
+<dcterms:issued>1505-1506</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec47</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-65386</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.6538</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec47/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:19818</identifier><datestamp>2026-12-09T13:13:58Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Nonnus Panopolitanus</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 85: Dionysiaca</dc:title>
+<dc:date>Spätes 15./frühes 16. Jh.</dc:date>
+<dcterms:issued>Spätes 15./frühes 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec85</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-198186</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.19818</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec85/manifest.json</dc:hasFormat>
+<dc:language>grc</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:12725</identifier><datestamp>2026-12-09T13:13:29Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung34</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. graec. 88: Sammelhandschrift</dc:title>
+<dc:date>1050–1250</dc:date>
+<dcterms:issued>1050–1250</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpgraec88</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-127258</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.12725</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpgraec88/manifest.json</dc:hasFormat>
+<dc:language>x-unknown</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Griechische Palatina-Handschriften (UB Heidelberg; Cod. Pal. graec.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken /></ListRecords></OAI-PMH>

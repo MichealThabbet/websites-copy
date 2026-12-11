@@ -1,0 +1,7 @@
+# Compound Engineering -- repo config
+# ce-config-template-version: 9
+# Project: websites-copy / Mingana + Germany manuscript sweeps
+# Artifact root stays docs/ so learnings land in docs/solutions/
+
+# Prefer lightweight compounding for credit-sensitive Cloud Agent runs.
+# (Skills still choose Full when context allows; this documents team intent.)

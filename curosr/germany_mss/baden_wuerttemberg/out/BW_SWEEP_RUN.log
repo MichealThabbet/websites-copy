@@ -1,0 +1,24 @@
+{"channel": "oai_blb_blbhs", "done": true, "pages": 285, "kept": 624, "seen": 2850}
+{"channel": "oai_heid_sammlung36", "done": true, "pages": 5, "kept": 241, "seen": 241}
+{"channel": "oai_heid_sammlung25", "done": true, "pages": 3, "kept": 60, "seen": 121}
+{"channel": "oai_heid_sammlung3", "done": true, "pages": 1, "kept": 1, "seen": 17}
+{"channel": "oai_heid_sammlung2", "done": true, "pages": 17, "kept": 60, "seen": 828}
+{"channel": "oai_heid_sammlung34", "done": true, "pages": 1, "kept": 2, "seen": 30}
+{"channel": "oai_heid_sammlung67", "done": true, "pages": 1, "kept": 33, "seen": 33}
+{"channel": "oai_heid_Illustrierte_Handschriften", "done": true, "pages": 2, "kept": 11, "seen": 57}
+{"channel": "oai_heid_handschriften", "done": true, "pages": 453, "kept": 1649, "seen": 22609}
+{"counts": {"hits_total": 2709, "eastern": 608, "christian_unspecified": 1642, "western": 459, "errors": 12}, "complete_reachable_channels": false, "incomplete": ["eu_bw-01_eastern", "eu_bw-01_western", "eu_bw-02_eastern", "eu_bw-02_western", "eu_bw-03_eastern", "eu_bw-03_western", "eu_bw-04_eastern", "eu_bw-04_western", "eu_bw-05_eastern", "eu_bw-05_western", "eu_bw-06_eastern", "eu_bw-06_western"]}
+EXIT:0
+{"counts": {"hits_total": 2709, "eastern": 608, "christian_unspecified": 1642, "western": 459, "errors": 24}, "complete_reachable_channels": false, "incomplete": ["eu_bw-01_eastern", "eu_bw-01_western", "eu_bw-02_eastern", "eu_bw-02_western", "eu_bw-03_eastern", "eu_bw-03_western", "eu_bw-04_eastern", "eu_bw-04_western", "eu_bw-05_eastern", "eu_bw-05_western", "eu_bw-06_eastern", "eu_bw-06_western"]}
+EXIT:0
+{"counts": {"hits_total": 2816, "eastern": 613, "christian_unspecified": 1661, "western": 542, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
+EXIT:0
+{"channel": "oai_frei_handschriften", "done": true, "pages": 199, "kept": 224, "seen": 7948}
+{"channel": "oai_frei_sammlung7", "done": true, "pages": 23, "kept": 170, "seen": 912}
+{"channel": "oai_frei_sammlung22", "done": true, "pages": 63, "kept": 0, "seen": 2499}
+{"counts": {"hits_total": 3210, "eastern": 623, "christian_unspecified": 1839, "western": 748, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
+EXIT:0
+{"hits_total": 3210, "eastern": 2142, "christian_unspecified": 552, "western": 516, "errors": 0}
+{"counts": {"hits_total": 3210, "eastern": 623, "christian_unspecified": 1839, "western": 748, "errors": 0}, "complete_reachable_channels": true, "incomplete": []}
+EXIT:0
+{"hits_total": 3210, "eastern": 2142, "christian_unspecified": 552, "western": 516, "errors": 0}

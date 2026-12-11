@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns='http://www.openarchives.org/OAI/2.0/' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T05:46:37Z</responseDate><request verb='ListRecords' set='sammlung36' metadataPrefix='oai_dc'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51078</identifier><datestamp>2026-12-09T13:11:10Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 105: Awestische Gebete</dc:title>
+<dc:date>o.J.</dc:date>
+<dcterms:issued>o.J.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient105</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-510789</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51078</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient105/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:18675</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 106: Sammelhandschrift</dc:title>
+<dc:date>1780/1784 (H: 1194/1199)</dc:date>
+<dcterms:issued>1780/1784 (H: 1194/1199)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient106</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-186753</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.18675</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient106/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:18676</identifier><datestamp>2026-12-09T13:11:10Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 107: Sammelhandschrift</dc:title>
+<dc:date>1821 (H: 1200)</dc:date>
+<dcterms:issued>1821 (H: 1200)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient107</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-186769</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.18676</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient107/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:76949</identifier><datestamp>2026-12-09T13:11:14Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ephraem &lt;Syrus&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 111: Spelunca thesaurorum</dc:title>
+<dc:date>o.D.</dc:date>
+<dcterms:issued>o.D.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient111</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-769497</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient111/manifest.json</dc:hasFormat>
+<dc:language>syr</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:17917</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 112: Gerichtsurkunde</dc:title>
+<dc:date>1913</dc:date>
+<dcterms:issued>1913</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient112</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-179171</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.17917</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient112/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55530</identifier><datestamp>2026-12-09T13:11:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Rāzī, Muḥammad Ibn-Abī-Bakr ar-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 114: Wörterbuch</dc:title>
+<dc:date>1743 (H: 1156)</dc:date>
+<dcterms:issued>1743 (H: 1156)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient114</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-555304</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55530</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient114/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:76950</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 116: Sammelhandschrift</dc:title>
+<dc:date>1908</dc:date>
+<dcterms:issued>1908</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient116</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-769503</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient116/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:language>sam</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52621</identifier><datestamp>2026-12-09T13:11:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Ǧurǧānī, ʿAlī Ibn-Muḥammad al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 117: Šarḥ al-Mawāqif</dc:title>
+<dc:date>17.-18. Jh.</dc:date>
+<dcterms:issued>17.-18. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient117</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-526213</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52621</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient117/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:3685</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 118: Moğmal-ot-Tavārīḫ vaʾl-Qaṣaṣ</dc:title>
+<dc:date>ca. 1475</dc:date>
+<dcterms:issued>ca. 1475</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient118</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-36850</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.3685</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient118/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:76952</identifier><datestamp>2026-12-09T13:11:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Ušmūnī, ʿAlī Ibn-Muḥammad al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 119: Fatḥ al-yanbūʿ fī šarḥ al-maǧmūʿ li-Muḥammad Ibn-Šaraf al-Kalāʾī</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient119</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-769523</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient119/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:54873</identifier><datestamp>2026-12-09T13:11:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Zakaryā al-Anṣārī; an-Naǧǧār aš-Šaʿnam</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 12: Kommentar zu Šarḥ Ǧamʿ al-Ǧawāmiʿ</dc:title>
+<dc:date>1825 (H: 1241)</dc:date>
+<dcterms:issued>1825 (H: 1241)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient12</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-548738</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.54873</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient12/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52189</identifier><datestamp>2026-12-09T13:11:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Iṣfahānī, Maḥmūd Ibn-ʿAbd-ar-Raḥmān al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 120: Maṭāliʻ al-anẓār fī sharḥ ṭawāliʻ al-anwār</dc:title>
+<dc:date>15. Jh.?</dc:date>
+<dcterms:issued>15. Jh.?</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient120</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521893</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52189</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient120/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52182</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Mehmed Efendi, Birgivi</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 121: Tarîkat-ı Muhammediyye</dc:title>
+<dc:date>1803 (H: 1218)</dc:date>
+<dcterms:issued>1803 (H: 1218)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient121</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521822</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52182</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient121/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55531</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Ḥamīdī al-Ḥanafī, Qirq Emre al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 122: Ǧāmiʿ al-fatāwā</dc:title>
+<dc:date>1713 (H: 1125)</dc:date>
+<dcterms:issued>1713 (H: 1125)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient122</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-555318</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55531</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient122/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52622</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Ḥāfiẓ</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 123: Diwan</dc:title>
+<dc:date>17. Jh.</dc:date>
+<dcterms:issued>17. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient123</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-526223</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52622</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient123/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:18677</identifier><datestamp>2026-12-09T13:11:10Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>al-Maqdisī ʻAbd al-Latīf ibn ʻAbd ar-Raḥmān</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 124: Sammelhandschrift</dc:title>
+<dc:date>1438 (H: 842)</dc:date>
+<dcterms:issued>1438 (H: 842)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient124</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-186778</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.18677</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient124/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:76951</identifier><datestamp>2026-12-09T13:11:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Suyūṭī, Muḥammad Ibn-Šihāb-ad-Dīn as-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 125: Itḥāf al-Aḫiṣṣā bi-faḍāʾil al-masǧid al-Aqṣā</dc:title>
+<dc:date>1583/991 (H)</dc:date>
+<dcterms:issued>1583/991 (H)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient125</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-769513</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient125/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:9838</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Hindî Mahmûd</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 126: Qiṣāṣ al-anbiyāʾ al-ʿiẓām</dc:title>
+<dc:date>1799 (H: 1214)</dc:date>
+<dcterms:issued>1799 (H: 1214)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient126</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-98384</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.9838</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient126/manifest.json</dc:hasFormat>
+<dc:language>tr</dc:language>
+<dc:language>ota</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52118</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Abu-Hanifah Amir Katib ibn-Amir &apos;Umar</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 127: Kommentar zum Kitāb al-uṣūl</dc:title>
+<dc:date>1334 (H: 735)</dc:date>
+<dcterms:issued>1334 (H: 735)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient127</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521185</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52118</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient127/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:14870</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Solṭān Mohammad Faḫrī</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 129: Asafname</dc:title>
+<dc:date>1619 (1029 H)</dc:date>
+<dcterms:issued>1619 (1029 H)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient129</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-148709</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.14870</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient129/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:56853</identifier><datestamp>2026-12-09T13:11:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 13: aš-Šabīh: Katholisches Gebetbuch</dc:title>
+<dc:date>1754</dc:date>
+<dcterms:issued>1754</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient13</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-568537</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.56853</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient13/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55228</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Astarābādī, al-Ḥasan Ibn-Muḥammad al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 130: al-Wāfiya fī šarḥ al-Kāfiya</dc:title>
+<dc:date>1527 (H: 933)</dc:date>
+<dcterms:issued>1527 (H: 933)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient130</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552283</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55228</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient130/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52862</identifier><datestamp>2026-12-09T13:11:14Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>ʿAlī ibn Abī Tālib</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 131: Kitab al-gafr</dc:title>
+<dc:date>1694 (H: 1105)</dc:date>
+<dcterms:issued>1694 (H: 1105)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient131</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-528626</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52862</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient131/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:18678</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>al-Buḫārī [ʻĀlischāh Muḥ. b. Al-Qāsem al-Ḫwārazmī]</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 132: Sammelhandschrift</dc:title>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient132</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-186780</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.18678</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient132/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55230</identifier><datestamp>2026-12-09T13:11:10Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 133: Koran</dc:title>
+<dc:date>17. Jh.</dc:date>
+<dcterms:issued>17. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient133</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552301</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55230</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient133/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51079</identifier><datestamp>2026-12-09T13:11:15Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Faḫr-ad-Dīn ar-Rāzī, Muḥammad Ibn-ʿUmar </dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 134: Hada&apos;eq-ol-anvar fi haqa&apos;eq- el-asrar</dc:title>
+<dc:date>1493 (H: 899)</dc:date>
+<dcterms:issued>1493 (H: 899)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient134</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-510790</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51079</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient134/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51164</identifier><datestamp>2026-12-09T13:11:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 135: Sammelhandschrift</dc:title>
+<dc:date>2. Hälfte 15. Jh.</dc:date>
+<dcterms:issued>2. Hälfte 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient135</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-511649</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51164</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient135/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55229</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Maḥbūbī, ʿUbaidallāh Ibn-Masʿūd al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 136: Tauḍīḥ fī ḥall ġawāmiḍ at-tanqīḥ</dc:title>
+<dc:date>1786 (H: 1200)</dc:date>
+<dcterms:issued>1786 (H: 1200)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient136</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552292</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55229</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient136/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51138</identifier><datestamp>2026-12-09T13:11:15Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>al-Ğīlī [ʻAbd al-Karīm ibn Ibrāhīm]</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 137: Sammelhandschrift</dc:title>
+<dc:date>1875 (H: 1292)</dc:date>
+<dcterms:issued>1875 (H: 1292)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient137</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-511381</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51138</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient137/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55248</identifier><datestamp>2026-12-09T13:11:10Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>ʿAinī, Badr-ad-Dīn Maḥmūd Ibn-Aḥmad al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 138: Minḥat as-sulūk fī šarḥ Tuḥfat al-mulūk</dc:title>
+<dc:date>ca. 1730</dc:date>
+<dcterms:issued>ca. 1730</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient138</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552485</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55248</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient138/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55247</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Dimyāṭī, Aḥmad Ibn-Muḥammad ad-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 139: Itḥāf fuḍalāʾ al-bašar fi &apos;l-qirāʾāt al-arbaʿa ʿašar</dc:title>
+<dc:date>1718 (H: 1133)</dc:date>
+<dcterms:issued>1718 (H: 1133)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient139</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552479</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55247</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient139/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55249</identifier><datestamp>2026-12-09T13:11:16Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Suhrawardī, ʿUmar Ibn-Muḥammad as-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 140: Rašf an-naṣāʾiḥ al-imānīya wa-kašf al-faṣāʾiḥ al-yūnānīya</dc:title>
+<dc:date>1284 (H: 645)</dc:date>
+<dcterms:issued>1284 (H: 645)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient140</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552496</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55249</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient140/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52188</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Isnawī, ʿAbd-ar-Raḥīm Ibn-al-Ḥasan al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 142: Maṭāliʿ ad-daqāʾiq fi &apos;l-ǧawāmiʿ wa-&apos;l-fawāʾiq</dc:title>
+<dc:date>1433 (H: 836)</dc:date>
+<dcterms:issued>1433 (H: 836)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient142</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521886</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52188</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient142/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55246</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Baġawī, al-Ḥusain Ibn-Masʿūd al-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 143: Maṣābīḥ as-sunna</dc:title>
+<dc:date>1439 (H: 843)</dc:date>
+<dcterms:issued>1439 (H: 843)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient143</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-552464</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55246</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient143/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53444</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ṭūsī, Naṣīr-ad-Dīn Muḥammad Ibn-Muḥammad aṭ-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 144: at-Taḏkirat-un-Nāṣirijja</dc:title>
+<dc:date>ca. 1650</dc:date>
+<dcterms:issued>ca. 1650</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient144</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-534449</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53444</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient144/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51080</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Şemʿī Mevlânâ Mustafa</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 145: Šarḥ-i Gulistān</dc:title>
+<dc:date>1646 (H: 1056)</dc:date>
+<dcterms:issued>1646 (H: 1056)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient145</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-510809</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51080</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient145/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:language>tr</dc:language>
+<dc:language>ota</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53443</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Dānī, ʿUṯmān Ibn-Saʿīd ad-</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 146: at-Tīsīr [Tafsīr ?] fī Qirāʼāt is-Sabʻ</dc:title>
+<dc:date>1707 (H: 1119)</dc:date>
+<dcterms:issued>1707 (H: 1119)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient146</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-534436</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53443</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient146/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:18522</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Saʿdī</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 147: Golestān (Der Rosengarten)</dc:title>
+<dc:date>1630 (H: 1040)</dc:date>
+<dcterms:issued>1630 (H: 1040)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient147</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-185220</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.18522</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient147/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52052</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-Taimīya, Aḥmad Ibn-ʿAbd-al-Ḥalīm</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 148: Faʿāl al-anbiyāʾ</dc:title>
+<dc:date>15.-16. Jhd. (H: 9.-10. Jhd.)</dc:date>
+<dcterms:issued>15.-16. Jhd. (H: 9.-10. Jhd.)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient148</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-520523</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52052</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient148/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52806</identifier><datestamp>2026-12-09T13:11:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>asch Schaibani</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 149: al-gami as-sagir</dc:title>
+<dc:date>1690 (H: 1101)</dc:date>
+<dcterms:issued>1690 (H: 1101)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient149</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-528067</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52806</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient149/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52181</identifier><datestamp>2026-12-09T13:11:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>al-Buhari</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 150: Fasl al-hatab</dc:title>
+<dc:date>1464 (H: 869)</dc:date>
+<dcterms:issued>1464 (H: 869)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient150</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521811</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52181</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient150/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53743</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>&apos;Ijāḍ ibn Mūsā al-Jaḥṣubī as-Sabtī</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 151: aš-Šafāʼ fī Taʻrīf Ḥuqūq al-Muṣṭafā</dc:title>
+<dc:date>1376 (H: 778)</dc:date>
+<dcterms:issued>1376 (H: 778)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient151</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-537434</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53743</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient151/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53744</identifier><datestamp>2026-12-09T13:11:11Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>al-Fīrūzābādī [Muḥammad ibn Jaʻqūb]</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 152: al-Qāmūs al-Muḥīṭ</dc:title>
+<dc:date>1546 (H: 953)</dc:date>
+<dcterms:issued>1546 (H: 953)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient152</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-537440</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53744</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient152/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:52190</identifier><datestamp>2026-12-09T13:11:12Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Ǧalāl-ad-Dīn Rūmī</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 153: Masnavi i Ma&apos;navi</dc:title>
+<dc:date>1742 (H: 1155)</dc:date>
+<dcterms:issued>1742 (H: 1155)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient153</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-521904</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.52190</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient153/manifest.json</dc:hasFormat>
+<dc:language>peo</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53030</identifier><datestamp>2026-12-09T13:11:17Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>al-Farghani</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 154: Muntaha al-madarik</dc:title>
+<dc:date>o.D.</dc:date>
+<dcterms:issued>o.D.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient154</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-530309</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53030</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient154/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55591</identifier><datestamp>2026-12-09T13:11:18Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 155: Aqṣā al-adab: Handschrift</dc:title>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient155_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-555916</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55591</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient155_1/manifest.json</dc:hasFormat>
+<dc:language>ota</dc:language>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55649</identifier><datestamp>2026-12-09T13:11:13Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 155: Aqṣā al-adab: Handschrift</dc:title>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient155_2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-556490</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55649</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient155_2/manifest.json</dc:hasFormat>
+<dc:language>ota</dc:language>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:55648</identifier><datestamp>2026-12-09T13:11:13Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Isḥāq Ḫoǧası Aḥmed Efendi</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 155: Aqṣā al-adab</dc:title>
+<dc:date>1731 (H: 1141)</dc:date>
+<dcterms:issued>1731 (H: 1141)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient155ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-556487</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.55648</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient155ga/manifest.json</dc:hasFormat>
+<dc:language>ota</dc:language>
+<dc:language>ar</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:53312</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>asch-Schaʻrānī </dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 156: Lawāqiḥ al-Anwār fī Ṭabaqāt il- Aḫyār</dc:title>
+<dc:date>1617 (H: 1026)</dc:date>
+<dcterms:issued>1617 (H: 1026)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient156</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-533121</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.53312</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient156/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:51856</identifier><datestamp>2026-12-09T13:11:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>sammlung36</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Ibn-al-Aṯīr, Maǧd-ad-Dīn al-Mubārak Ibn-Muḥammad</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Heid. Orient. 157: Haditwörterbuch</dc:title>
+<dc:date>1666 (H: 1077)</dc:date>
+<dcterms:issued>1666 (H: 1077)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/codheidorient157</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-518567</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.51856</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient157/manifest.json</dc:hasFormat>
+<dc:language>ar</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Codices Heidelbergenses Orientales – digital</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Heidelberger historische Bestände — digital: Codices Heidelbergenses Orientales</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken>metadataPrefix:oai_dc!set:sammlung36!start:50</resumptionToken></ListRecords></OAI-PMH>

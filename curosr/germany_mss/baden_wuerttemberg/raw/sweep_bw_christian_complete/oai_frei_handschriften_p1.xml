@@ -1,0 +1,442 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OAI-PMH xmlns='http://www.openarchives.org/OAI/2.0/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T06:13:08Z</responseDate><request verb='ListRecords' metadataPrefix='oai_dc' set='handschriften'>http://diglit.ub.uni-freiburg.de/oai</request><ListRecords><record><header><identifier>oai:dl.ub.uni-freiburg.de:17565</identifier><datestamp>2023-11-07T11:28:56Z</datestamp><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec><setSpec>sammlung30</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A1: Urkunden</dc:title>
+<dc:date>1455-1457</dc:date>
+<dcterms:issued>1455-1457</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0001ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175652</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17717</identifier><datestamp>2026-07-25T14:49:27Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A1/120: Urkunden: Universitätsarchiv Freiburg, A1/120</dc:title>
+<dc:date>28.8.1456</dc:date>
+<dcterms:issued>28.8.1456</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0001_120</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-177170</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17718</identifier><datestamp>2026-07-25T14:49:28Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A1/1505: Urkunden: Universitätsarchiv Freiburg, A1/1505</dc:title>
+<dc:date>18.12.1456</dc:date>
+<dcterms:issued>18.12.1456</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0001_1505</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-177181</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17719</identifier><datestamp>2026-07-25T14:49:30Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A1/1506: Urkunden: Universitätsarchiv Freiburg, A1/1506</dc:title>
+<dc:date>21.9.1457</dc:date>
+<dcterms:issued>21.9.1457</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0001_1506</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-177196</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17567</identifier><datestamp>2026-07-25T14:49:31Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A1/91: Urkunden: Universitätsarchiv Freiburg, A1/91</dc:title>
+<dc:date>20.4.1455 </dc:date>
+<dcterms:issued>20.4.1455 </dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0001_91</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175670</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17570</identifier><datestamp>2023-11-07T11:29:12Z</datestamp><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec><setSpec>sammlung30</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2: Gründung</dc:title>
+<dc:date>1700-1820</dc:date>
+<dcterms:issued>1700-1820</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175703</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17571</identifier><datestamp>2026-07-25T14:49:33Z</datestamp><setSpec>leo-bw</setSpec><setSpec>sammlung30</setSpec><setSpec>archivalien</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2/1: Gründung</dc:title>
+<dc:date>1700-1800</dc:date>
+<dcterms:issued>1700-1800</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175714</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17572</identifier><datestamp>2026-07-25T14:49:42Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>archivalien</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2/2: Gründung</dc:title>
+<dc:date>[17./18. Jh.]</dc:date>
+<dcterms:issued>[17./18. Jh.]</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002_2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175727</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17573</identifier><datestamp>2026-07-25T14:49:44Z</datestamp><setSpec>sammlung30</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2/3: Gründung</dc:title>
+<dc:date>1700-1800</dc:date>
+<dcterms:issued>1700-1800</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002_3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175739</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17574</identifier><datestamp>2026-07-25T14:49:45Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2/4: Gründung</dc:title>
+<dc:date>1700-1800</dc:date>
+<dcterms:issued>1700-1800</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002_4</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175746</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17575</identifier><datestamp>2026-07-25T14:49:48Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A2/5: Gründung</dc:title>
+<dc:date>1820</dc:date>
+<dcterms:issued>1820</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0002_5</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175751</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17578</identifier><datestamp>2023-11-07T11:29:13Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A3: Ausstattung</dc:title>
+<dc:date>1500-1700</dc:date>
+<dcterms:issued>1500-1700</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0003ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175785</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17579</identifier><datestamp>2026-07-25T14:49:49Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A3/1: Ausstattung</dc:title>
+<dc:date>1500-1700</dc:date>
+<dcterms:issued>1500-1700</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0003_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175794</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17581</identifier><datestamp>2023-11-07T11:30:38Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4: Statuten</dc:title>
+<dc:date>1414-1860 </dc:date>
+<dcterms:issued>1414-1860 </dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175811</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17582</identifier><datestamp>2026-07-25T14:49:56Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/1: Statuten</dc:title>
+<dc:date>1414</dc:date>
+<dcterms:issued>1414</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_1</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175825</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17607</identifier><datestamp>2026-07-25T14:49:59Z</datestamp><setSpec>sammlung30</setSpec><setSpec>handschriften</setSpec><setSpec>leo-bw</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/10: Statuten</dc:title>
+<dc:date>nach 1803</dc:date>
+<dcterms:issued>nach 1803</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_10</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176076</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17608</identifier><datestamp>2026-07-25T14:50:00Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/11: Statuten</dc:title>
+<dc:date>um 1806</dc:date>
+<dcterms:issued>um 1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_11</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176089</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17613</identifier><datestamp>2026-07-25T14:50:01Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/12: Statuten</dc:title>
+<dc:date>um 1806</dc:date>
+<dcterms:issued>um 1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_12</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176131</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17614</identifier><datestamp>2026-07-25T14:50:04Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/13: Statuten</dc:title>
+<dc:date>8.1.1806</dc:date>
+<dcterms:issued>8.1.1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_13</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176142</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17615</identifier><datestamp>2026-07-25T14:50:06Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/14: Statuten</dc:title>
+<dc:date>8.1.1806</dc:date>
+<dcterms:issued>8.1.1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_14</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176156</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17619</identifier><datestamp>2026-07-25T14:50:08Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/15: Statuten</dc:title>
+<dc:date>8.1.1806</dc:date>
+<dcterms:issued>8.1.1806</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_15</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176193</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17620</identifier><datestamp>2026-07-25T14:50:12Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/16: Statuten</dc:title>
+<dc:date>1807-1821</dc:date>
+<dcterms:issued>1807-1821</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_16</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176206</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17621</identifier><datestamp>2026-07-25T14:50:17Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>archivalien</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/17: Statuten</dc:title>
+<dc:date>1807-1821</dc:date>
+<dcterms:issued>1807-1821</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_17</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176215</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17623</identifier><datestamp>2026-07-25T14:50:21Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/18: Statuten</dc:title>
+<dc:date>1624</dc:date>
+<dcterms:issued>1624</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_18</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176235</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17626</identifier><datestamp>2026-07-25T14:50:25Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/19: Statuten</dc:title>
+<dc:date>um 1770</dc:date>
+<dcterms:issued>um 1770</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_19</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176260</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17583</identifier><datestamp>2026-07-25T14:50:28Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/2: Statuten</dc:title>
+<dc:date>1581</dc:date>
+<dcterms:issued>1581</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_2</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175833</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17630</identifier><datestamp>2026-07-25T14:50:31Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/20: Statuten</dc:title>
+<dc:date>um 1681</dc:date>
+<dcterms:issued>um 1681</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_20</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176300</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17631</identifier><datestamp>2026-07-25T14:50:32Z</datestamp><setSpec>archivalien</setSpec><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/21: Statuten</dc:title>
+<dc:date>1581-1618</dc:date>
+<dcterms:issued>1581-1618</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_21</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176312</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17632</identifier><datestamp>2026-07-25T14:50:52Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/22: Statuten</dc:title>
+<dc:date>1457-1701</dc:date>
+<dcterms:issued>1457-1701</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_22</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176323</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17640</identifier><datestamp>2026-07-25T14:51:05Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/23: Statuten</dc:title>
+<dc:date>1845</dc:date>
+<dcterms:issued>1845</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_23</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176404</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17644</identifier><datestamp>2026-07-25T14:51:11Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/24: Statuten</dc:title>
+<dc:date>30.5.1845</dc:date>
+<dcterms:issued>30.5.1845</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_24</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176444</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17648</identifier><datestamp>2026-07-25T14:51:14Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/25: Statuten</dc:title>
+<dc:date>1845</dc:date>
+<dcterms:issued>1845</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_25</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176483</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17653</identifier><datestamp>2026-07-25T14:51:19Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/26: Statuten</dc:title>
+<dc:date>um 1845</dc:date>
+<dcterms:issued>um 1845</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_26</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176535</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17655</identifier><datestamp>2026-07-25T14:51:25Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/27: Statuten</dc:title>
+<dc:date>um 1460</dc:date>
+<dcterms:issued>um 1460</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_27</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176552</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17595</identifier><datestamp>2026-07-25T14:51:31Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/3: Statuten</dc:title>
+<dc:date>1845</dc:date>
+<dcterms:issued>1845</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_3</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175955</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17596</identifier><datestamp>2026-07-25T14:51:32Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/4: Statuten</dc:title>
+<dc:date>1618</dc:date>
+<dcterms:issued>1618</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_4</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175969</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17597</identifier><datestamp>2026-07-25T14:51:36Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/5: Statuten</dc:title>
+<dc:date>1618</dc:date>
+<dcterms:issued>1618</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_5</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-175978</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17600</identifier><datestamp>2026-07-25T14:51:41Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/6: Statuten</dc:title>
+<dc:date>1618</dc:date>
+<dcterms:issued>1618</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_6</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176008</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17602</identifier><datestamp>2026-07-25T14:51:43Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>handschriften</setSpec><setSpec>archivalien</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/7: Statuten</dc:title>
+<dc:date>um 1770</dc:date>
+<dcterms:issued>um 1770</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_7</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176029</dc:identifier>
+<dc:language>lat</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:dl.ub.uni-freiburg.de:17604</identifier><datestamp>2026-07-25T14:51:44Z</datestamp><setSpec>sammlung30</setSpec><setSpec>leo-bw</setSpec><setSpec>archivalien</setSpec><setSpec>handschriften</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:europeana='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Universitätsarchiv Freiburg, A4/8: Statuten</dc:title>
+<dc:date>19.1.1768</dc:date>
+<dcterms:issued>19.1.1768</dcterms:issued>
+<dc:identifier>http://dl.ub.uni-freiburg.de/diglit/A0004_8</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:25-digilib-176041</dc:identifier>
+<dc:language>ger</dc:language>
+<dc:ispartof>Archivalien</dc:ispartof>
+<dc:ispartof>Handschriften</dc:ispartof>
+<dc:ispartof>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:ispartof>
+<dc:ispartof>Freiburger historische Bestände - digital : Archivische Findmittel und Quellen</dc:ispartof>
+</oai_dc:dc></metadata></record><resumptionToken>oai_dc/handschriften///A0004_8</resumptionToken></ListRecords></OAI-PMH>

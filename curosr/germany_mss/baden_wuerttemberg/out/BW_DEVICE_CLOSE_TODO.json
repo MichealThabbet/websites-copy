@@ -1,0 +1,23 @@
+{
+  "targets": [
+    {
+      "id": "oai_wlb",
+      "lib": "bw-03",
+      "base": "https://digital.wlb-stuttgart.de/oai/",
+      "set": null,
+      "note": "WLB — expect success on residential IP"
+    },
+    {
+      "id": "oai_tueb",
+      "lib": "bw-02",
+      "base": "https://idb.ub.uni-tuebingen.de/oai/",
+      "set": null,
+      "note": "Tübingen OpenDigi"
+    },
+    {
+      "id": "qalamos_hint",
+      "note": "Open https://www.qalamos.net/ while logged-in/residential, export de_21/de_24/de_25 Christian shelfmarks to out/QALAMOS_BW_SHELFMARKS.csv"
+    }
+  ],
+  "status": "run_on_device"
+}

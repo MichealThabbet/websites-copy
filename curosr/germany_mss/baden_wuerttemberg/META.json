@@ -1,0 +1,14 @@
+{
+  "state": "Baden-Württemberg",
+  "priority_rules": {
+    "domain": "christian",
+    "order": ["eastern", "western"]
+  },
+  "kept_count": 6,
+  "excluded_count": 3,
+  "csv": "baden_wuerttemberg/BW_LIBRARIES_MUSEUMS.csv",
+  "sweep_script": "baden_wuerttemberg/scripts/sweep_bw_christian.py",
+  "sweep_out": "baden_wuerttemberg/out/BW_CHRISTIAN_SUMMARY.json",
+  "complete_policy": "exhaust_reachable_channels_or_fail",
+  "note_ar": "النطاق مسيحي؛ شرقي قبل غربي. مفيش سقف صفحات. WLB/توبنجن/فرايبورغ OAI مسدود من السحابة."
+}

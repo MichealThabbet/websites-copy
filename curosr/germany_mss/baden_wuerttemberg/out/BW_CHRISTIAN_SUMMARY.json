@@ -1,0 +1,327 @@
+{
+  "state": "Baden-Württemberg",
+  "priority": {
+    "domain": "christian",
+    "order": [
+      "eastern",
+      "western"
+    ]
+  },
+  "complete_reachable_channels": true,
+  "incomplete_channels": [],
+  "blocked_oai_no_cloud_access": {
+    "wlb": "anubis",
+    "tuebingen": "timeout",
+    "freiburg": "digioai_404"
+  },
+  "counts": {
+    "hits_total": 3210,
+    "eastern": 2142,
+    "christian_unspecified": 552,
+    "western": 516,
+    "errors": 0
+  },
+  "channels": {
+    "static_bw-01": {
+      "done": true
+    },
+    "static_bw-02": {
+      "done": true
+    },
+    "static_bw-03": {
+      "done": true
+    },
+    "static_bw-04": {
+      "done": true
+    },
+    "static_bw-05": {
+      "done": true
+    },
+    "static_bw-06": {
+      "done": true
+    },
+    "oai_blb_blbhs": {
+      "done": true,
+      "pages": 285,
+      "kept": 624,
+      "seen": 2850,
+      "token": null
+    },
+    "oai_heid_sammlung36": {
+      "done": true,
+      "pages": 5,
+      "kept": 241,
+      "seen": 241,
+      "token": null
+    },
+    "oai_heid_sammlung25": {
+      "done": true,
+      "pages": 3,
+      "kept": 60,
+      "seen": 121,
+      "token": null
+    },
+    "oai_heid_sammlung3": {
+      "done": true,
+      "pages": 1,
+      "kept": 1,
+      "seen": 17,
+      "token": null
+    },
+    "oai_heid_sammlung2": {
+      "done": true,
+      "pages": 17,
+      "kept": 60,
+      "seen": 828,
+      "token": null
+    },
+    "oai_heid_sammlung34": {
+      "done": true,
+      "pages": 1,
+      "kept": 2,
+      "seen": 30,
+      "token": null
+    },
+    "oai_heid_sammlung67": {
+      "done": true,
+      "pages": 1,
+      "kept": 33,
+      "seen": 33,
+      "token": null
+    },
+    "oai_heid_Illustrierte_Handschriften": {
+      "done": true,
+      "pages": 2,
+      "kept": 11,
+      "seen": 57,
+      "token": null
+    },
+    "oai_heid_handschriften": {
+      "done": true,
+      "pages": 453,
+      "kept": 1649,
+      "seen": 22609,
+      "token": null
+    },
+    "eu_bw-01_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Freiburg",
+        "syrische Handschrift|Freiburg",
+        "armenische Handschrift|Freiburg",
+        "äthiopische Handschrift|Freiburg",
+        "christlich-arabische Handschrift|Freiburg",
+        "orientalische Handschrift|Freiburg",
+        "garschuni|Freiburg",
+        "bohairisch|Freiburg",
+        "sahidisch|Freiburg"
+      ],
+      "kept": 3
+    },
+    "eu_bw-01_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Freiburg",
+        "Evangelistar|Freiburg",
+        "Sakramentar|Freiburg",
+        "Missale Handschrift|Freiburg",
+        "Psalter Handschrift|Freiburg",
+        "Biblia latina Handschrift|Freiburg",
+        "mittelalterliche Handschrift Kirche|Freiburg"
+      ],
+      "kept": 31
+    },
+    "eu_bw-02_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Tübingen",
+        "syrische Handschrift|Tübingen",
+        "armenische Handschrift|Tübingen",
+        "äthiopische Handschrift|Tübingen",
+        "christlich-arabische Handschrift|Tübingen",
+        "orientalische Handschrift|Tübingen",
+        "garschuni|Tübingen",
+        "bohairisch|Tübingen",
+        "sahidisch|Tübingen"
+      ],
+      "kept": 0
+    },
+    "eu_bw-02_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Tübingen",
+        "Evangelistar|Tübingen",
+        "Sakramentar|Tübingen",
+        "Missale Handschrift|Tübingen",
+        "Psalter Handschrift|Tübingen",
+        "Biblia latina Handschrift|Tübingen",
+        "mittelalterliche Handschrift Kirche|Tübingen"
+      ],
+      "kept": 1
+    },
+    "eu_bw-03_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Stuttgart",
+        "syrische Handschrift|Stuttgart",
+        "armenische Handschrift|Stuttgart",
+        "äthiopische Handschrift|Stuttgart",
+        "christlich-arabische Handschrift|Stuttgart",
+        "orientalische Handschrift|Stuttgart",
+        "garschuni|Stuttgart",
+        "bohairisch|Stuttgart",
+        "sahidisch|Stuttgart"
+      ],
+      "kept": 0
+    },
+    "eu_bw-03_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Stuttgart",
+        "Evangelistar|Stuttgart",
+        "Sakramentar|Stuttgart",
+        "Missale Handschrift|Stuttgart",
+        "Psalter Handschrift|Stuttgart",
+        "Biblia latina Handschrift|Stuttgart",
+        "mittelalterliche Handschrift Kirche|Stuttgart"
+      ],
+      "kept": 3
+    },
+    "eu_bw-04_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Heidelberg",
+        "syrische Handschrift|Heidelberg",
+        "armenische Handschrift|Heidelberg",
+        "äthiopische Handschrift|Heidelberg",
+        "christlich-arabische Handschrift|Heidelberg",
+        "orientalische Handschrift|Heidelberg",
+        "garschuni|Heidelberg",
+        "bohairisch|Heidelberg",
+        "sahidisch|Heidelberg"
+      ],
+      "kept": 4
+    },
+    "eu_bw-04_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Heidelberg",
+        "Evangelistar|Heidelberg",
+        "Sakramentar|Heidelberg",
+        "Missale Handschrift|Heidelberg",
+        "Psalter Handschrift|Heidelberg",
+        "Biblia latina Handschrift|Heidelberg",
+        "mittelalterliche Handschrift Kirche|Heidelberg"
+      ],
+      "kept": 62
+    },
+    "eu_bw-05_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Karlsruhe",
+        "syrische Handschrift|Karlsruhe",
+        "armenische Handschrift|Karlsruhe",
+        "äthiopische Handschrift|Karlsruhe",
+        "christlich-arabische Handschrift|Karlsruhe",
+        "orientalische Handschrift|Karlsruhe",
+        "garschuni|Karlsruhe",
+        "bohairisch|Karlsruhe",
+        "sahidisch|Karlsruhe"
+      ],
+      "kept": 0
+    },
+    "eu_bw-05_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Karlsruhe",
+        "Evangelistar|Karlsruhe",
+        "Sakramentar|Karlsruhe",
+        "Missale Handschrift|Karlsruhe",
+        "Psalter Handschrift|Karlsruhe",
+        "Biblia latina Handschrift|Karlsruhe",
+        "mittelalterliche Handschrift Kirche|Karlsruhe"
+      ],
+      "kept": 5
+    },
+    "eu_bw-06_eastern": {
+      "done": true,
+      "queries_done": [
+        "koptische Handschrift|Rottenburg am Neckar",
+        "syrische Handschrift|Rottenburg am Neckar",
+        "armenische Handschrift|Rottenburg am Neckar",
+        "äthiopische Handschrift|Rottenburg am Neckar",
+        "christlich-arabische Handschrift|Rottenburg am Neckar",
+        "orientalische Handschrift|Rottenburg am Neckar",
+        "garschuni|Rottenburg am Neckar",
+        "bohairisch|Rottenburg am Neckar",
+        "sahidisch|Rottenburg am Neckar"
+      ],
+      "kept": 0
+    },
+    "eu_bw-06_western": {
+      "done": true,
+      "queries_done": [
+        "lateinische Handschrift|Rottenburg am Neckar",
+        "Evangelistar|Rottenburg am Neckar",
+        "Sakramentar|Rottenburg am Neckar",
+        "Missale Handschrift|Rottenburg am Neckar",
+        "Psalter Handschrift|Rottenburg am Neckar",
+        "Biblia latina Handschrift|Rottenburg am Neckar",
+        "mittelalterliche Handschrift Kirche|Rottenburg am Neckar"
+      ],
+      "kept": 0
+    },
+    "oai_frei_handschriften": {
+      "done": true,
+      "pages": 199,
+      "kept": 224,
+      "seen": 7948,
+      "token": null
+    },
+    "oai_frei_sammlung7": {
+      "done": true,
+      "pages": 23,
+      "kept": 170,
+      "seen": 912,
+      "token": null
+    },
+    "oai_frei_sammlung22": {
+      "done": true,
+      "pages": 63,
+      "kept": 0,
+      "seen": 2499,
+      "token": null
+    },
+    "oai_wlb": {
+      "done": false,
+      "blocked": true,
+      "reason": "anubis_botwall_on_datacenter_ip"
+    },
+    "oai_tuebingen": {
+      "done": false,
+      "blocked": true,
+      "reason": "timeout_on_datacenter_ip"
+    }
+  },
+  "errors": [],
+  "files": {
+    "jsonl": "baden_wuerttemberg/out/BW_CHRISTIAN_HITS.jsonl",
+    "all": "baden_wuerttemberg/out/BW_CHRISTIAN_HITS.csv",
+    "eastern": "baden_wuerttemberg/out/BW_CHRISTIAN_EASTERN.csv",
+    "western": "baden_wuerttemberg/out/BW_CHRISTIAN_WESTERN.csv",
+    "resume": "baden_wuerttemberg/out/BW_SWEEP_RESUME.json"
+  },
+  "note_ar": "مفيش سقف صفحات اصطناعي. القنوات المتاحة اتخلّصت للنهاية أو التشغيل فاشل. WLB/توبنجن/فرايبورغ OAI مسدود من السحابة.",
+  "reclassified": true,
+  "freiburg_oai": {
+    "handschriften_seen": 7948,
+    "sammlung7_seen": 912,
+    "sammlung22_seen": 2499
+  },
+  "still_needs_device": [
+    "WLB OAI",
+    "Tübingen OAI",
+    "Qalamos shelfmarks"
+  ],
+  "device_script": "baden_wuerttemberg/scripts/run_bw_device_close.py"
+}

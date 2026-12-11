@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OAI-PMH xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns='http://www.openarchives.org/OAI/2.0/' xsi:schemaLocation='http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd'><responseDate>2026-12-10T05:47:08Z</responseDate><request verb='ListRecords' resumptionToken='metadataPrefix:oai_dc!set:sammlung2!start:800'>https://digi.ub.uni-heidelberg.de/cgi-bin/digioai.cgi</request><ListRecords><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1507</identifier><datestamp>2026-12-09T13:13:22Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 841: Briefe der Familie Corput ∙ Urkunden</dc:title>
+<dc:date>16./17. Jh.</dc:date>
+<dcterms:issued>16./17. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg841</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15078</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1507</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg841/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:302</identifier><datestamp>2026-12-09T13:13:54Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 842: Sammlung von Nachrichten, Briefen und Urkunden</dc:title>
+<dc:date>1553–1621</dc:date>
+<dcterms:issued>1553–1621</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg842</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3024</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.302</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg842/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1509</identifier><datestamp>2026-12-09T13:13:29Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 843, Fasz. 1–8: Sammelhandschrift</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg843</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15093</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1509</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg843/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1527</identifier><datestamp>2026-12-09T13:13:59Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 843, Fasz. 9–17: Sammelhandschrift</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg843a</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15271</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1527</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg843a/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1508</identifier><datestamp>2026-12-09T13:14:00Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 843, Fasz. 18–26: Sammelhandschrift</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg843b</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15082</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1508</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg843b/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1528</identifier><datestamp>2026-12-09T13:13:30Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 843, Fasz. 27: Sammelhandschrift</dc:title>
+<dc:date>um 1580/1590</dc:date>
+<dcterms:issued>um 1580/1590</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg843c</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15283</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1528</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg843c/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Volume</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:70891</identifier><datestamp>2026-12-09T13:13:31Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 843: Sammelhandschrift</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg843ga</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-708916</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg843ga/manifest.json</dc:hasFormat>
+<dc:language>gmh</dc:language>
+<dc:type>Multivolume_work</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1529</identifier><datestamp>2026-12-09T13:13:31Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 844: Plutarch: Ehetraktat, dt. ∙ Geomantie (Hugo Sanctallensis u.a.) ∙ Astrologische Texte ∙ Nibelungenlied (Fragment) ∙ Oswald der Schreiber: Brief des Priesterkönigs Johannes ∙ Bücherverzeichnis</dc:title>
+<dc:date>I.–VI. 16. Jh. ; VII. um 1490 ; VIII. 16. Jh.; IX. 1. Viertel 15. Jh. ; X. 1478 ; XI. wenig nach 1557</dc:date>
+<dcterms:issued>I.–VI. 16. Jh. ; VII. um 1490 ; VIII. 16. Jh.; IX. 1. Viertel 15. Jh. ; X. 1478 ; XI. wenig nach 1557</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg844</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15295</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1529</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg844/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1530</identifier><datestamp>2026-12-09T13:13:23Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 845: Sammelhandschrift</dc:title>
+<dc:date>überwiegend 16. Jh.</dc:date>
+<dcterms:issued>überwiegend 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg845</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15307</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1530</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg845/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1531</identifier><datestamp>2026-12-09T13:14:01Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 846: Sammelhandschrift: Inventare ∙ medizinische Rezeptsammlungen</dc:title>
+<dc:date>16. Jh.</dc:date>
+<dcterms:issued>16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg846</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15314</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1531</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg846/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:1539</identifier><datestamp>2026-12-09T13:13:28Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 847: Urkundensammlung</dc:title>
+<dc:date>um 1496 (Nachtrag 1517)</dc:date>
+<dcterms:issued>um 1496 (Nachtrag 1517)</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg847</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-15396</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.1539</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg847/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:2222</identifier><datestamp>2026-12-09T13:13:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 848: Große Heidelberger Liederhandschrift (Codex Manesse)</dc:title>
+<dc:date>ca. 1300 bis ca. 1340</dc:date>
+<dcterms:issued>ca. 1300 bis ca. 1340</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg848</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-22223</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.2222</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg848/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>Textedition (Lyrik des deutschen Mittelalters)</dc:isPartOf>
+<dc:isPartOf>Virtuelles Blättern in der Handschrift</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:384</identifier><datestamp>2026-12-09T13:13:22Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Antonius &lt;von Pforr&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 85: Buch der Beispiele</dc:title>
+<dc:date>um 1480/1490</dc:date>
+<dcterms:issued>um 1480/1490</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg85</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3844</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.384</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg85/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:385</identifier><datestamp>2026-12-09T13:13:25Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:creator>Boner</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 86: Edelstein (H1)</dc:title>
+<dc:date>1461</dc:date>
+<dcterms:issued>1461</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg86</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3859</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.385</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg86/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:386</identifier><datestamp>2026-12-09T13:14:05Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Johann &lt;von Soest&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 87: Die Kinder von Limburg</dc:title>
+<dc:date>1480</dc:date>
+<dcterms:issued>1480</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg87</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3860</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.386</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg87/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:387</identifier><datestamp>2026-12-09T13:13:41Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>Hartlieb, Johannes</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 88: Alexander</dc:title>
+<dc:date>3. Viertel 15. Jh.</dc:date>
+<dcterms:issued>3. Viertel 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg88</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3872</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.387</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg88/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:388</identifier><datestamp>2026-12-09T13:13:24Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 89: Schwabenspiegel</dc:title>
+<dc:date>2. Viertel 15. Jh.</dc:date>
+<dcterms:issued>2. Viertel 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg89</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3883</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.388</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg89/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:407</identifier><datestamp>2026-12-09T13:14:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 9: Andachtsbuch</dc:title>
+<dc:date>nach 1570</dc:date>
+<dcterms:issued>nach 1570</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg9</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-4078</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.407</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg9/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:389</identifier><datestamp>2026-12-09T13:13:06Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 90: Vitaspatrum, deutsch</dc:title>
+<dc:date>1477</dc:date>
+<dcterms:issued>1477</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg90</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3895</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.389</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg90/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:390</identifier><datestamp>2026-12-09T13:13:32Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 91: Prosa-Lancelot (erster Teilband)</dc:title>
+<dc:date>2. Viertel 16. Jh.</dc:date>
+<dcterms:issued>2. Viertel 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg91</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3902</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.390</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg91/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:391</identifier><datestamp>2026-12-09T13:13:25Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 92: Prosa-Lancelot (dritter Teilband)</dc:title>
+<dc:date>2. Viertel 16. Jh.</dc:date>
+<dcterms:issued>2. Viertel 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg92</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3917</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.391</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg92/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:392</identifier><datestamp>2026-12-09T13:14:07Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 93: Passionsbetrachtung</dc:title>
+<dc:date>um 1500</dc:date>
+<dcterms:issued>um 1500</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg93</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3922</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.392</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg93/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:393</identifier><datestamp>2026-12-09T13:13:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Andreas &lt;Ratisbonensis&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 94: Chronik von den Fürsten zu Bayern</dc:title>
+<dc:date>3. Drittel 15. Jh.</dc:date>
+<dcterms:issued>3. Drittel 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg94</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3934</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.393</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg94/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:394</identifier><datestamp>2026-12-09T13:14:08Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 95: Bernhard Hertzog Pfälzisch-historischer Kalender für das Jahr 1568 ; Erasmus Flock: Von dem Jungsten, unnd achten Cometen ; Einnahmenverzeichnis</dc:title>
+<dc:date>I. 1567/68 - II. 1558 - III. 1539</dc:date>
+<dcterms:issued>I. 1567/68 - II. 1558 - III. 1539</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg95</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3946</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.394</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg95/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:395</identifier><datestamp>2026-12-09T13:13:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/'>
+<dc:creator>Andreas &lt;Ratisbonensis&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 96: Chronik von den Fürsten zu Bayern</dc:title>
+<dc:date>Mitte 15. Jh.</dc:date>
+<dcterms:issued>Mitte 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg96</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3957</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.395</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg96/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:396</identifier><datestamp>2026-12-09T13:13:26Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:ese='http://www.europeana.eu/schemas/ese/'>
+<dc:creator>Reißner, Adam</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 97: Römische Historia</dc:title>
+<dc:date>3. Viertel 16. Jh.</dc:date>
+<dcterms:issued>3. Viertel 16. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg97</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3963</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.396</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg97/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:397</identifier><datestamp>2026-12-09T13:13:09Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:dcterms='http://purl.org/dc/dcterms/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:edm='http://www.europeana.eu/schemas/edm/'>
+<dc:creator>Hugo &lt;von Trimberg&gt;</dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 98: Der Renner</dc:title>
+<dc:date>3. Viertel 15. Jh.</dc:date>
+<dcterms:issued>3. Viertel 15. Jh.</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg98</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3978</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.397</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg98/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Eintrag im Handschriftencensus</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><record><header><identifier>oai:digi.ub.uni-heidelberg.de:398</identifier><datestamp>2026-12-09T13:13:28Z</datestamp><setSpec>UBHD</setSpec><setSpec>bibliotheca_palatina</setSpec><setSpec>handschriften</setSpec><setSpec>heiCOLLECTIONS-Documents</setSpec><setSpec>leo-bw</setSpec><setSpec>sammlung2</setSpec></header><metadata><oai_dc:dc xmlns:edm='http://www.europeana.eu/schemas/edm/' xmlns:dc='http://purl.org/dc/elements/1.1/' xmlns:ese='http://www.europeana.eu/schemas/ese/' xmlns:oai_dc='http://www.openarchives.org/OAI/2.0/oai_dc/' xmlns:dcterms='http://purl.org/dc/dcterms/'>
+<dc:creator>[Vergerio, Pietro Paolo] </dc:creator>
+<dc:title>Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 99: Actiones duae secretarii pontificii, dt.</dc:title>
+<dc:date>1557</dc:date>
+<dcterms:issued>1557</dcterms:issued>
+<dc:rights>http://creativecommons.org/publicdomain/mark/1.0/deed.de</dc:rights>
+<dc:identifier>https://digi.ub.uni-heidelberg.de/diglit/cpg99</dc:identifier>
+<dc:identifier>urn:nbn:de:bsz:16-diglit-3982</dc:identifier>
+<dc:identifier>https://doi.org/10.11588/diglit.398</dc:identifier>
+<dc:hasFormat>https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg99/manifest.json</dc:hasFormat>
+<dc:language>de</dc:language>
+<dc:type>Manuscript</dc:type>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Verzeichnis abgekürzt zitierter Literatur</dc:isPartOf>
+<dc:isPartOf>Wissenschaftliche Beschreibung</dc:isPartOf>
+<dc:isPartOf>UBHD</dc:isPartOf>
+<dc:isPartOf>Bibliotheca Palatina</dc:isPartOf>
+<dc:isPartOf>Handschriften</dc:isPartOf>
+<dc:isPartOf>heiCOLLECTIONS-documents</dc:isPartOf>
+<dc:isPartOf>Digitalisierung wertvoller Bestände baden-württembergischer Bibliotheken</dc:isPartOf>
+<dc:isPartOf>Deutsche Palatina-Handschriften (UB Heidelberg; Cod. Pal. germ.)</dc:isPartOf>
+</oai_dc:dc></metadata></record><resumptionToken /></ListRecords></OAI-PMH>

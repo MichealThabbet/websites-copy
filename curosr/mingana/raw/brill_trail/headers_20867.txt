@@ -1,0 +1,16 @@
+HTTP/2 403 
+server: CloudFront
+date: Thu, 10 Dec 2026 01:52:18 GMT
+content-type: text/html
+content-length: 919
+x-cache: Error from cloudfront
+via: 1.1 b337a2ccda3a2da75070ffbae82a67ec.cloudfront.net (CloudFront)
+x-amz-cf-pop: IAD61-P11
+x-amz-cf-id: 2GCiRyNund-cPbOAYQ_pPN8WVATD3wNOXVl6-2PkTS6_6SttLiPeMQ==
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: frame-ancestors 'self' https://admin.brill.com
+x-content-type-options: nosniff
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: Origin
+

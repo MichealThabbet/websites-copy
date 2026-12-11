@@ -1,0 +1,8 @@
+{
+  "built_utc": "2026-12-11T18:10:52.210868+00:00",
+  "keywords_full": 2288347,
+  "keywords_core_80k": 80000,
+  "libraries": 168,
+  "policy": "FULL multi-orthography lexicon without artificial cap; CORE=top scored 80k; libraries expanded across 50 US states + UK/CA/AU/NZ",
+  "status": "expanded — item-level institutional sweeps still required for final certification of library counts"
+}
